@@ -144,7 +144,7 @@ jobs:
           with open("hapus.txt", "w", encoding="utf-8") as f:
               json.dump([entry for entry, http, reason, final_url in inactive],
                         f, ensure_ascii=False, indent=2)
-              f.write("\\n")
+              f.write("\n")
           report += ["", "## Ringkasan",
                      "- Paket aktif/terunduh dan ZIP valid: " + str(len(active)),
                      "- URL 404/410 terkonfirmasi (dikeluarkan dari plugins.json): " + str(len(inactive)),
