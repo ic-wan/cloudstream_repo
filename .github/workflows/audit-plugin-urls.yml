@@ -22,6 +22,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Load latest cumulative removal archive
+        shell: bash
+        run: |
+          git fetch origin main
+          git checkout origin/main -- hapus.txt
+
       - name: Audit plugin packages
         id: audit
         shell: bash
@@ -141,13 +147,15 @@ jobs:
           # hapus.txt adalah arsip kumulatif objek plugin lengkap yang pernah
           # dipindahkan. Jangan kosongkan arsip saat audit berikutnya tidak menemukan
           # URL mati baru.
+          # Fail closed: arsip adalah catatan historis; jangan pernah
+          # mengubah file hilang/rusak menjadi [] secara diam-diam.
           try:
               with open("hapus.txt", "r", encoding="utf-8") as f:
                   removed_history = json.load(f)
-              if not isinstance(removed_history, list):
-                  removed_history = []
-          except (FileNotFoundError, json.JSONDecodeError):
-              removed_history = []
+          except (FileNotFoundError, json.JSONDecodeError) as exc:
+              raise SystemExit("hapus.txt hilang atau JSON tidak valid; arsip tidak akan ditimpa") from exc
+          if not isinstance(removed_history, list):
+              raise SystemExit("hapus.txt harus berupa array JSON; arsip tidak akan ditimpa")
           removed_by_url = {
               str(entry.get("url", "")): entry
               for entry in removed_history
