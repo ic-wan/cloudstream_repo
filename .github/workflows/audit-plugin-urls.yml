@@ -166,6 +166,11 @@ jobs:
       - name: Commit verified inactive URL list
         shell: bash
         run: |
+          # Sinkronkan HEAD dengan main terbaru sebelum membuat commit.
+          # Output audit tetap berada di working tree dan akan di-stage sesudahnya.
+          git fetch origin main
+          git reset --soft origin/main
+
           if ! git status --porcelain -- plugins.json hapus.txt | grep -q .; then
             echo "Tidak ada perubahan pada katalog atau hapus.txt."
             exit 0
