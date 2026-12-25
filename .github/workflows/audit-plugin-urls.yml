@@ -191,7 +191,7 @@ jobs:
       - name: Commit verified inactive URL list
         shell: bash
         run: |
-          if git diff --quiet -- plugins.json hapus.txt; then
+          if ! git status --porcelain -- plugins.json hapus.txt | grep -q .; then
             echo "Tidak ada perubahan pada katalog atau hapus.txt."
             exit 0
           fi
