@@ -1,0 +1,8 @@
+BetbetMiro-Extension Regular:
+https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/master/repo.json
+
+nonton-indo:
+https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/repo.json
+
+CloudX:
+https://raw.githubusercontent.com/Asm0d3usX/CloudX-V2/builds/repo.json
