@@ -138,38 +138,13 @@ jobs:
                   json.dump(remaining, f, ensure_ascii=False, indent=2)
                   f.write("\n")
 
-          lines = [
-              "# URL plugin yang terkonfirmasi tidak aktif",
-              "# Hanya HTTP 404/410 setelah dua percobaan yang dicatat di bagian ini.",
-              "Tanggal audit UTC: " + datetime.now(timezone.utc).isoformat(),
-              ""
-          ]
-          if inactive:
-              for item, http, reason, final_url in inactive:
-                  lines += [
-                      "internalName: " + str(item.get("internalName", "")),
-                      "name: " + str(item.get("name", "")),
-                      "url: " + str(item.get("url", "")),
-                      "http: " + str(http),
-                      "hasil: " + reason,
-                      ""
-                  ]
-          else:
-              lines.append("Tidak ada URL yang terkonfirmasi 404/410 pada audit ini.")
-          if mismatches:
-              lines += ["", "## Peringatan ketidakcocokan metadata manifest (URL tetap merespons; tidak otomatis dihapus)", ""]
-              for internal, name, url, mi, mn in mismatches:
-                  lines += ["internalName plugins.json: " + internal, "name plugins.json: " + name,
-                            "manifest internalName: " + mi, "manifest name: " + mn, "url: " + url, ""]
-          if uncertain:
-              lines += ["", "## Belum dapat dipastikan (tidak dihapus)", ""]
-              for item, http, reason, final_url in uncertain:
-                  lines += ["internalName: " + str(item.get("internalName", "")),
-                            "name: " + str(item.get("name", "")),
-                            "url: " + str(item.get("url", "")),
-                            "http: " + str(http or "-"), "hasil: " + reason, ""]
+          # hapus.txt berisi array JSON dengan OBJEK PLUGIN LENGKAP,
+          # mempertahankan seluruh properti dan struktur asli dari plugins.json.
+          # Detail HTTP dan alasan penghapusan disimpan terpisah di audit-report.md.
           with open("hapus.txt", "w", encoding="utf-8") as f:
-              f.write("\n".join(lines) + "\n")
+              json.dump([entry for entry, http, reason, final_url in inactive],
+                        f, ensure_ascii=False, indent=2)
+              f.write("\\n")
           report += ["", "## Ringkasan",
                      "- Paket aktif/terunduh dan ZIP valid: " + str(len(active)),
                      "- URL 404/410 terkonfirmasi (dikeluarkan dari plugins.json): " + str(len(inactive)),
