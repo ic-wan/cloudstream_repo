@@ -200,3 +200,5 @@ jobs:
           git add plugins.json hapus.txt
           git commit -m "chore: remove confirmed inactive plugin URLs"
           git push
+
+# Workflow activated after initial installation.
