@@ -138,13 +138,26 @@ jobs:
                   json.dump(remaining, f, ensure_ascii=False, indent=2)
                   f.write("\n")
 
-          # hapus.txt berisi array JSON dengan OBJEK PLUGIN LENGKAP,
-          # mempertahankan seluruh properti dan struktur asli dari plugins.json.
-          # Detail HTTP dan alasan penghapusan disimpan terpisah di audit-report.md.
+          # hapus.txt adalah arsip kumulatif objek plugin lengkap yang pernah
+          # dipindahkan. Jangan kosongkan arsip saat audit berikutnya tidak menemukan
+          # URL mati baru.
+          try:
+              with open("hapus.txt", "r", encoding="utf-8") as f:
+                  removed_history = json.load(f)
+              if not isinstance(removed_history, list):
+                  removed_history = []
+          except (FileNotFoundError, json.JSONDecodeError):
+              removed_history = []
+          removed_by_url = {
+              str(entry.get("url", "")): entry
+              for entry in removed_history
+              if isinstance(entry, dict) and entry.get("url")
+          }
+          for entry, http, reason, final_url in inactive:
+              removed_by_url[str(entry.get("url", ""))] = entry
           with open("hapus.txt", "w", encoding="utf-8") as f:
-              json.dump([entry for entry, http, reason, final_url in inactive],
-                        f, ensure_ascii=False, indent=2)
-              f.write("\n")
+              json.dump(list(removed_by_url.values()), f, ensure_ascii=False, indent=2)
+              f.write("\\n")
           report += ["", "## Ringkasan",
                      "- Paket aktif/terunduh dan ZIP valid: " + str(len(active)),
                      "- URL 404/410 terkonfirmasi (dikeluarkan dari plugins.json): " + str(len(inactive)),
