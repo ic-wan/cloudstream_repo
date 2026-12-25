@@ -613,5 +613,2130 @@
     "description": "Drakor.id - drama Asia subtitle Indonesia.",
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DrakoridProvider.cs3",
     "name": "DrakoridProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/4KHDHub.cs3",
+    "status": 1,
+    "version": 40,
+    "name": "4KHDHub",
+    "internalName": "4KHDHub",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "4K Movies Extension by HDHUB4U",
+    "fileSize": 66589,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1b0a62df6d3c8dd2f7f21a4ecd43f1ae2982994471934b2044533397c48697ca"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Alqanime.cs3",
+    "status": 1,
+    "version": 31,
+    "name": "Alqanime",
+    "internalName": "Alqanime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton & Download Anime Subtitle Indonesia",
+    "fileSize": 73264,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9eb1014f29387d50b375ed813f13e3d0eee671fbde9b5fbba556768f1c2ba42d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnichinMoe.cs3",
+    "status": 1,
+    "version": 45,
+    "name": "AnichinMoe",
+    "internalName": "AnichinMoe",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anichin Moe",
+    "fileSize": 55672,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-2971088d1b5b39072eef408f657372948b2ae271aeaf119afc6d0a4d2a9fe850"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animasu.cs3",
+    "status": 1,
+    "version": 27,
+    "name": "Animasu",
+    "internalName": "Animasu",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 63775,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.animasu.work&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-380d14f26f3771eaa7d969f631edac375e4295b77cd72c500673d942ecc73cc1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeBagus.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "AnimeBagus",
+    "internalName": "AnimeBagus",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 46954,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv2.animebagus.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1337687af93be1e97e1bb807a7944f7185f0506bbd16e1acbb3308d97d180ab2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeChina.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "AnimeChina",
+    "internalName": "AnimeChina",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "AnimeChina - Nonton Anime China, Donghua Subtitle Indonesia",
+    "fileSize": 25734,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animechina.my.id&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-ad0b2fa7d163527c8e8d4902cd0f078d681845c5c81959b4c9781797a3218c81"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeisMe.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "AnimeisMe",
+    "internalName": "AnimeisMe",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "AnimeIsMe - Nonton anime subtitle Indonesia",
+    "fileSize": 39632,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animeisme.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-a751b47d47b38b418a004942dbf45a105676d3f0fb0ab940ccf1bc47c0cbd226"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animekhor.cs3",
+    "status": 1,
+    "version": 23,
+    "name": "Animekhor",
+    "internalName": "Animekhor",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime and Movies",
+    "fileSize": 28488,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-fb0153fe6138d610a962c72f31998c5167afef275fac58815d39d08705225bc9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeMovies.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AnimeMovies",
+    "internalName": "AnimeMovies",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 43746,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animemovies.org&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1b21fd1e280e605bdb1dc5a9bf29ef1cb046068d64a361167eebd1621e71fa49"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimePlay.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AnimePlay",
+    "internalName": "AnimePlay",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton anime subtitle Indonesia dari anime-play.id",
+    "fileSize": 27494,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anime-play.id/uploads/branding/favicon-1771327092431-f45ad0ab.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-23d8b6a0b8add08c54aaa822ea57682d459942399932919afee0439f09ed5aac"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animesalt.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Animesalt",
+    "internalName": "Animesalt",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime/Cartoon in Hindi",
+    "fileSize": 41608,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-bc36ce3f350c2190284cb3f86d2dcaa3a70096cf0be12c4d7bd9faab98163128"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Anineko.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Anineko",
+    "internalName": "Anineko",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime from Anineko",
+    "fileSize": 32214,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/Anineko.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-58b6555d2b75106e0868f998ea32e8e925471d288d48fe81b8f6637e66822029"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnixCafeProvider.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "AnixCafeProvider",
+    "internalName": "AnixCafeProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "AnixCafe / Anixverse donghua provider with dynamic server-option playback resolver",
+    "fileSize": 64960,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anixcafe.com&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-545859cac22de2afdc932ba635da8592b8cd033631294cfc8e9fa964c713c86d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnoboyProvider.cs3",
+    "status": 1,
+    "version": 38,
+    "name": "AnoboyProvider",
+    "internalName": "AnoboyProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "AnoBoy — Streaming Anime Subtitle Indonesia",
+    "fileSize": 48079,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anoboy.be&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-ac94e0186ad1d333688fd419fa80f96ea1804c79eef9982dcb194d69f0f48812"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Astronime.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Astronime",
+    "internalName": "Astronime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Astronime - anime subtitle Indonesia, runtime-clean parser, player_ajax, Turbovid HLS, and Hydrax/Abyss resolver flow",
+    "fileSize": 40435,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-671ddc27ae27caadc94adbbfd9bd0eaaa697cfd1e52863c0828dac8807cf5e82"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AyoNonton.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "AyoNonton",
+    "internalName": "AyoNonton",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "AyoNonton provider — evidence-based categories and HAR-aligned t21.press 540.php playback resolver",
+    "fileSize": 50969,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://ayononton.live/wp-content/themes/muvipro/images/favicon/96x96.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e98b4b7327f2c2de7759f54e632c8abc8b67359563b78c7300d3073068f10c8c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Cinefreak.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Cinefreak",
+    "internalName": "Cinefreak",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Bangla/Hindi Movies/Series",
+    "fileSize": 68793,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/cinefreak.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3f43c676bcfffc33b4be7b2e9335dd3080db81a70a165d3f17902db4e13e92a6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Cinemax21Provider.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "Cinemax21Provider",
+    "internalName": "Cinemax21Provider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "CineMax21 — Streaming Movie and TV Series",
+    "fileSize": 241044,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7461defedc54efe1188a6a9732369b2b59185505f7e534c14a7aa5606d3fa6f2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DailymotionProvider.cs3",
+    "status": 1,
+    "version": 13,
+    "name": "DailymotionProvider",
+    "internalName": "DailymotionProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Dailymotion public video catalog with source-backed homepage, search, detail, and internal HLS playback resolver.",
+    "fileSize": 36356,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6ca430fb78857092bb5f626f388caa2562bbb653b942bebf22d0a057597435ad"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DonghuaFilm.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "DonghuaFilm",
+    "internalName": "DonghuaFilm",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "DonghuaFilm - Nonton Donghua Gratis Sub Indonesia.",
+    "fileSize": 52755,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://donghuafilm.com/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-ca691eea68747fef637d367fb67b0977317fc1faeaf9eff2953f4f9e889dcdc9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DonghuaID.cs3",
+    "status": 1,
+    "version": 20,
+    "name": "DonghuaID",
+    "internalName": "DonghuaID",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "DonghuaID - Download dan streaming donghua subtitle Indonesia",
+    "fileSize": 58459,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuaid.live/&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1b564544eb791357b82ae90b62130c55758beb94830bc1a2e7887a4dbbff8201"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Donghuastream.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "Donghuastream",
+    "internalName": "Donghuastream",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Donghuastream untuk donghua / Chinese anime.",
+    "fileSize": 40573,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-558fc73d686c1da05d82bd5198fa65a1efd966985fb657ed441c8b17ab140530"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Donghub.cs3",
+    "status": 1,
+    "version": 16,
+    "name": "Donghub",
+    "internalName": "Donghub",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Donghub untuk donghua dan anime subtitle Indonesia.",
+    "fileSize": 36474,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-47131c0c37716bdcfc0d422ba7865df6caeadf082d336600f81e66a56fb9ce8c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DracinSI.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "DracinSI",
+    "internalName": "DracinSI",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Provider CloudStream untuk Dracin Sub Indo - drama China subtitle Indonesia.",
+    "fileSize": 25135,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dramacinasubindo.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-5042c6fb117a293a4835be5f1d30bdb8dc79c96adb8bc83bd7e4fd3f4747afff"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Drakor.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Drakor",
+    "internalName": "Drakor",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Drakor — Streaming Drama Korean, Movie and TV Series",
+    "fileSize": 236522,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d1b658748eccd737b4d1a10eb71114cd02efb09b4f714c13e89d4c448bc726df"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DuniaFilm21.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "DuniaFilm21",
+    "internalName": "DuniaFilm21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "DuniaFilm21 — source HAR-verified untuk movie LK21/Dunia21 dari 207.180.246.102 dengan homepage, genre, detail, resolver Minochinos/Morencius HLS, gdriveplayer multi-domain, dan encoded HLS player.",
+    "fileSize": 46192,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=207.180.246.102&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1921feae4d67a1531c19768c8d3cafcc65eaa02a1dafb8ca39c38eac97a08b66"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Dutamovie.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "Dutamovie",
+    "internalName": "Dutamovie",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "DutaMovie",
+    "fileSize": 37813,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=malcontentgames.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-df5a1adfbe6cd5ca48862d0fb8e401f18faa2bc9d4f3d686f9c55f585f2b3367"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Extractors.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "Extractors",
+    "internalName": "Extractors",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Extractors for my sources",
+    "fileSize": 35599,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-7d169c76d42506aaaf65f98e3bf95cb76ac18f2b5b8c70cc8318ff9e8e99cd3b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Film21.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Film21",
+    "internalName": "Film21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Film21 provider evidence-based dari tv13.filem21.net dengan homepage/category cards, search, detail movie/series, episode parser, dan playback resolver untuk Muvipro AJAX player tabs, iframe/player/direct media dari HAR/source aktif.",
+    "fileSize": 41805,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv13.filem21.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-33006bef420d7c14bdff4dc5998f5b66735717dac2f26888366345dfc2c13b06"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FilmAnine.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "FilmAnine",
+    "internalName": "FilmAnine",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 40592,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmanime.id&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-bde563bb1f51eecc5fe0f0dc8bff3c41736e196317047975ec91d54892ef81ce"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Filmkita.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Filmkita",
+    "internalName": "Filmkita",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Filmkita",
+    "fileSize": 31050,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=s7.iix.llc&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-8260966c2a691ec14d8a6d63929d73221380fca8bc5f042710394c9684cf2d8b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FilmLokal.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "FilmLokal",
+    "internalName": "FilmLokal",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "FilmLokal provider split-structure dengan search fallback dan DooPlay/AJAX loadLinks untuk tv1.filmlokal.me.",
+    "fileSize": 56015,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv1.filmlokal.me&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-f36f23b68b9fd7309a362577658a35fa139b75387daa32d57e0aef1b973ea98f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FreeReels.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "FreeReels",
+    "internalName": "FreeReels",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "FreeReels / DramaWave short drama provider",
+    "fileSize": 36394,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://free-reels.com/free-reels.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-979bc585e5fad6040ab7fa981b137ad97144defeb2157cef8280762d87f70d99"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Gomunime.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Gomunime",
+    "internalName": "Gomunime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton Anime Sub Indo di Gomunime — multi server, HD, update tiap hari",
+    "fileSize": 23421,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://gomunime.top/favicon.ico?v=gomu-real",
+    "apiVersion": 1,
+    "fileHash": "sha256-fa6dd609cbd249dc3661338fefba79d8abdd06fd366b0831ed161da02ec6a9f9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Goojara.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Goojara",
+    "internalName": "Goojara",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Movies and Series (Mostly 720p)",
+    "fileSize": 43904,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-d1a9c4114ffb0a33bbf76a7f47a973824d90878105e2de9d59430ca54f409352"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/GudangFilm.cs3",
+    "status": 1,
+    "version": 19,
+    "name": "GudangFilm",
+    "internalName": "GudangFilm",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "GudangFilm provider untuk domain aktif huazai6.com dengan detail movie/series valid dan resolver playback/download dari player sumber termasuk Upload18 dengan media header source-backed.",
+    "fileSize": 54347,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.huazai6.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-4a3c0dbd6ae86ff051cd16af19506f6a746d22cfbf605dd0ddcfb5738b79b885"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/HidoriStreamProvider.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "HidoriStreamProvider",
+    "internalName": "HidoriStreamProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "HidoriStream — Streaming Anime Subtitle Indonesia",
+    "fileSize": 58969,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v8.hidoristream.online&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-2552f830129c2f23d528da0e3c375bac71e410e8204bfec5e469b96410a99b36"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/IdlixProvider.cs3",
+    "status": 1,
+    "version": 49,
+    "name": "IdlixProvider",
+    "internalName": "IdlixProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
+    "fileSize": 60672,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z2.idlixku.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-ca8868087e3fd7f9014aa4bcd9fb3283fb68bd703a4f66dec623f6715ea57286"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/InternetArchiveProvider.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "InternetArchiveProvider",
+    "internalName": "InternetArchiveProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Watch movies, classic TV, animation, and public-domain video from the Internet Archive",
+    "fileSize": 41690,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-cc175cbfaf19a57244bb9674cdea9beca0cae5d81b651cdd8910762bc18fe351"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/JuraganFilm.cs3",
+    "status": 1,
+    "version": 19,
+    "name": "JuraganFilm",
+    "internalName": "JuraganFilm",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "JuraganFilm provider for tv45.juragan.film with HTML catalog parsing, search, detail metadata, episode parsing, direct MP4/HLS links, subtitles, and extractor fallback support.",
+    "fileSize": 60426,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv45.juragan.film&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-4f294d9987c5f222c104518581209704a5bd7b0a29689f86bdc716c8f0354cd5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KazefuriProvider.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "KazefuriProvider",
+    "internalName": "KazefuriProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Kazefuri",
+    "fileSize": 34955,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sv4.kazefuri.cloud&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-8311ee96ca8b42d42849713032c771a8e392daa4eb4345e3bcf42fd8f10d0b9e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KikoNime.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "KikoNime",
+    "internalName": "KikoNime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton donghua dan anime subtitle Indonesia dari KikoNime",
+    "fileSize": 41246,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kikonime.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-02e7212169bd010b1d9fcb6c078b87b01218be8971c18b1b35a4566b9614eaac"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Kissasian.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Kissasian",
+    "internalName": "Kissasian",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Kissasian",
+    "fileSize": 30845,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kissasian.cam&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-22283f6250d5d45aa4dbb94224cb39550bfddcea4c649a2185ba530fb4bf1fa1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Klikxxi.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Klikxxi",
+    "internalName": "Klikxxi",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Klikxxi",
+    "fileSize": 20679,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://klikxxi.fit&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-b5ef760cd0cdd684f35bfc71ebe2d23b38633ed0acdfd1db4d3d8bea77cd22cf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KuramanimeProvider.cs3",
+    "status": 1,
+    "version": 50,
+    "name": "KuramanimeProvider",
+    "internalName": "KuramanimeProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 33929,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kuramanime.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-949218cd4f1c1f0e51c1ea8d09cd1aefe07f031a56500b9c3fdd0d50b236f418"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KuronimeProvider.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "KuronimeProvider",
+    "internalName": "KuronimeProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Kuronime — Streaming Anime Subtitle Indonesia",
+    "fileSize": 39462,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/EFMkS1T-8txjLFIl9QxjcTRLa7a7Muv08C04b7ongYgodoY_b2T3GpxzGAQEx-eitfQ=w256",
+    "apiVersion": 1,
+    "fileHash": "sha256-3dd02365736fe45b72cdce98bd165129c97c71f0b29df8135c675bfcd784d98b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarKacaProvider.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "LayarKacaProvider",
+    "internalName": "LayarKacaProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "LayarKaca — provider film dan series subtitle Indonesia dengan kategori LK21/Nontondrama lengkap serta parser API/player yang diperkuat.",
+    "fileSize": 60418,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://assets.lk21.party/favicons/apple-icon-144x144.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7471430a0046f71fc9ca6f3c74ef9e885c5cb76e81bbc350bacd8adbeb4b1725"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarWarna21.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "LayarWarna21",
+    "internalName": "LayarWarna21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "LayarWarna21 provider RC v4: source-backed Muvipro flow with CloudStream API-compatible card metadata and local extractors.",
+    "fileSize": 34967,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hisgloryco.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1bd81415df2f9534c17971ea2462fbcc16a4dba1c402edc3dd4b4743a26d40f5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Maonime.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "Maonime",
+    "internalName": "Maonime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Maonime - Streaming Anime Subtitle Indonesia",
+    "fileSize": 37700,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=maonime.com&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-7752c8923c003b37d7c508516ab5f25297e620551e21e8cd7f0a16f838674c18"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/MovieOn21.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "MovieOn21",
+    "internalName": "MovieOn21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "MovieOn21 provider v6 dengan kategori homepage dirapikan, metadata non-dewasa, dan resolver t21.press Utama/Hydra berbasis HAR.",
+    "fileSize": 57327,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.movieon21.mov&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-8d8a5bb39164820d6dac5ca389f762d56b65b03c242bfc73eab6ebdacebbb6d0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NgeFilm21Provider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "NgeFilm21Provider",
+    "internalName": "NgeFilm21Provider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "NgeFilm21 — Streaming Movie and TV Series",
+    "fileSize": 31477,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://new31.ngefilm.site/wp-content/uploads/2023/08/cropped-imageedit_8_4481000408-60x60.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-67de017dde366d25bdc75efbdd4491fa301bafdcbdba4dc43afc2709ca687bc1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NimeIndo.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "NimeIndo",
+    "internalName": "NimeIndo",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "NimeIndo - Nonton streaming anime dan donghua subtitle Indonesia",
+    "fileSize": 48788,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.nimeindo.org&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8aabf2ad50676fd95ffc472d8b773e5c166a26cd8ecf0dbcc661d5aca60f9f57"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Nomat.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Nomat",
+    "internalName": "Nomat",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nomat",
+    "fileSize": 21169,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nomat.asia&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-338c4f3425ee5fde19e3d051129e08bd410ccdc0dfadbfdefd3cfe357d666078"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Nonton01.cs3",
+    "status": 1,
+    "version": 16,
+    "name": "Nonton01",
+    "internalName": "Nonton01",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton01 provider aktif berbasis HAR: main source 01ntn.cc, detail DooPlay 91.208.197.221, playback Cinemaz dan 01Player/Abyss.",
+    "fileSize": 58591,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=01ntn.cc&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-f81e883f12e4272c5f3e49b7cfaf6d9a2571de70d3809ee9de9429f0f7bfaab6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NontonAnimeIDProvider.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "NontonAnimeIDProvider",
+    "internalName": "NontonAnimeIDProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "NontonAnimeID — Streaming Anime Subtitle Indonesia",
+    "fileSize": 41778,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s11.nontonanimeid.boats&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-777c4e60dbee51132fd8ae9e09ed258607149b9d5140f131d218de5d0b19ec9e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NontonDrakor.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "NontonDrakor",
+    "internalName": "NontonDrakor",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Provider CloudStream untuk NontonDrakor / Drakor ID - film dan serial TV subtitle Indonesia.",
+    "fileSize": 55040,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nonton.drakor-id.top&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-9fe4383f103d4da794b86a875255059640e4cd8b221124990ba0eb15dccb77a1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Oppadrama.cs3",
+    "status": 1,
+    "version": 19,
+    "name": "Oppadrama",
+    "internalName": "Oppadrama",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Oppadrama",
+    "fileSize": 21703,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.192&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-57f5844160636965531c0e623ac8d0a51d9a9ed9c1ecd13bf044d2135a94d0a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/PencuriMovieProvider.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "PencuriMovieProvider",
+    "internalName": "PencuriMovieProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "PencuriMovie — Streaming Movie and TV Series",
+    "fileSize": 17247,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww03.pencurimovie.bond&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-9de3a856ead0e357583cdcd6ba1e2ebe6f2dc89837ab97d4dbe9fdf3e6cede39"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Pmsm.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Pmsm",
+    "internalName": "Pmsm",
+    "authors": [
+      "sad25kag,Duro92"
+    ],
+    "description": "PMSM (Pencuri Movie Sub Malay)",
+    "fileSize": 25299,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-0af90207b5d2dfb42f1a4e1ef514dc2ce6650cdedc2965818b8d61c01c9a1810"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ReynimeProvider.cs3",
+    "status": 1,
+    "version": 27,
+    "name": "ReynimeProvider",
+    "internalName": "ReynimeProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Reynime provider split into plugin, provider, models, seeds, parser, extractor and utils with seed-first catalog, backend episode probing, and resilient playback extraction.",
+    "fileSize": 85199,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=reynime.my.id&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-220361e87b4bdc5c500258640d3e4a4f2abe230264c051ffb49481bfd54e1d83"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SaikoNime.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "SaikoNime",
+    "internalName": "SaikoNime",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "SaikoNime - Platform Nonton Anime Subtitle Indonesia",
+    "fileSize": 41691,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://saikonime.ink&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-d9c82cf63b62bc6f95566ed5dfac155c56beecce830f2409c33b013b227cc8ed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Samehadaku.cs3",
+    "status": 1,
+    "version": 35,
+    "name": "Samehadaku",
+    "internalName": "Samehadaku",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Samehadaku provider with split structure, official-domain fallback, website-matched categories, resilient detail parser, and playback resolver.",
+    "fileSize": 60408,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=samehadaku.care&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6b7456c81f0cdfd4c6032650e18e2d2deeabd93b57fc1a310bd65603d2cc856d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SarangFilm21.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "SarangFilm21",
+    "internalName": "SarangFilm21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Provider CloudStream untuk SarangFilm21.",
+    "fileSize": 40805,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://ui-avatars.com/api/?name=SarangFilm21&background=111111&color=ff0000&size=256&font-size=0.45",
+    "apiVersion": 1,
+    "fileHash": "sha256-266572f883e3174e106deeaf9021cb8d434114616ac0be984823756b152b1e1c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SaveFilm21.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "SaveFilm21",
+    "internalName": "SaveFilm21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "SaveFilm21 provider untuk streaming film dan series subtitle Indonesia dari new13.savefilm21info.com. Parser dibuat evidence-based dari source aktif dengan homepage/category cards, detail movie/series, multi-server playback (sf21.vidplayer.live, sf21.rpmvid.com), dan episode navigator via /eps/ path.",
+    "fileSize": 35459,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=new13.savefilm21info.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-04e44e09b985d4f2b4fdafd76e5870bf650c2beb9e43617b1c309410ebb3be16"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SontolFilmProvider.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "SontolFilmProvider",
+    "internalName": "SontolFilmProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "SontolFilm",
+    "fileSize": 24967,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sontolfilm.com&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-92f5fa2128dd7c3062fd98ab4b8a45f0919e3539da15157bf2c92be74e02ad51"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SoraStream.cs3",
+    "status": 1,
+    "version": 237,
+    "name": "SoraStream",
+    "internalName": "SoraStream",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "#1 best extention based on MultiAPI",
+    "fileSize": 183617,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-823691321e863ce614125411d878a68534d754ff632132fd2e12d8941c0d4ebf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/StreamPlay.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "StreamPlay",
+    "internalName": "StreamPlay",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "#1 best extention based on MultiAPI",
+    "fileSize": 958757,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "apiVersion": 1,
+    "fileHash": "sha256-6c1abdba268b9bca0699ca601c6b4f27f77d4dea8b28041bd1450bd0b587fadf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Terbit21.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Terbit21",
+    "internalName": "Terbit21",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Terbit21 - source movie dan tv series Indonesia berbasis evidence HAR",
+    "fileSize": 44961,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=162.244.95.227&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-663964996a324282eb3964098494a71a6c39a869012fb914a1b149f240f53f57"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ToonHub.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "ToonHub",
+    "internalName": "ToonHub",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "ToonHub4u Multi Language",
+    "fileSize": 26423,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6733b1b7971e608f758b3edf8d4a1742baf701bb8a2b1b54aad8613a4a482228"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Toonstream.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Toonstream",
+    "internalName": "Toonstream",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "ToonStream Multi Language",
+    "fileSize": 30866,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/toonstream.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-44ccd92c510feb1e2d127139843113a717a003ffe62596b5e67a8c3c4978a697"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/YLNime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "YLNime",
+    "internalName": "YLNime",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 30878,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ylnime.com&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-07f9d6715a9c971f4adcf2961978b05b71ee32e1d26740c37eb71c41eb8df89b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ZoronimeProvider.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "ZoronimeProvider",
+    "internalName": "ZoronimeProvider",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Zoronime",
+    "fileSize": 37287,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://zoronime.online&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-cc77befd080d7d460294babe44891518ae3cb91cdb90264b7e4805397bf4659c"
+  },
+  {
+    "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension/tree/master",
+    "fileSize": 74677,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Moviebox",
+    "description": "Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/master/Provider/Moviebox.cs3",
+    "name": "Moviebox"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=%size%",
+    "fileHash": "sha256-5294fb1ba12137befa5957edbc22e7b28f81382dd2cd5232896632ab1cfe5498",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 39884,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 3,
+    "internalName": "Anichin",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Anichin.cs3",
+    "name": "Anichin"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://arrowtv.net&sz=%size%",
+    "fileHash": "sha256-ff2b668e705d412bd2deaad2514da8375b0fdb3790bf36bd8f8c07506ab727d8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 22158,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "ArrowTV",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/ArrowTV.cs3",
+    "name": "ArrowTV"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://blurayufr.site&sz=%size%",
+    "fileHash": "sha256-7dfb532eaec5cd7ee0ad6d41292c55587a1724aa24ab1031c5312c886a536cf6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 27993,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "BlurayUFR",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/BlurayUFR.cs3",
+    "name": "BlurayUFR"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://ca3d.site&sz=%size%",
+    "fileHash": "sha256-314e7628a7efec6e0c323b225c3009e27b971631a140b619085e6765b4580b89",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 29969,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "CA3D",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/CA3D.cs3",
+    "name": "CA3D"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://gfymultimedx.online&sz=%size%",
+    "fileHash": "sha256-488d12386ff62cb0a3925e2c02f42721ee36d40c0962188600db327ea6ef80a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 23769,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "GfyMultimedx",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/GfyMultimedx.cs3",
+    "name": "GfyMultimedx"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hanime.tv&sz=%size%",
+    "fileHash": "sha256-080d92dd124103a551d7259b6f3d5bf02821ca4084c9e23c2ff3e8f4d8503abb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 26902,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Hanime",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Hanime.cs3",
+    "name": "Hanime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://z3.idlixku.com&sz=%size%",
+    "fileHash": "sha256-0497a6ce1fa057aba30f8df740d2407e43c05d9a386121aad094462fb0bab2cd",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 65498,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "Idlix",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Idlix.cs3",
+    "name": "Idlix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kuramanime.ink&sz=%size%",
+    "fileHash": "sha256-a2269ce649a81352bae8f08ed7ac0b341eecc3b4962b7330d852560c254c4805",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 27918,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 6,
+    "internalName": "Kuramanime",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Kuramanime.cs3",
+    "name": "Kuramanime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kuronime.sbs&sz=%size%",
+    "fileHash": "sha256-cdd7dd4a41ef1bedd2c431388a29ea41fa5cbd628a08f6664e8da4d920e2909e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 29530,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "Kuronime",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Kuronime.cs3",
+    "name": "Kuronime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://server-1.layar.asia&sz=%size%",
+    "fileHash": "sha256-4b0714463ead0bbb2f8a5b6384faa01893320bf511cd9224dff26f855dd7e61b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 40397,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "LayarAsia",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LayarAsia.cs3",
+    "name": "LayarAsia"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv9.nontondrama.my&sz=%size%",
+    "fileHash": "sha256-2062804f720a67ad000ae6190df4d3e0cfc682afebc0ee4ce907f9465890c7b5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 37662,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "LK21",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LK21.cs3",
+    "name": "LK21"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
+    "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 39615,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "MovieBox",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3",
+    "name": "MovieBox"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://nekopoi.care&sz=%size%",
+    "fileHash": "sha256-96a116a0eeb1cf89f19e013c4b482e65b23c816ae287d6a7d374ae243ae3471e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 27720,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "Nekopoi",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Nekopoi.cs3",
+    "name": "Nekopoi"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://nimegami.id&sz=%size%",
+    "fileHash": "sha256-26ab8c5cb5ed97d8565ff504d5244a163294891284d9d4f2f444f4e1b99a2d04",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 23306,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Nimegami",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Nimegami.cs3",
+    "name": "Nimegami"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://oploverz.ch&sz=%size%",
+    "fileHash": "sha256-f9fa99cfa801e46b4e47d5b562e6016313e6eacdff902c93cb5a9d30781d29d4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 33972,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 3,
+    "internalName": "Oploverz",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Oploverz.cs3",
+    "name": "Oploverz"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://otakudesu.blog&sz=%size%",
+    "fileHash": "sha256-b50a1ca6eaa8bbbac64addea05a57bb0581977a5569143bc0c0d270693177958",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 39471,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Otakudesu",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Otakudesu.cs3",
+    "name": "Otakudesu"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://pahe.ink&sz=%size%",
+    "fileHash": "sha256-c29c3bc3de4aca5a17ca21af0437ab0dac7bd4bfe7e3313f98819e7074342276",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 15681,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "Pahe",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Pahe.cs3",
+    "name": "Pahe"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://new1.pusatfilm21info.com&sz=%size%",
+    "fileHash": "sha256-0fc8b84c6edc3f7668cca8f8d193e110047da85405ce4e9ae23b22925834bd1a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 36967,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "PusatFilm",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/PusatFilm.cs3",
+    "name": "PusatFilm"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=http://159.89.250.250&sz=%size%",
+    "fileHash": "sha256-dd1c17e92b6365022f1add388299f8c509881f6854bafb492c2a3a894066373d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 18509,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Rebahin",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Rebahin.cs3",
+    "name": "Rebahin"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=http://167.71.237.49&sz=%size%",
+    "fileHash": "sha256-35de2780258d4f502f20f3ab15852964f63bb35a3b1dcb5d553f8505acfbc188",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 15783,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "SemiRebahin",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/SemiRebahin.cs3",
+    "name": "SemiRebahin"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://x6.sokuja.uk&sz=%size%",
+    "fileHash": "sha256-61b025aed7446405d8dd06edfbc88a3b949f93f095735f2b7b4c03df878af813",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 25242,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "Sokuja",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Sokuja.cs3",
+    "name": "Sokuja"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.tokusatsuindo.com&sz=%size%",
+    "fileHash": "sha256-5319683b2aa74bd9b69e800561b4689de0941b80ed2e9c4af8d95ba9a2d597c0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 37763,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "TokusatsuIndo",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/TokusatsuIndo.cs3",
+    "name": "TokusatsuIndo"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://yunshanid.site&sz=%size%",
+    "fileHash": "sha256-82acc0b59b04c215600933c74111f7adc3d8950834794aa88aa0c142befeb07a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 26770,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "YunshanID",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/YunshanID.cs3",
+    "name": "YunshanID"
+  },
+  {
+    "iconUrl": "https://i.ibb.co.com/9HDVpFFT/layarkaca.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "fileSize": 51923,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated",
+      "Asm0d3usX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "LayarKaca",
+    "description": "📺 Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarKaca.cs3",
+    "name": "LayarKaca"
+  },
+  {
+    "iconUrl": "https://i.ibb.co.com/Y7dqMBrr/pencurimovie.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "fileSize": 16517,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Phisher98",
+      "Asm0d3usX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Pencurimovie",
+    "description": "📺 Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pencurimovie.cs3",
+    "name": "Pencurimovie"
+  },
+  {
+    "iconUrl": "https://i.ibb.co.com/qFdDYpcD/pusatmovie.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "fileSize": 23941,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Asm0d3usX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Pusatmovie",
+    "description": "📺 Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pusatmovie.cs3",
+    "name": "Pusatmovie"
   }
 ]
