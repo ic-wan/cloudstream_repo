@@ -660,7 +660,7 @@ jobs:
               assigned = set()
               unknown = []
               for value in original_types:
-                  key = re.sub(r"\\s+", " ", value.casefold()).strip()
+                  key = re.sub(r"\s+", " ", value.casefold()).strip()
                   compact = re.sub(r"[^a-z0-9]+", "", key)
                   category = CATEGORY_MAP.get(key) or CATEGORY_MAP.get(compact)
                   if category:
@@ -700,7 +700,7 @@ jobs:
           }
           with open("kategori.json", "w", encoding="utf-8") as f:
               json.dump(category_document, f, ensure_ascii=False, indent=2)
-              f.write("\\n")
+              f.write("\n")
           category_summary = "; ".join(f"{name}={category_counts[name]}" for name in CATEGORY_ORDER if category_counts[name])
           print(f"Kategori URL dibuat: {len(category_index)}; perlu tinjauan: {category_review_count}")
           print("Distribusi kategori: " + category_summary)
