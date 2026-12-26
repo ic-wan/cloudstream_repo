@@ -11,6 +11,7 @@ on:
       - "plugins.json"
       - "hapus.txt"
       - "sumber.txt"
+      - "blokir-dewasa.json"
   workflow_dispatch:
 
 permissions:
@@ -245,6 +246,22 @@ jobs:
 
           plugins = load_json("plugins.json", list)
           archive = load_json("hapus.txt", list)
+          with open("blokir-dewasa.json", "r", encoding="utf-8") as f:
+              blocked_data = json.load(f)
+          if not isinstance(blocked_data, dict) or not isinstance(blocked_data.get("urls"), list):
+              raise SystemExit("blokir-dewasa.json rusak; hentikan agar entri terblokir tidak terimpor ulang.")
+          blocked_urls = {str(url).strip() for url in blocked_data["urls"] if str(url).strip()}
+
+          def is_nsfw(item):
+              values = item.get("tvTypes", []) if isinstance(item, dict) else []
+              if isinstance(values, str):
+                  values = [values]
+              return isinstance(values, list) and any(str(value).strip().casefold() == "nsfw" for value in values)
+
+          before_filter_count = len(plugins)
+          plugins = [item for item in plugins if str(item.get("url", "")).strip() not in blocked_urls and not is_nsfw(item)]
+          removed_existing_count = before_filter_count - len(plugins)
+          archive = [item for item in archive if str(item.get("url", "")).strip() not in blocked_urls and not is_nsfw(item)]
 
           # Fail-safe: setiap entri harus punya URL dan internalName.
           # URL harus unik. Konflik internalName lama dilaporkan, bukan dihapus,
@@ -270,6 +287,7 @@ jobs:
           archive = list(archive_by_url.values())
 
           report = []
+          report.append(f"- FILTER DEWASA: {removed_existing_count} entri NSFW dikeluarkan dari katalog; {len(blocked_urls)} URL berada dalam daftar blokir permanen.")
           discovery = load_json("discovery-summary.json", dict)
           report.append(f"- DISCOVERY: {discovery.get('search_candidates', 0)} kandidat, {len(discovery.get('verified_repositories', []))} repo Cloudstream Indonesia terverifikasi, {len(discovery.get('new_sources_added', []))} sumber baru ditambahkan.")
           for source in discovery.get("new_sources_added", []):
@@ -362,7 +380,11 @@ jobs:
           for item in candidates:
               url = str(item.get("url", "")).strip()
               name = str(item.get("internalName", "")).casefold()
-              if not url or not name or url in known_urls or url in seen_candidate_urls or name in known_names:
+              if is_nsfw(item):
+                  if url:
+                      blocked_urls.add(url)
+                  continue
+              if url in blocked_urls or not url or not name or url in known_urls or url in seen_candidate_urls or name in known_names:
                   continue
               seen_candidate_urls.add(url)
               new_candidates.append(item)
@@ -411,6 +433,9 @@ jobs:
               report.append("- PERINGATAN: internalName lama yang bertabrakan (tidak dihapus otomatis): " +
                              ", ".join(sorted(legacy_name_collisions)))
 
+          blocked_data["urls"] = sorted(blocked_urls)
+          blocked_data["reason"] = "Pengecualian permanen plugin NSFW; entri tidak dimasukkan kembali dari sumber."
+          save_json("blokir-dewasa.json", blocked_data)
           save_json("plugins.json", plugins)
           save_json("hapus.txt", archive)
 
@@ -757,15 +782,15 @@ jobs:
           category_map = {
               "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
               "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
-              "tv series": "Film & Serial", "asiandrama": "Drama Asia",
-              "cartoon": "Kartun & Animasi", "cartoons": "Kartun & Animasi",
-              "live": "TV Live", "tvlive": "TV Live", "live tv": "TV Live", "livetv": "TV Live",
-              "sport": "Live & Olahraga", "sports": "Live & Olahraga", "olahraga": "Live & Olahraga",
-              "documentary": "Dokumenter", "music": "Musik", "nsfw": "Dewasa",
+              "tv series": "Film & Serial", "asiandrama": "Film & Serial",
+              "cartoon": "Film & Serial", "cartoons": "Film & Serial",
+              "live": "TV & Live", "tvlive": "TV & Live", "live tv": "TV & Live", "livetv": "TV & Live",
+              "livestream": "TV & Live", "live stream": "TV & Live",
+              "sport": "TV & Live", "sports": "TV & Live", "olahraga": "TV & Live",
+              "documentary": "Dokumenter", "music": "Musik",
               "others": "Lainnya", "other": "Lainnya", "all": "Lainnya", "custommedia": "Lainnya",
           }
-          order = ["Anime & Donghua", "Film & Serial", "Drama Asia", "Kartun & Animasi",
-                   "TV Live", "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"]
+          order = ["Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"]
           counts = Counter()
           items = []
           review_count = 0
@@ -945,13 +970,13 @@ jobs:
         if: always()
         shell: bash
         run: |
-          if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt kategori.json | grep -q .; then
+          if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
             echo "Tidak ada perubahan yang perlu di-commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json hapus.txt README.md sumber.txt kategori.json
+          git add plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           # Rebase generated output on any newer main commit before pushing.
           # This prevents a stale workflow checkout from losing a concurrent update.
