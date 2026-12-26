@@ -23,7 +23,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -479,6 +479,183 @@ jobs:
           print("\n".join(audit))
           PY
 
+      - name: Cloudstream package compatibility and quality gate
+        id: quality
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import concurrent.futures
+          import hashlib
+          import io
+          import json
+          import re
+          import urllib.request
+          import zipfile
+          from collections import defaultdict
+          
+          LIMIT = 25 * 1024 * 1024
+          HEADERS = {"User-Agent": "cloudstream-catalog-quality-gate/1.0"}
+          with open("plugins.json", "r", encoding="utf-8") as f:
+              plugins = json.load(f)
+          if not isinstance(plugins, list):
+              raise SystemExit("plugins.json bukan array")
+          
+          def norm(value):
+              return re.sub(r"[^a-z0-9]+", "", str(value or "").casefold())
+          
+          def inspect(item):
+              url = str(item.get("url", "")).strip()
+              result = {"url": url, "ok": False, "errors": [], "warnings": [], "manifest": None}
+              if not url.startswith("https://"):
+                  result["errors"].append("URL bukan HTTPS")
+                  return item, result, None
+              try:
+                  req = urllib.request.Request(url, headers=HEADERS)
+                  with urllib.request.urlopen(req, timeout=25) as response:
+                      body = response.read(LIMIT + 1)
+                  if len(body) > LIMIT:
+                      raise ValueError("paket melebihi 25 MiB")
+                  with zipfile.ZipFile(io.BytesIO(body)) as zf:
+                      bad = zf.testzip()
+                      if bad:
+                          raise ValueError("CRC ZIP gagal: " + bad)
+                      manifests = [n for n in zf.namelist()
+                                   if n.replace("\\", "/").split("/")[-1].casefold() == "manifest.json"]
+                      if len(manifests) != 1:
+                          raise ValueError(f"harus ada tepat satu manifest.json; ditemukan {len(manifests)}")
+                      manifest = json.loads(zf.read(manifests[0]).decode("utf-8-sig"))
+                      if not isinstance(manifest, dict):
+                          raise ValueError("manifest bukan objek JSON")
+                  required = ("name", "version", "apiVersion")
+                  missing = [key for key in required if manifest.get(key) in (None, "", [])]
+                  if missing:
+                      result["errors"].append("manifest kehilangan field wajib: " + ", ".join(missing))
+                  try:
+                      if int(manifest.get("version", 0)) < 1 or int(manifest.get("apiVersion", 0)) < 1:
+                          result["errors"].append("version/apiVersion harus bilangan positif")
+                  except (TypeError, ValueError):
+                      result["errors"].append("version/apiVersion bukan angka valid")
+                  manifest_internal = str(manifest.get("internalName", "")).strip()
+                  catalog_internal = str(item.get("internalName", "")).strip()
+                  if manifest_internal and catalog_internal and norm(manifest_internal) != norm(catalog_internal):
+                      result["errors"].append(f"internalName katalog/manifest berbeda: {catalog_internal} != {manifest_internal}")
+                  manifest_name = str(manifest.get("name", "")).strip()
+                  catalog_name = str(item.get("name", "")).strip()
+                  if manifest_name and catalog_name and norm(manifest_name) != norm(catalog_name):
+                      result["warnings"].append(f"name katalog/manifest berbeda: {catalog_name} / {manifest_name}")
+                  if not manifest.get("authors"):
+                      result["warnings"].append("authors kosong")
+                  if not str(manifest.get("description", "")).strip():
+                      result["warnings"].append("description manifest kosong")
+                  if not manifest.get("language"):
+                      result["warnings"].append("language tidak dicantumkan")
+                  if not manifest.get("tvTypes"):
+                      result["warnings"].append("tvTypes tidak dicantumkan")
+                  result["manifest"] = manifest
+                  result["sha256"] = hashlib.sha256(body).hexdigest()
+                  result["fileSize"] = len(body)
+                  result["ok"] = not result["errors"]
+              except Exception as exc:
+                  result["errors"].append(f"{type(exc).__name__}: {exc}")
+              return item, result, body
+          
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              inspected = list(pool.map(inspect, plugins))
+          
+          error_count = warning_count = repaired_count = passed_count = 0
+          changed = False
+          by_internal = defaultdict(list)
+          by_display = defaultdict(list)
+          for item, result, body in inspected:
+              if result["ok"]:
+                  passed_count += 1
+                  manifest = result.get("manifest") or {}
+                  # Safe repairs only: refresh artifact facts and fill blank catalog metadata
+                  # from the package manifest. Never overwrite a non-empty identity/claim.
+                  if item.get("fileSize") != result.get("fileSize"):
+                      item["fileSize"] = result["fileSize"]; changed = True; repaired_count += 1
+                  expected_hash = "sha256-" + result["sha256"]
+                  if item.get("fileHash") != expected_hash:
+                      item["fileHash"] = expected_hash; changed = True; repaired_count += 1
+                  for key in ("name", "version", "apiVersion", "authors", "description",
+                              "language", "tvTypes", "iconUrl"):
+                      if item.get(key) in (None, "", [] ) and manifest.get(key) not in (None, "", []):
+                          item[key] = manifest[key]; changed = True; repaired_count += 1
+              else:
+                  error_count += 1
+              warning_count += len(result["warnings"])
+              internal = norm(item.get("internalName"))
+              display = norm(item.get("name"))
+              if internal:
+                  by_internal[internal].append((item, result))
+              if display:
+                  by_display[display].append((item, result))
+              for message in result["errors"]:
+                  print(f"::error title=Package validation::{item.get('internalName')} — {message}")
+              for message in result["warnings"]:
+                  print(f"::warning title=Metadata quality::{item.get('internalName')} — {message}")
+          
+          # Provider collision policy: remove only byte-identical duplicate packages.
+          # Different binaries sharing an internalName are retained and escalated;
+          # deleting/renaming them automatically could break a legitimate provider.
+          remove_urls = set()
+          collision_count = 0
+          for key, group in by_internal.items():
+              if len(group) < 2:
+                  continue
+              hashes = {entry[1].get("sha256") for entry in group if entry[1].get("sha256")}
+              if len(hashes) == 1 and all(entry[1].get("ok") for entry in group):
+                  ordered = sorted(group, key=lambda pair: (
+                      bool(pair[0].get("description")), bool(pair[0].get("iconUrl")),
+                      str(pair[0].get("url", ""))))
+                  for duplicate, _ in ordered[1:]:
+                      remove_urls.add(str(duplicate.get("url", "")).strip())
+              else:
+                  collision_count += 1
+                  names = ", ".join(str(pair[0].get("name") or pair[0].get("internalName")) for pair in group)
+                  print(f"::warning title=Provider internalName collision::{key}: {names}; binaries berbeda, perlu verifikasi manual.")
+          for key, group in by_display.items():
+              unique_internal = {norm(pair[0].get("internalName")) for pair in group}
+              if len(group) > 1 and len(unique_internal) > 1:
+                  print(f"::warning title=Provider display-name collision::{key}: " +
+                        ", ".join(str(pair[0].get("internalName")) for pair in group))
+                  collision_count += 1
+          
+          if remove_urls:
+              plugins = [item for item in plugins if str(item.get("url", "")).strip() not in remove_urls]
+              changed = True
+              print(f"::notice::Menghapus {len(remove_urls)} entri duplikat identik (binary sama).")
+          if changed:
+              with open("plugins.json", "w", encoding="utf-8") as f:
+                  json.dump(plugins, f, ensure_ascii=False, indent=2)
+                  f.write("\n")
+          
+          report = [
+              "# Laporan kompatibilitas, metadata, manifest, dan provider",
+              "",
+              f"- Paket diperiksa: {len(inspected)}",
+              f"- Lolos pemeriksaan struktur/manifest: {passed_count}",
+              f"- Gagal pemeriksaan kompatibilitas statis: {error_count}",
+              f"- Peringatan metadata: {warning_count}",
+              f"- Perbaikan metadata/fakta paket: {repaired_count}",
+              f"- Konflik provider yang perlu verifikasi: {collision_count}",
+              f"- Duplikat binary identik dihapus: {len(remove_urls)}",
+              "",
+              "Catatan: ini adalah pemeriksaan kompatibilitas statis terhadap ZIP/manifest dan metadata. Ini bukan eksekusi plugin di aplikasi Android Cloudstream; pengujian runtime memerlukan emulator/perangkat Android dengan aplikasi Cloudstream.",
+              "",
+              "## Detail paket",
+          ]
+          for item, result, _ in inspected:
+              state = "PASS" if result["ok"] else "FAIL"
+              report.append(f"- **{state} — {item.get('internalName')}**: " +
+                            ("; ".join(result["errors"] + result["warnings"]) or "ZIP dan manifest valid"))
+          with open("quality-report.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(report) + "\n")
+          print("\n".join(report))
+          if error_count:
+              raise SystemExit(f"{error_count} paket gagal validasi statis; workflow ditandai gagal agar masalah tidak tersembunyi.")
+          PY
+          
       - name: Upload sync report
         uses: actions/upload-artifact@v4
         with:
