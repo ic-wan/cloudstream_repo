@@ -67,14 +67,14 @@ Dokumentasi ini mengikuti kondisi repository yang telah diperiksa dan harus dipe
 
 ## Sinkronisasi katalog otomatis
 
-GitHub Actions menjalankan sinkronisasi setiap hari pukul **03.00 WIB** (20.00 UTC). Workflow juga dapat dijalankan manual melalui tab Actions.
+GitHub Actions menjalankan discovery repository dan sinkronisasi setiap hari pukul **03.00 WIB** (20.00 UTC). Discovery berjalan sebagai langkah pertama setelah checkout dan sebelum audit katalog. Workflow juga dapat dijalankan manual melalui tab Actions.
 
 Urutan kerja setiap eksekusi:
 
 1. Memeriksa seluruh URL pada `plugins.json`. Hanya HTTP 404/410 yang terkonfirmasi setelah percobaan ulang yang dipindahkan sebagai objek metadata lengkap ke `hapus.txt`.
 2. Memeriksa seluruh URL dalam `hapus.txt`. Paket yang kembali dapat diunduh dan ZIP-nya valid dipulihkan ke `plugins.json`, selama tidak menimbulkan duplikasi.
-3. Membaca setiap URL `repo.json` pada `sumber.txt`, mengikuti `pluginLists`, lalu menambahkan plugin baru yang berstatus aktif, lolos pemeriksaan ZIP, dan tidak tercatat di katalog maupun arsip.
-4. Memvalidasi keunikan URL dan `internalName`, memperbarui laporan status otomatis di README, lalu membuat commit jika ada perubahan.
+3. Sebelum audit, mencari repository publik GitHub yang terkait Cloudstream dan memiliki kata kunci `indo` atau `indonesia` pada nama/deskripsi. Hanya repository aktif dengan `repo.json` valid dan `pluginLists` HTTPS yang ditambahkan ke `sumber.txt`; repository yang sudah tercatat tidak ditambahkan ulang.\n4. Membaca setiap URL `repo.json` pada `sumber.txt`, mengikuti `pluginLists`, lalu menambahkan plugin baru yang berstatus aktif, lolos pemeriksaan ZIP, dan tidak tercatat di katalog maupun arsip.
+5. Memvalidasi keunikan URL dan `internalName`, memperbarui laporan status otomatis di README, lalu membuat commit jika ada perubahan.
 
 **Kebijakan aman:** HTTP 403, 429, timeout, kegagalan jaringan, respons tidak valid, dan hasil yang belum pasti tidak dianggap sebagai URL mati. Plugin yang belum dapat dipastikan dipertahankan atau tidak ditambahkan sampai lolos pemeriksaan. Duplikasi URL akan mencegah commit. Plugin baru yang `internalName`-nya sudah ada akan dilewati; konflik nama lama hanya dilaporkan agar tidak menghapus provider yang mungkin memang berbeda.
 
