@@ -71,9 +71,9 @@ jobs:
               source_text = f.read()
           existing_repo_ids = set()
           for existing_url in source_text.splitlines():
-                parts = existing_url.strip().split("/")
-                if len(parts) >= 7 and parts[2].lower() == "raw.githubusercontent.com" and parts[-1] == "repo.json":
-                    existing_repo_ids.add((parts[3] + "/" + parts[4]).casefold())
+              parts = existing_url.strip().split("/")
+              if len(parts) >= 7 and parts[2].lower() == "raw.githubusercontent.com" and parts[-1] == "repo.json":
+                  existing_repo_ids.add((parts[3] + "/" + parts[4]).casefold())
           found_repositories = {}
           search_errors = []
 
@@ -99,8 +99,8 @@ jobs:
           added = []
           verified = []
           for full_name, repo in sorted(found_repositories.items()):
-          if full_name in existing_repo_ids:
-              continue
+              if full_name in existing_repo_ids:
+                  continue
               branches = list(dict.fromkeys([
                   str(repo.get("default_branch") or "main"), "builds", "master", "main"
               ]))
