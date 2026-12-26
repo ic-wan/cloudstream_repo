@@ -69,7 +69,7 @@ jobs:
 
           with open("sumber.txt", "r", encoding="utf-8") as f:
               source_text = f.read()
-          existing_urls = set(re.findall(r"https://raw\\.githubusercontent\\.com/[^\\s<>\\"]+?repo\\.json", source_text))
+          existing_urls = set(re.findall(r"https://raw\.githubusercontent\.com/[^\s<>\"]+?repo\.json", source_text))
           found_repositories = {}
           search_errors = []
 
@@ -113,7 +113,7 @@ jobs:
                       if repo_url not in existing_urls:
                           label = repo["full_name"]
                           with open("sumber.txt", "a", encoding="utf-8") as f:
-                              f.write(f"\\nGitHub discovery - {label}:\\n{repo_url}\\n")
+                              f.write(f"\nGitHub discovery - {label}:\n{repo_url}\n")
                           existing_urls.add(repo_url)
                           added.append({"repository": label, "repo_url": repo_url,
                                         "plugin_lists": len(valid_lists)})
@@ -129,9 +129,9 @@ jobs:
           }
           with open("discovery-summary.json", "w", encoding="utf-8") as f:
               json.dump(summary, f, ensure_ascii=False, indent=2)
-              f.write("\\n")
+              f.write("\n")
           print(json.dumps(summary, ensure_ascii=False, indent=2))
-          print(f"\\n::notice::Discovery verified {len(verified)} repositories; added {len(added)} new source(s).")
+          print(f"\n::notice::Discovery verified {len(verified)} repositories; added {len(added)} new source(s).")
           PY
 
       - name: Audit, restore, import sources, and update README
