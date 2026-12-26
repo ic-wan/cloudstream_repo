@@ -323,7 +323,7 @@ jobs:
                   remaining_archive.append(item)
                   if result["state"] == "uncertain":
                       uncertain_count += 1
-                      report.append(f"- ARSIP TIDAK PASTI, tetap dihapus {item.get('internalName')}: {result['detail']}")
+                      report.append(f"- ARSIP TIDAK PASTI, tetap berada di hapus.txt {item.get('internalName')}: {result['detail']}")
                   elif result["state"] == "active":
                       report.append(f"- ARSIP AKTIF TIDAK DIPULIHKAN karena URL/nama sudah ada: {item.get('internalName')}")
           archive = remaining_archive
@@ -613,8 +613,11 @@ jobs:
                   continue
               hashes = {entry[1].get("sha256") for entry in group if entry[1].get("sha256")}
               if len(hashes) == 1 and all(entry[1].get("ok") for entry in group):
+                  # Keep the most complete catalog entry when binaries are identical.
                   ordered = sorted(group, key=lambda pair: (
-                      bool(pair[0].get("description")), bool(pair[0].get("iconUrl")),
+                      -bool(pair[0].get("description")), -bool(pair[0].get("iconUrl")),
+                      -len(str(pair[0].get("description") or "")),
+                      -len(str(pair[0].get("iconUrl") or "")),
                       str(pair[0].get("url", ""))))
                   for duplicate, _ in ordered[1:]:
                       remove_urls.add(str(duplicate.get("url", "")).strip())
@@ -703,18 +706,26 @@ jobs:
                   ("Konflik provider yang perlu verifikasi", "provider_conflicts"),
                   ("Duplikat binary identik dihapus", "identical_duplicates_removed"),
               ):
-                  match = re.search(r"^- " + re.escape(label) + r": \*\*(.*?)\*\*", report, re.M)
+                  match = re.search(r"^- " + re.escape(label) + r":\s*(?:\*\*)?([^*\r\n]+?)(?:\*\*)?\s*$", report, re.M)
                   if match:
                       metrics[key] = match.group(1)
           
-          outcome = "BERHASIL" if sync == "success" and quality == "success" else "PERLU PERHATIAN"
+          try:
+              static_fail = int(metrics.get("static_fail", "0"))
+              metadata_warnings = int(metrics.get("metadata_warnings", "0"))
+              provider_conflicts = int(metrics.get("provider_conflicts", "0"))
+          except ValueError:
+              static_fail = metadata_warnings = provider_conflicts = 1
+          has_findings = static_fail > 0 or metadata_warnings > 0 or provider_conflicts > 0
+          outcome = "BERHASIL" if sync == "success" and quality == "success" and not has_findings else "PERLU PERHATIAN"
+          quality_label = quality.upper() + (" — ADA TEMUAN" if has_findings else "")
           lines = [
               "<!-- AUTO-WORKFLOW-FINAL:START -->",
               "## Status akhir workflow harian",
               "",
               f"- Pemeriksaan terakhir: **{now:%Y-%m-%d %H:%M:%S WIB}**",
               f"- Sinkronisasi katalog: **{sync.upper()}**",
-              f"- Quality gate: **{quality.upper()}**",
+              f"- Quality gate: **{quality_label}**",
               f"- Status keseluruhan: **{outcome}**",
           ]
           if run_id and repo:
