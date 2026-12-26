@@ -81,7 +81,7 @@ Urutan kerja setiap eksekusi:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-26 07:54:17 WIB**
+- Terakhir dijalankan: **2026-12-26 08:09:05 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
 - Plugin aktif di katalog: **848**
 - Repo sumber baru ditemukan: **0**
@@ -100,11 +100,12 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2026-12-26 07:54:34 WIB**
+- Pemeriksaan terakhir: **2026-12-26 08:09:14 WIB**
 - Sinkronisasi katalog: **SUCCESS**
 - Quality gate: **SUCCESS — ADA TEMUAN**
 - Status keseluruhan: **PERLU PERHATIAN**
-- [Detail GitHub Actions run #51873355713](https://github.com/ic-wan/cloudstream_repo/actions/runs/51873355713)
+- [Detail GitHub Actions run #51874976018](https://github.com/ic-wan/cloudstream_repo/actions/runs/51874976018)
+- [Indeks kategori setiap URL](kategori.json)
 
 **Hasil pemeriksaan kualitas terakhir:**
 - Paket diperiksa: **848**
@@ -114,6 +115,9 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 - Perbaikan metadata: **0**
 - Konflik provider: **5**
 - Duplikat identik dibersihkan: **0**
+- URL dikategorikan: **848**
+- URL perlu tinjauan kategori: **46**
+- Distribusi kategori: **Anime & Donghua=331; Film & Serial=413; Drama Asia=153; Kartun & Animasi=50; TV Live=52; Dokumenter=24; Musik=2; Dewasa=189; Lainnya=46**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->
