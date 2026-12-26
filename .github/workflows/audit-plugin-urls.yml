@@ -703,7 +703,7 @@ jobs:
                   ("Konflik provider yang perlu verifikasi", "provider_conflicts"),
                   ("Duplikat binary identik dihapus", "identical_duplicates_removed"),
               ):
-                  match = re.search(r"^- " + re.escape(label) + r": \\*\\*(.*?)\\*\\*", report, re.M)
+                  match = re.search(r"^- " + re.escape(label) + r": \*\*(.*?)\*\*", report, re.M)
                   if match:
                       metrics[key] = match.group(1)
           
@@ -740,7 +740,7 @@ jobs:
               "Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.",
               "<!-- AUTO-WORKFLOW-FINAL:END -->",
           ])
-          block = "\\n".join(lines)
+          block = "\n".join(lines)
           start = "<!-- AUTO-WORKFLOW-FINAL:START -->"
           end = "<!-- AUTO-WORKFLOW-FINAL:END -->"
           if start in readme and end in readme:
@@ -748,7 +748,7 @@ jobs:
               _, after = rest.split(end, 1)
               readme = before + block + after
           else:
-              readme = readme.rstrip() + "\\n\\n" + block + "\\n"
+              readme = readme.rstrip() + "\n\n" + block + "\n"
           with open(path, "w", encoding="utf-8") as f:
               f.write(readme)
           print("README diperbarui dengan hasil akhir workflow.")
