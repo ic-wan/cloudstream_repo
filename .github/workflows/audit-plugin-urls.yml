@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/audit-plugin-urls.yml"
       - "plugins.json"
+      - "list_provider.json"
       - "hapus.txt"
       - "sumber.txt"
       - "blokir-dewasa.json"
@@ -35,7 +36,78 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Discover Indonesian Cloudstream repositories
+      - name: Apply provider control list
+        id: provider_control
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json
+
+          ALLOWED_LANGUAGES = {"id", "en"}
+          ALLOWED_CATEGORIES = {"Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"}
+          with open("list_provider.json", "r", encoding="utf-8") as f:
+              control = json.load(f)
+          if not isinstance(control, dict) or control.get("schemaVersion") != 1:
+              raise SystemExit("list_provider.json schemaVersion tidak valid")
+          rows = control.get("providers")
+          if not isinstance(rows, list) or not rows:
+              raise SystemExit("list_provider.json providers harus berupa array non-kosong")
+          seen_numbers, seen_urls, by_url = set(), set(), {}
+          for row in rows:
+              if not isinstance(row, dict):
+                  raise SystemExit("Setiap provider harus berupa objek JSON")
+              number = row.get("nomor")
+              name = str(row.get("nama", "")).strip()
+              url = str(row.get("url", "")).strip()
+              language = str(row.get("language", "")).strip().lower()
+              categories = row.get("kategori")
+              if not isinstance(number, int) or number < 1 or number in seen_numbers:
+                  raise SystemExit(f"nomor provider tidak valid/duplikat: {number}")
+              if not name or not url.startswith("https://"):
+                  raise SystemExit(f"nama/url provider tidak valid pada nomor {number}")
+              if language not in ALLOWED_LANGUAGES:
+                  raise SystemExit(f"language harus id/en: nomor {number} = {language!r}")
+              if not isinstance(categories, list) or not categories or any(x not in ALLOWED_CATEGORIES for x in categories):
+                  raise SystemExit(f"kategori tidak valid pada nomor {number}: {categories}")
+              if len(categories) != len(set(categories)):
+                  raise SystemExit(f"kategori duplikat pada nomor {number}")
+              if url in seen_urls:
+                  raise SystemExit(f"URL provider duplikat: {url}")
+              seen_numbers.add(number); seen_urls.add(url); by_url[url] = row
+
+          with open("plugins.json", "r", encoding="utf-8") as f:
+              plugins = json.load(f)
+          if not isinstance(plugins, list):
+              raise SystemExit("plugins.json bukan array")
+          before = len(plugins); updated = 0; retained = []
+          for plugin in plugins:
+              if not isinstance(plugin, dict):
+                  raise SystemExit("plugins.json berisi entri bukan objek")
+              url = str(plugin.get("url", "")).strip()
+              language = str(plugin.get("language", "")).strip().lower()
+              if language not in ALLOWED_LANGUAGES:
+                  continue
+              row = by_url.get(url)
+              if row:
+                  if plugin.get("name") != row["nama"]:
+                      plugin["name"] = row["nama"]; updated += 1
+                  if plugin.get("language") != row["language"]:
+                      plugin["language"] = row["language"]; updated += 1
+              retained.append(plugin)
+          urls = [str(x.get("url", "")).strip() for x in retained]
+          if len(urls) != len(set(urls)):
+              raise SystemExit("Duplikasi URL di plugins.json; perubahan dibatalkan")
+          with open("plugins.json", "w", encoding="utf-8") as f:
+              json.dump(retained, f, ensure_ascii=False, indent=2); f.write("\\n")
+          matched = sum(1 for url in by_url if any(str(x.get("url", "")).strip() == url for x in retained))
+          print(f"Provider sebelum filter: {before}")
+          print(f"Provider setelah filter id/en: {len(retained)}")
+          print(f"Perubahan nama/bahasa diterapkan: {updated}")
+          print(f"Baris kontrol cocok dengan katalog: {matched}/{len(rows)}")
+          print("Kategori dioverride di kategori.json; tvTypes CloudStream tidak ditimpa.")
+          PY
+
+      - name: Discover Indonesian and English Cloudstream repositories
         id: discover
         env:
           GH_TOKEN: ${{ github.token }}
@@ -57,14 +129,16 @@ jobs:
               "X-GitHub-Api-Version": "2022-11-28",
               "User-Agent": "cloudstream-indonesian-repo-discovery/1.0",
           }
-          RAW_HEADERS = {"User-Agent": "cloudstream-indonesian-repo-discovery/1.0"}
-          KEYWORDS = ("indo", "indonesia")
-          # Let GitHub's repository search filter README matches. Avoid serially
-          # downloading multiple README filenames/branches for every candidate.
+          RAW_HEADERS = {"User-Agent": "cloudstream-bilingual-repo-discovery/1.0"}
+          # GitHub language: filters programming language, not provider content.
+          # Search bilingual project terms, then inspect provider metadata for id/en.
           queries = (
               "cloudstream in:name,description",
-              "cloudstream indo in:readme",
+              "cloudstream extension in:readme",
+              "cloudstream plugin in:readme",
               "cloudstream indonesia in:readme",
+              "cloudstream indo in:readme",
+              "cloudstream english in:readme",
           )
 
           def request_json(url, headers):
@@ -93,10 +167,8 @@ jobs:
                       name = str(repo.get("name", ""))
                       full_name = str(repo.get("full_name", ""))
                       description = str(repo.get("description") or "")
-                      searchable_identity = (name + " " + full_name + " " + description).casefold()
                       if repo.get("archived") or repo.get("disabled") or not full_name:
                           continue
-                      repo["_identity_keyword_match"] = any(word in searchable_identity for word in KEYWORDS)
                       key = full_name.casefold()
                       if "in:readme" in query:
                           readme_query_matches.add(key)
@@ -113,9 +185,7 @@ jobs:
               branches = list(dict.fromkeys([
                   str(repo.get("default_branch") or "main"), "builds", "master", "main"
               ]))
-              keyword_match = bool(repo.get("_identity_keyword_match")) or full_name in readme_query_matches
-              if not keyword_match:
-                  continue
+              # Accept only repositories containing at least one id/en provider.
               for branch in branches:
                   repo_url = f"https://raw.githubusercontent.com/{repo['full_name']}/{branch}/repo.json"
                   try:
@@ -126,8 +196,23 @@ jobs:
                       valid_lists = [x for x in plugin_lists if isinstance(x, str) and x.startswith("https://")]
                       if not valid_lists:
                           continue
+                      eligible_languages = set()
+                      for list_url in valid_lists:
+                          try:
+                              plugin_entries = request_json(list_url, RAW_HEADERS)
+                              if isinstance(plugin_entries, list):
+                                  for entry in plugin_entries:
+                                      if isinstance(entry, dict):
+                                          lang = str(entry.get("language", "")).strip().lower()
+                                          if lang in ("id", "en"):
+                                              eligible_languages.add(lang)
+                          except Exception:
+                              continue
+                      if not eligible_languages:
+                          continue
                       verified.append({"repository": repo["full_name"], "repo_url": repo_url,
-                                       "plugin_lists": len(valid_lists)})
+                                       "plugin_lists": len(valid_lists),
+                                       "eligible_languages": sorted(eligible_languages)})
                       label = repo["full_name"]
                       with open("sumber.txt", "a", encoding="utf-8") as f:
                           f.write(f"\nGitHub discovery - {label}:\n{repo_url}\n")
@@ -246,7 +331,12 @@ jobs:
                   return list(pool.map(one, items))
 
           plugins = load_json("plugins.json", list)
+          allowed_languages = {"id", "en"}
+          before_language_filter = len(plugins)
+          plugins = [item for item in plugins if str(item.get("language", "")).strip().lower() in allowed_languages]
+          report_language_removed = before_language_filter - len(plugins)
           archive = load_json("hapus.txt", list)
+          archive = [item for item in archive if str(item.get("language", "")).strip().lower() in allowed_languages]
           with open("blokir-dewasa.json", "r", encoding="utf-8") as f:
               blocked_data = json.load(f)
           if not isinstance(blocked_data, dict) or not isinstance(blocked_data.get("urls"), list):
@@ -303,6 +393,7 @@ jobs:
           archive = list(archive_by_url.values())
 
           report = []
+          report.append(f"- FILTER BAHASA: {report_language_removed} entri non-id/en atau tanpa bahasa dikeluarkan; hanya id/en diterima.")
           report.append(f"- FILTER DEWASA: {removed_existing_count} entri NSFW dikeluarkan dari katalog; {len(blocked_urls)} URL berada dalam daftar blokir permanen.")
           report.append(f"- FILTER KUALITAS: {len(blocked_quality_urls)} URL ditolak permanen karena gagal validasi statis.")
           discovery = load_json("discovery-summary.json", dict)
@@ -397,6 +488,9 @@ jobs:
           for item in candidates:
               url = str(item.get("url", "")).strip()
               name = str(item.get("internalName", "")).casefold()
+              language = str(item.get("language", "")).strip().lower()
+              if language not in allowed_languages:
+                  continue
               if is_nsfw(item):
                   if url:
                       blocked_urls.add(url)
@@ -690,6 +784,9 @@ jobs:
           CATEGORY_ORDER = [
               "Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"
           ]
+          with open("list_provider.json", "r", encoding="utf-8") as f:
+              provider_control = json.load(f)
+          category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
           category_counts = {name: 0 for name in CATEGORY_ORDER}
           category_index = []
           category_review_count = 0
@@ -719,7 +816,13 @@ jobs:
               unclassified = not assigned
               if unknown or unclassified:
                   assigned.add("Lainnya")
-              categories = [name for name in CATEGORY_ORDER if name in assigned]
+              categories = category_overrides.get(str(item.get("url", "")).strip())
+              if categories is None:
+                  categories = [name for name in CATEGORY_ORDER if name in assigned]
+              else:
+                  categories = [name for name in CATEGORY_ORDER if name in set(categories)]
+              if not categories:
+                  categories = ["Lainnya"]
               for name in categories:
                   category_counts[name] += 1
               needs_review = not original_types
@@ -792,6 +895,9 @@ jobs:
           if not isinstance(plugins, list):
               raise SystemExit("plugins.json bukan array; indeks kategori tidak diperbarui")
 
+          with open("list_provider.json", "r", encoding="utf-8") as f:
+              provider_control = json.load(f)
+          category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
           category_map = {
               "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
               "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
@@ -830,7 +936,13 @@ jobs:
               unclassified = not assigned
               if unknown or unclassified:
                   assigned.add("Lainnya")
-              categories = [name for name in order if name in assigned]
+              categories = category_overrides.get(str(plugin.get("url", "")).strip())
+              if categories is None:
+                  categories = [name for name in order if name in assigned]
+              else:
+                  categories = [name for name in order if name in set(categories)]
+              if not categories:
+                  categories = ["Lainnya"]
               for name in categories:
                   counts[name] += 1
               needs_review = not original
@@ -842,9 +954,36 @@ jobs:
                   "needsReview": needs_review,
               })
 
+          # Keep stable nomor values and append IDs for newly imported providers.
+          control_rows = provider_control.get("providers", [])
+          control_by_url = {str(row["url"]).strip(): row for row in control_rows}
+          next_number = max(int(provider_control.get("nextNomor", 1)),
+                            max((int(row.get("nomor", 0)) for row in control_rows), default=0) + 1)
+          final_rows = []
+          item_by_url = {str(item.get("url", "")).strip(): item for item in items}
+          for plugin in plugins:
+              url = str(plugin.get("url", "")).strip()
+              if url in control_by_url:
+                  row = dict(control_by_url[url])
+                  row["internalName"] = str(plugin.get("internalName", ""))
+              else:
+                  index_item = item_by_url[url]
+                  row = {"nomor": next_number,
+                         "nama": str(plugin.get("name") or plugin.get("internalName") or url),
+                         "kategori": list(index_item["categories"]),
+                         "language": str(plugin.get("language", "")).strip().lower(),
+                         "url": url, "internalName": str(plugin.get("internalName", ""))}
+                  next_number += 1
+              final_rows.append(row)
+          provider_control["nextNomor"] = next_number
+          provider_control["providers"] = sorted(final_rows, key=lambda row: int(row["nomor"]))
+          with open("list_provider.json", "w", encoding="utf-8") as f:
+              json.dump(provider_control, f, ensure_ascii=False, indent=2); f.write("\\n")
+          print(f"Daftar kontrol provider diperbarui: {len(final_rows)} provider; nomor berikutnya {next_number}.")
+
           result = {
               "schemaVersion": 1,
-              "description": "Indeks kategori konten terstandardisasi per URL. Sumber klasifikasi: tvTypes pada plugins.json; metadata asli tidak diubah.",
+              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli di plugins.json tetap dipertahankan.",
               "categories": [{"name": name, "urlCount": counts[name]} for name in order],
               "urlCount": len(items), "needsReviewCount": review_count, "items": items,
           }
@@ -980,13 +1119,13 @@ jobs:
         if: always()
         shell: bash
         run: |
-          if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
+          if ! git status --porcelain -- plugins.json list_provider.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
             echo "Tidak ada perubahan yang perlu di-commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json blokir-kualitas.json
+          git add plugins.json list_provider.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json blokir-kualitas.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           # Rebase generated output on any newer main commit before pushing.
           # This prevents a stale workflow checkout from losing a concurrent update.
