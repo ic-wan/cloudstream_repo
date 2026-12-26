@@ -45,7 +45,7 @@ jobs:
           import json
 
           ALLOWED_LANGUAGES = {"id", "en"}
-          ALLOWED_CATEGORIES = {"Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"}
+          ALLOWED_CATEGORIES = {"Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"}
           ADULT_NAME_TERMS = (
               "porn", "porno", "bokep", "hentai", "xxx", "erotic", "adult", "nsfw",
               "jav", "xhamster", "xvideos", "porhub", "pornhub", "missav", "redtube",
@@ -867,19 +867,19 @@ jobs:
           # Build a separate normalized category index for every catalog URL.
           # Keep plugins.json tvTypes untouched: CloudStream consumes that schema.
           CATEGORY_MAP = {
-              "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
-              "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
-              "tv series": "Film & Serial", "asiandrama": "Film & Serial",
-              "cartoon": "Film & Serial", "cartoons": "Film & Serial",
-              "live": "TV & Live", "tvlive": "TV & Live", "live tv": "TV & Live", "livetv": "TV & Live",
-              "livestream": "TV & Live", "live stream": "TV & Live",
-              "sport": "TV & Live", "sports": "TV & Live", "olahraga": "TV & Live",
-              "documentary": "Dokumenter", "music": "Musik",
-              "others": "Lainnya", "other": "Lainnya", "all": "Lainnya", "custommedia": "Lainnya",
+              "movie": "Movie", "movies": "Movie",
+              "series": "Series", "tvseries": "Series", "tv series": "Series",
+              "anime": "Anime", "animemovie": "Anime", "ova": "Anime",
+              "cartoon": "Cartoon", "cartoons": "Cartoon",
+              "asiandrama": "Asian Drama", "asian drama": "Asian Drama",
+              "live": "Livestream", "tvlive": "Livestream", "live tv": "Livestream",
+              "livetv": "Livestream", "livestream": "Livestream", "live stream": "Livestream",
+              "documentary": "Documentary", "documentaries": "Documentary",
+              "torrent": "Torrent",
+              "audio": "Audio", "music": "Audio",
+              "others": "Others", "other": "Others", "all": "Others", "custommedia": "Others",
           }
-          CATEGORY_ORDER = [
-              "Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"
-          ]
+          CATEGORY_ORDER = ["Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"]
           with open("provider_control.json", "r", encoding="utf-8") as f:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
@@ -903,9 +903,6 @@ jobs:
                   category = CATEGORY_MAP.get(key) or CATEGORY_MAP.get(compact)
                   if category:
                       assigned.add(category)
-                  elif compact == "torrent":
-                      # Torrent is a delivery method, not a content category.
-                      continue
                   else:
                       unknown.append(value)
                       unknown_tv_types.add(value)
@@ -995,17 +992,19 @@ jobs:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
           category_map = {
-              "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
-              "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
-              "tv series": "Film & Serial", "asiandrama": "Film & Serial",
-              "cartoon": "Film & Serial", "cartoons": "Film & Serial",
-              "live": "TV & Live", "tvlive": "TV & Live", "live tv": "TV & Live", "livetv": "TV & Live",
-              "livestream": "TV & Live", "live stream": "TV & Live",
-              "sport": "TV & Live", "sports": "TV & Live", "olahraga": "TV & Live",
-              "documentary": "Dokumenter", "music": "Musik",
-              "others": "Lainnya", "other": "Lainnya", "all": "Lainnya", "custommedia": "Lainnya",
+              "movie": "Movie", "movies": "Movie",
+              "series": "Series", "tvseries": "Series", "tv series": "Series",
+              "anime": "Anime", "animemovie": "Anime", "ova": "Anime",
+              "cartoon": "Cartoon", "cartoons": "Cartoon",
+              "asiandrama": "Asian Drama", "asian drama": "Asian Drama",
+              "live": "Livestream", "tvlive": "Livestream", "live tv": "Livestream",
+              "livetv": "Livestream", "livestream": "Livestream", "live stream": "Livestream",
+              "documentary": "Documentary", "documentaries": "Documentary",
+              "torrent": "Torrent",
+              "audio": "Audio", "music": "Audio",
+              "others": "Others", "other": "Others", "all": "Others", "custommedia": "Others",
           }
-          order = ["Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"]
+          order = ["Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"]
           counts = Counter()
           items = []
           review_count = 0
@@ -1025,8 +1024,6 @@ jobs:
                   category = category_map.get(key) or category_map.get(compact)
                   if category:
                       assigned.add(category)
-                  elif compact == "torrent":
-                      continue
                   else:
                       unknown.append(value)
               unclassified = not assigned
