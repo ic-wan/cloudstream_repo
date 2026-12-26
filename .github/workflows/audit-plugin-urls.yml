@@ -179,7 +179,11 @@ jobs:
           added = []
           verified = []
           readme_matches = len(readme_query_matches)
-          for full_name, repo in sorted(found_repositories.items()):
+          candidate_repositories = sorted(
+              found_repositories.items(),
+              key=lambda pair: (pair[0] not in readme_query_matches, pair[0])
+          )[:40]
+          for full_name, repo in candidate_repositories:
               if full_name in existing_repo_ids:
                   continue
               branches = list(dict.fromkeys([
