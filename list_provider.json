@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Daftar kontrol provider Cloudstream. nomor adalah ID permanen; url menjadi kunci pencocokan. nama/language diterapkan ke plugins.json, kategori diterapkan ke kategori.json tanpa mengubah tvTypes asli.",
-  "nextNomor": 357,
+  "nextNomor": 493,
   "allowedLanguages": [
     "id",
     "en"
@@ -3653,6 +3653,1399 @@
       "language": "en",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
       "internalName": "TheMoviesFlix"
+    },
+    {
+      "nomor": 357,
+      "nama": "VegaMovies",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/VegaMovies.cs3",
+      "internalName": "VegaMovies"
+    },
+    {
+      "nomor": 358,
+      "nama": "OHLI24",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OHLI24-v18.cs3",
+      "internalName": "OHLI24"
+    },
+    {
+      "nomor": 359,
+      "nama": "BonoboSubs",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/2Gbps/CloudStream-BonoboSubs/builds/BonoboSubs.cs3",
+      "internalName": "BonoboSubs"
+    },
+    {
+      "nomor": 360,
+      "nama": "Eclipsia",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
+      "internalName": "Eclipsia"
+    },
+    {
+      "nomor": 361,
+      "nama": "Adfree",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Adfree.cs3",
+      "internalName": "Adfree"
+    },
+    {
+      "nomor": 362,
+      "nama": "Anim4i",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Anim4i.cs3",
+      "internalName": "Anim4i"
+    },
+    {
+      "nomor": 363,
+      "nama": "FootballReplays",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/FootballReplays.cs3",
+      "internalName": "FootballReplays"
+    },
+    {
+      "nomor": 364,
+      "nama": "LiveSports",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LiveSports.cs3",
+      "internalName": "LiveSports"
+    },
+    {
+      "nomor": 365,
+      "nama": "MyAnimeLive",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/MyAnimeLive.cs3",
+      "internalName": "MyAnimeLive"
+    },
+    {
+      "nomor": 366,
+      "nama": "OnShort",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/OnShort.cs3",
+      "internalName": "OnShort"
+    },
+    {
+      "nomor": 367,
+      "nama": "RareFilmm",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/RareFilmm.cs3",
+      "internalName": "RareFilmm"
+    },
+    {
+      "nomor": 368,
+      "nama": "Streamed",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Streamed.cs3",
+      "internalName": "Streamed"
+    },
+    {
+      "nomor": 369,
+      "nama": "Supercartoons",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Supercartoons.cs3",
+      "internalName": "Supercartoons"
+    },
+    {
+      "nomor": 370,
+      "nama": "TVGarden",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TVGarden.cs3",
+      "internalName": "TVGarden"
+    },
+    {
+      "nomor": 371,
+      "nama": "Watch2Movies",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Watch2Movies.cs3",
+      "internalName": "Watch2Movies"
+    },
+    {
+      "nomor": 372,
+      "nama": "Wcoflix",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Wcoflix.cs3",
+      "internalName": "Wcoflix"
+    },
+    {
+      "nomor": 373,
+      "nama": "YoTurkish",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/YoTurkish.cs3",
+      "internalName": "YoTurkish"
+    },
+    {
+      "nomor": 374,
+      "nama": "JavctNetProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavctNetProvider.cs3",
+      "internalName": "JavctNetProvider"
+    },
+    {
+      "nomor": 375,
+      "nama": "JAVCCMEProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JAVCCMEProvider.cs3",
+      "internalName": "JAVCCMEProvider"
+    },
+    {
+      "nomor": 376,
+      "nama": "SEXTBNETProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/SEXTBNETProvider.cs3",
+      "internalName": "SEXTBNETProvider"
+    },
+    {
+      "nomor": 377,
+      "nama": "JustAMomentProvider",
+      "kategori": [
+        "TV & Live",
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JustAMomentProvider.cs3",
+      "internalName": "JustAMomentProvider"
+    },
+    {
+      "nomor": 378,
+      "nama": "JavsagaProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavsagaProvider.cs3",
+      "internalName": "JavsagaProvider"
+    },
+    {
+      "nomor": 379,
+      "nama": "JavGGProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavGGProvider.cs3",
+      "internalName": "JavGGProvider"
+    },
+    {
+      "nomor": 380,
+      "nama": "MissAVProvider",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/MissAVProvider.cs3",
+      "internalName": "MissAVProvider"
+    },
+    {
+      "nomor": 381,
+      "nama": "TurkMS",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/azharbal94/TurkMS/builds/TurkMS.cs3",
+      "internalName": "TurkMS"
+    },
+    {
+      "nomor": 382,
+      "nama": "Anime4i",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Anime4i.cs3",
+      "internalName": "Anime4i"
+    },
+    {
+      "nomor": 383,
+      "nama": "AnimeCube",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/AnimeCube.cs3",
+      "internalName": "AnimeCube"
+    },
+    {
+      "nomor": 384,
+      "nama": "ChineseAnime",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnime.cs3",
+      "internalName": "ChineseAnime"
+    },
+    {
+      "nomor": 385,
+      "nama": "ChineseAnimeTV",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnimeTV.cs3",
+      "internalName": "ChineseAnimeTV"
+    },
+    {
+      "nomor": 386,
+      "nama": "Donghive",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Donghive.cs3",
+      "internalName": "Donghive"
+    },
+    {
+      "nomor": 387,
+      "nama": "DonghuaFun",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaFun.cs3",
+      "internalName": "DonghuaFun"
+    },
+    {
+      "nomor": 388,
+      "nama": "DonghuaNation",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaNation.cs3",
+      "internalName": "DonghuaNation"
+    },
+    {
+      "nomor": 389,
+      "nama": "DonghuaWorld",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaWorld.cs3",
+      "internalName": "DonghuaWorld"
+    },
+    {
+      "nomor": 390,
+      "nama": "DonghuaZone",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaZone.cs3",
+      "internalName": "DonghuaZone"
+    },
+    {
+      "nomor": 391,
+      "nama": "LMAnime",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/LMAnime.cs3",
+      "internalName": "LMAnime"
+    },
+    {
+      "nomor": 392,
+      "nama": "MisterDonghua",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MisterDonghua.cs3",
+      "internalName": "MisterDonghua"
+    },
+    {
+      "nomor": 393,
+      "nama": "MyDonghua",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MyDonghua.cs3",
+      "internalName": "MyDonghua"
+    },
+    {
+      "nomor": 394,
+      "nama": "NarulDonghua",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/NarulDonghua.cs3",
+      "internalName": "NarulDonghua"
+    },
+    {
+      "nomor": 395,
+      "nama": "XiaoBhai",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/XiaoBhai.cs3",
+      "internalName": "XiaoBhai"
+    },
+    {
+      "nomor": 396,
+      "nama": "MeowTV",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MeowTv.cs3",
+      "internalName": "MeowTv"
+    },
+    {
+      "nomor": 397,
+      "nama": "Arc018",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+      "internalName": "Arc018"
+    },
+    {
+      "nomor": 398,
+      "nama": "Atlantic",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+      "internalName": "Atlantic"
+    },
+    {
+      "nomor": 399,
+      "nama": "Easterneuropeanmovies",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
+      "internalName": "Easterneuropeanmovies"
+    },
+    {
+      "nomor": 400,
+      "nama": "Kototv",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+      "internalName": "Kototv"
+    },
+    {
+      "nomor": 401,
+      "nama": "Movie4",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+      "internalName": "Movie4"
+    },
+    {
+      "nomor": 402,
+      "nama": "Retroflix",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+      "internalName": "Retroflix"
+    },
+    {
+      "nomor": 403,
+      "nama": "AnimeFlix",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.cs3",
+      "internalName": "AnimeFlix"
+    },
+    {
+      "nomor": 404,
+      "nama": "AnimeX",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeX.cs3",
+      "internalName": "AnimeX"
+    },
+    {
+      "nomor": 405,
+      "nama": "AnimoTvSlash",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimoTvSlash.cs3",
+      "internalName": "AnimoTvSlash"
+    },
+    {
+      "nomor": 406,
+      "nama": "BikiniFlix",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/BikiniFlix.cs3",
+      "internalName": "BikiniFlix"
+    },
+    {
+      "nomor": 407,
+      "nama": "Fetcharr",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Fetcharr.cs3",
+      "internalName": "Fetcharr"
+    },
+    {
+      "nomor": 408,
+      "nama": "Flicx",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Flicx.cs3",
+      "internalName": "Flicx"
+    },
+    {
+      "nomor": 409,
+      "nama": "GoPlay",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/GoPlay.cs3",
+      "internalName": "GoPlay"
+    },
+    {
+      "nomor": 410,
+      "nama": "KatDrama",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.cs3",
+      "internalName": "KatDrama"
+    },
+    {
+      "nomor": 411,
+      "nama": "Kayoanime",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Kayoanime.cs3",
+      "internalName": "Kayoanime"
+    },
+    {
+      "nomor": 412,
+      "nama": "KotoPlay",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.cs3",
+      "internalName": "KotoPlay"
+    },
+    {
+      "nomor": 413,
+      "nama": "Miruro",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Miruro.cs3",
+      "internalName": "Miruro"
+    },
+    {
+      "nomor": 414,
+      "nama": "NetMirror",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/NetMirror.cs3",
+      "internalName": "NetMirror"
+    },
+    {
+      "nomor": 415,
+      "nama": "SevenMovies",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.cs3",
+      "internalName": "SevenMovies"
+    },
+    {
+      "nomor": 416,
+      "nama": "StreamCorner",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/StreamCorner.cs3",
+      "internalName": "StreamCorner"
+    },
+    {
+      "nomor": 417,
+      "nama": "Almostott",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Almostott.cs3",
+      "internalName": "Almostott"
+    },
+    {
+      "nomor": 418,
+      "nama": "Arcod",
+      "kategori": [
+        "Musik",
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Arcod.cs3",
+      "internalName": "Arcod"
+    },
+    {
+      "nomor": 419,
+      "nama": "CineLite",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/CineLite.cs3",
+      "internalName": "CineLite"
+    },
+    {
+      "nomor": 420,
+      "nama": "Cinesrc",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cinesrc.cs3",
+      "internalName": "Cinesrc"
+    },
+    {
+      "nomor": 421,
+      "nama": "ClownIPTVPlus",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
+      "internalName": "ClownIPTVPlus"
+    },
+    {
+      "nomor": 422,
+      "nama": "Cyneva",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cyneva.cs3",
+      "internalName": "Cyneva"
+    },
+    {
+      "nomor": 423,
+      "nama": "Flixoid",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Flixoid.cs3",
+      "internalName": "Flixoid"
+    },
+    {
+      "nomor": 424,
+      "nama": "FlixVision",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/FlixVision.cs3",
+      "internalName": "FlixVision"
+    },
+    {
+      "nomor": 425,
+      "nama": "HotPlot",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HotPlot.cs3",
+      "internalName": "HotPlot"
+    },
+    {
+      "nomor": 426,
+      "nama": "Jhoomo",
+      "kategori": [
+        "Musik",
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Jhoomo.cs3",
+      "internalName": "Jhoomo"
+    },
+    {
+      "nomor": 427,
+      "nama": "KiligDrama",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/KiligDrama.cs3",
+      "internalName": "KiligDrama"
+    },
+    {
+      "nomor": 428,
+      "nama": "Monochrome",
+      "kategori": [
+        "Musik"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Monochrome.cs3",
+      "internalName": "Monochrome"
+    },
+    {
+      "nomor": 429,
+      "nama": "MovieNerds",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieNerds.cs3",
+      "internalName": "MovieNerds"
+    },
+    {
+      "nomor": 430,
+      "nama": "MusicBox",
+      "kategori": [
+        "Musik",
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MusicBox.cs3",
+      "internalName": "MusicBox"
+    },
+    {
+      "nomor": 431,
+      "nama": "NartoDrama",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/NartoDrama.cs3",
+      "internalName": "NartoDrama"
+    },
+    {
+      "nomor": 432,
+      "nama": "Netout",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Netout.cs3",
+      "internalName": "Netout"
+    },
+    {
+      "nomor": 433,
+      "nama": "Pahenime",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Pahenime.cs3",
+      "internalName": "Pahenime"
+    },
+    {
+      "nomor": 434,
+      "nama": "PopupBlocker",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PopupBlocker.cs3",
+      "internalName": "PopupBlocker"
+    },
+    {
+      "nomor": 435,
+      "nama": "RedFlix",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/RedFlix.cs3",
+      "internalName": "RedFlix"
+    },
+    {
+      "nomor": 436,
+      "nama": "Reezn",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Reezn.cs3",
+      "internalName": "Reezn"
+    },
+    {
+      "nomor": 437,
+      "nama": "StoryReel",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/StoryReel.cs3",
+      "internalName": "StoryReel"
+    },
+    {
+      "nomor": 438,
+      "nama": "TgMusic",
+      "kategori": [
+        "Musik",
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TgMusic.cs3",
+      "internalName": "TgMusic"
+    },
+    {
+      "nomor": 439,
+      "nama": "TPlayLive",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TPlayLive.cs3",
+      "internalName": "TPlayLive"
+    },
+    {
+      "nomor": 440,
+      "nama": "Vedu",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vedu.cs3",
+      "internalName": "Vedu"
+    },
+    {
+      "nomor": 441,
+      "nama": "Vivarium",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vivarium.cs3",
+      "internalName": "Vivarium"
+    },
+    {
+      "nomor": 442,
+      "nama": "BasketballReplays",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
+      "internalName": "BasketballReplays"
+    },
+    {
+      "nomor": 443,
+      "nama": "FootReplays",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/FootReplays.cs3",
+      "internalName": "FootReplays"
+    },
+    {
+      "nomor": 444,
+      "nama": "Iwatchtheoffice",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Iwatchtheoffice.cs3",
+      "internalName": "Iwatchtheoffice"
+    },
+    {
+      "nomor": 445,
+      "nama": "JPFilms",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/JPFilms.cs3",
+      "internalName": "JPFilms"
+    },
+    {
+      "nomor": 446,
+      "nama": "Nekokun",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Nekokun.cs3",
+      "internalName": "Nekokun"
+    },
+    {
+      "nomor": 447,
+      "nama": "Subsplease",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Subsplease.cs3",
+      "internalName": "Subsplease"
+    },
+    {
+      "nomor": 448,
+      "nama": "AnimeVerse",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/mysdhj00-del/My-CloudStream-Repo/builds/AnimeVerse.cs3",
+      "internalName": "AnimeVerse"
+    },
+    {
+      "nomor": 449,
+      "nama": "JavExtractors",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/NropVox/cloudstream-extensions-nropvox/builds/JavExtractors.cs3",
+      "internalName": "JavExtractors"
+    },
+    {
+      "nomor": 450,
+      "nama": "DonghuaLandProvider",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Pujan1306/AnilabRepo/builds/DonghuaLandProvider.cs3",
+      "internalName": "DonghuaLandProvider"
+    },
+    {
+      "nomor": 451,
+      "nama": "XHamsterTiktok",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/punistek/PARS-CloudStream-Builds/builds/XHamsterTiktok.cs3",
+      "internalName": "XHamsterTiktok"
+    },
+    {
+      "nomor": 452,
+      "nama": "ShakzzVerse",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/ShakzzVerse.cs3",
+      "internalName": "ShakzzVerse"
+    },
+    {
+      "nomor": 453,
+      "nama": "Viu",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Viu.cs3",
+      "internalName": "Viu"
+    },
+    {
+      "nomor": 454,
+      "nama": "DesiPorn",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/DesiPorn.cs3",
+      "internalName": "DesiPorn"
+    },
+    {
+      "nomor": 455,
+      "nama": "FullPorn",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/FullPorn.cs3",
+      "internalName": "FullPorn"
+    },
+    {
+      "nomor": 456,
+      "nama": "Jav",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Jav.cs3",
+      "internalName": "Jav"
+    },
+    {
+      "nomor": 457,
+      "nama": "PornHD3x",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/PornHD3x.cs3",
+      "internalName": "PornHD3x"
+    },
+    {
+      "nomor": 458,
+      "nama": "Pvzija",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Pvzija.cs3",
+      "internalName": "Pvzija"
+    },
+    {
+      "nomor": 459,
+      "nama": "ThePornBang",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/ThePornBang.cs3",
+      "internalName": "ThePornBang"
+    },
+    {
+      "nomor": 460,
+      "nama": "Watchporn",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Watchporn.cs3",
+      "internalName": "Watchporn"
+    },
+    {
+      "nomor": 461,
+      "nama": "XmoviesForYou",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
+      "internalName": "XmoviesForYou"
+    },
+    {
+      "nomor": 462,
+      "nama": "xVideos",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.cs3",
+      "internalName": "xVideos"
+    },
+    {
+      "nomor": 463,
+      "nama": "LightFlix",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
+      "internalName": "LightFlix"
+    },
+    {
+      "nomor": 464,
+      "nama": "SevenReels",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SevenReels.cs3",
+      "internalName": "SevenReels"
+    },
+    {
+      "nomor": 465,
+      "nama": "Velarium",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Velarium.cs3",
+      "internalName": "Velarium"
+    },
+    {
+      "nomor": 466,
+      "nama": "AnimekhorBackup",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimekhorBackup.cs3",
+      "internalName": "AnimekhorBackup"
+    },
+    {
+      "nomor": 467,
+      "nama": "AnimesaltBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimesaltBackup.cs3",
+      "internalName": "AnimesaltBackup"
+    },
+    {
+      "nomor": 468,
+      "nama": "CinefreakBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CinefreakBackup.cs3",
+      "internalName": "CinefreakBackup"
+    },
+    {
+      "nomor": 469,
+      "nama": "DonghuastreamBackup",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/DonghuastreamBackup.cs3",
+      "internalName": "DonghuastreamBackup"
+    },
+    {
+      "nomor": 470,
+      "nama": "GoojaraBackup",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/GoojaraBackup.cs3",
+      "internalName": "GoojaraBackup"
+    },
+    {
+      "nomor": 471,
+      "nama": "IdlixProviderBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/IdlixProviderBackup.cs3",
+      "internalName": "IdlixProviderBackup"
+    },
+    {
+      "nomor": 472,
+      "nama": "LayarKacaProviderBackup",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/LayarKacaProviderBackup.cs3",
+      "internalName": "LayarKacaProviderBackup"
+    },
+    {
+      "nomor": 473,
+      "nama": "MovieBoxProviderBackup",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/MovieBoxProviderBackup.cs3",
+      "internalName": "MovieBoxProviderBackup"
+    },
+    {
+      "nomor": 474,
+      "nama": "PmsmBackup",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/PmsmBackup.cs3",
+      "internalName": "PmsmBackup"
+    },
+    {
+      "nomor": 475,
+      "nama": "StreamPlayBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/StreamPlayBackup.cs3",
+      "internalName": "StreamPlayBackup"
+    },
+    {
+      "nomor": 476,
+      "nama": "ToonHubBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonHubBackup.cs3",
+      "internalName": "ToonHubBackup"
+    },
+    {
+      "nomor": 477,
+      "nama": "ToonstreamBackup",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonstreamBackup.cs3",
+      "internalName": "ToonstreamBackup"
+    },
+    {
+      "nomor": 478,
+      "nama": "AllWish",
+      "kategori": [
+        "Lainnya"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AllWish.cs3",
+      "internalName": "AllWish"
+    },
+    {
+      "nomor": 479,
+      "nama": "AninekoBackup",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AninekoBackup.cs3",
+      "internalName": "AninekoBackup"
+    },
+    {
+      "nomor": 480,
+      "nama": "AniDb",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDb.cs3",
+      "internalName": "AniDb"
+    },
+    {
+      "nomor": 481,
+      "nama": "CloudPlay",
+      "kategori": [
+        "TV & Live"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CloudPlay.cs3",
+      "internalName": "CloudPlay"
+    },
+    {
+      "nomor": 482,
+      "nama": "KayiFamilyTv",
+      "kategori": [
+        "Film & Serial",
+        "Dokumenter"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/KayiFamilyTv.cs3",
+      "internalName": "KayiFamilyTv"
+    },
+    {
+      "nomor": 483,
+      "nama": "TokusatsuUltimate",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokusatsuUltimate.cs3",
+      "internalName": "TokusatsuUltimate"
+    },
+    {
+      "nomor": 484,
+      "nama": "TokuZilla",
+      "kategori": [
+        "Anime & Donghua",
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokuZilla.cs3",
+      "internalName": "TokuZilla"
+    },
+    {
+      "nomor": 485,
+      "nama": "AnineMovies",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnineMovies.cs3",
+      "internalName": "AnineMovies"
+    },
+    {
+      "nomor": 486,
+      "nama": "AniDbBackup",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDbBackup.cs3",
+      "internalName": "AniDbBackup"
+    },
+    {
+      "nomor": 487,
+      "nama": "FourKHDHubBackup",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/FourKHDHubBackup.cs3",
+      "internalName": "FourKHDHubBackup"
+    },
+    {
+      "nomor": 488,
+      "nama": "NanimeIndo",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NanimeIndo.cs3",
+      "internalName": "NanimeIndo"
+    },
+    {
+      "nomor": 489,
+      "nama": "NoDrasia",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NoDrasia.cs3",
+      "internalName": "NoDrasia"
+    },
+    {
+      "nomor": 490,
+      "nama": "NontonAnimeX",
+      "kategori": [
+        "Anime & Donghua"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NontonAnimeX.cs3",
+      "internalName": "NontonAnimeX"
+    },
+    {
+      "nomor": 491,
+      "nama": "CNCVerse",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "id",
+      "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CNCVerse.cs3",
+      "internalName": "CNCVerse"
+    },
+    {
+      "nomor": 492,
+      "nama": "MappleProvider",
+      "kategori": [
+        "Film & Serial"
+      ],
+      "language": "en",
+      "url": "https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/builds/MappleProvider.cs3",
+      "internalName": "MappleProvider"
     }
   ]
 }

@@ -7628,5 +7628,2862 @@
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj_C9WX4AwepepLyw_cF-EIJeRpqgI4wDiquYSoP9xDFFAKFtTVM-P_zo&s=10",
     "apiVersion": 1,
     "fileHash": "sha256-95501d0fcafbf528d8089decf17d9a1535812998619d84efd067c79dd275cca2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/VegaMovies.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "VegaMovies",
+    "internalName": "VegaMovies",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Movies and series from Vegamovies and Rogmovies in one place",
+    "fileSize": 93056,
+    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
+    "apiVersion": 1,
+    "fileHash": "sha256-566daecae653df761a199c36bafd8aeff8327c3d2c2e9632bec658ef03334158"
+  },
+  {
+    "version": 18,
+    "internalName": "OHLI24",
+    "name": "OHLI24",
+    "pluginClassName": "com.allforu.Ohli24Plugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OHLI24-v18.cs3",
+    "description": "OHLI24 - Korean anime streaming (K-sub)",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/ohli24.png",
+    "fileHash": "sha256-fce0d760025660dfd563d3d49c240758f7c3897fcc317fa21b1022a6f8ab733f",
+    "fileSize": 45629
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/2Gbps/CloudStream-BonoboSubs/main/logo.png",
+    "fileHash": "sha256-23e56e5886acb5436e64002d550efee42794e829ff4be4d113373bb4e2a5bada",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/2Gbps/CloudStream-BonoboSubs",
+    "fileSize": 20853,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "2Gbps"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 18,
+    "internalName": "BonoboSubs",
+    "description": "Renegade Immortal (Xian Ni) series and its movie, 4K + 1080p HEVC, English subtitles auto-synced from BonoboSubs (v1.7.0)",
+    "url": "https://raw.githubusercontent.com/2Gbps/CloudStream-BonoboSubs/builds/BonoboSubs.cs3",
+    "name": "BonoboSubs"
+  },
+  {
+    "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
+    "status": 1,
+    "version": 22,
+    "name": "Eclipsia",
+    "internalName": "Eclipsia",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Curated collection of Providers",
+    "fileSize": 1166099,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9105d0945e76923fa7ff9242f2e7185df8635b746cd1408e63c201d01b241afd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Adfree.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "Adfree",
+    "internalName": "Adfree",
+    "authors": [
+      "AC321-beep"
+    ],
+    "description": "Blocks pop-up.",
+    "fileSize": 27705,
+    "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+    "language": "en",
+    "iconUrl": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/refs/heads/master/Adfree/Icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7d2b2b82462e7c445564d55836e3923e0217e0de58fc6445a79bef951868dc93"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Anim4i.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Anim4i",
+    "internalName": "Anim4i",
+    "authors": [
+      "AC321-beep"
+    ],
+    "description": "Watch Donghua & Anime streams from Anime4i",
+    "fileSize": 37071,
+    "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AsianDrama",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime4i.com&sz=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-94af475718450c30b89b0af3b418f1adffbf77c01b5586de6a478adeb204ac4d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/FootballReplays.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "FootballReplays",
+    "internalName": "FootballReplays",
+    "authors": [
+      "AC321-beep"
+    ],
+    "description": "Watch Football Match Replays & Highlights",
+    "fileSize": 68420,
+    "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+    "language": "en",
+    "tvTypes": [
+      "Sports"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.footreplays.com/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-528f40cf984bc1d31549d0b2af04bb0b3189f7b4eddcc0a7b177874ed5f4194d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LiveSports.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "LiveSports",
+    "internalName": "LiveSports",
+    "authors": [
+      "AC321-beep"
+    ],
+    "description": "Premium Live Sports Events (Livesports + SportsZone)",
+    "fileSize": 85610,
+    "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/refs/heads/master/LiveSports/Icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1e94af699a238173665dbe38f8bc75c9cc3083b33c23e95598b88c8982ca1b33"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/MyAnimeLive.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "MyAnimeLive",
+    "internalName": "MyAnimeLive",
+    "authors": [
+      "AC321-beep"
+    ],
+    "description": "Chinese Anime (English Sub)",
+    "fileSize": 18507,
+    "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+    "language": "en",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://static.everythingmoe.com/icons/myanimelive.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1de1f1e78277135a20f3e122a69161f81b9cda879d43f207f31f2af62630db29"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/OnShort.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "OnShort",
+    "internalName": "OnShort",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
+    "fileSize": 21448,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=https://onshort.net",
+    "apiVersion": 1,
+    "fileHash": "sha256-7726189155f9cadfd1af57ae30b887f9cc2933d316b8aef6f2f2b69e1fd1624c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/RareFilmm.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "RareFilmm",
+    "internalName": "RareFilmm",
+    "authors": [
+      "UmayTrade"
+    ],
+    "description": "The Cave of Forgotten Films",
+    "fileSize": 16519,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-39ad12d9af616b9629c4e05f56559e9936b51804de2c6399939b9f2b59058c58"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Streamed.cs3",
+    "status": 1,
+    "version": 28,
+    "name": "Streamed",
+    "internalName": "Streamed",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
+    "fileSize": 33098,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8c4b286dd43e077d8d820779c0dd100d32e768e1637c3ee5e13d860f9a84dcab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Supercartoons.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Supercartoons",
+    "internalName": "Supercartoons",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Watch Cartoons Online. Here you can Watch old Classical Cartoons like Bugs Bunny, Mickey Mouse, Pink Panther, Tom and Jerry and Many Many More!",
+    "fileSize": 11463,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "iconUrl": "https://i.imgur.com/LBfX2k3.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8761819a67c6139be1877f14217181fbc87551f912e3e3efd0fa0ed84b84e057"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TVGarden.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "TVGarden",
+    "internalName": "TVGarden",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "With TVGarden, you can watch the local and legal channels you are looking for from both domestic and international sources.",
+    "fileSize": 14965,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://favicons.teamtailor-cdn.com/icon?size=80..120..200&url=tv.garden",
+    "apiVersion": 1,
+    "fileHash": "sha256-fa1be17e37a8eb43e2153c8c9638fd18521ce2194dd2355839ab18925a5e8571"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Watch2Movies.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Watch2Movies",
+    "internalName": "Watch2Movies",
+    "authors": [
+      "keyiflerolsun"
+    ],
+    "description": "Movies2Watch is a Free Movies streaming site with zero ads. We let you watch movies online without having to register or paying, with over 10000 movies and TV-Series.",
+    "fileSize": 24811,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-016beffd127360313dfc0a2855ad6d37df6cfb8e71acf217c5d7b360033bec92"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Wcoflix.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Wcoflix",
+    "internalName": "Wcoflix",
+    "authors": [
+      "ByAyzen",
+      "kraptor"
+    ],
+    "description": "We have wide range of cartoons and anime that you can watch in HD and High quality for free.",
+    "fileSize": 22429,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wcoflix.tv/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-f9979c012f7be98b29e1c5bc259619d6a8e69fb9dbf88176de19086807934e53"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/YoTurkish.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "YoTurkish",
+    "internalName": "YoTurkish",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "YoTurkish - is the most favorite website for watching turkish series with english subtitles for free online, only at yoturkish.to",
+    "fileSize": 20091,
+    "repositoryUrl": "https://github.com/AcbNerde/inciks",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to",
+    "apiVersion": 1,
+    "fileHash": "sha256-b9b3bcf59a3025434d512c34c63e1c1e468b5263d2f156c9a5ec52b742f7314d"
+  },
+  {
+    "iconUrl": "https://javct.net/images/icons/apple-icon-57x57.png",
+    "fileHash": "sha256-d0c5c3e565bb60ad23e5404482415071f18ad79b875f2a0dfcc4511cfd1a7a22",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 155801,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "JavctNetProvider",
+    "description": "Free JAV online, Download JAV, JAV DVD online, Stream JAV Online Full High Quality always updated daily.",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavctNetProvider.cs3",
+    "name": "JavctNetProvider"
+  },
+  {
+    "iconUrl": "https://javcc.me/wp-content/uploads/2026/02/javcc.png",
+    "fileHash": "sha256-5ca8980994182514463895854f31b62ab284e63287202adad05046f1f86aaa8d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156799,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "JAVCCMEProvider",
+    "description": "Watch JAV Online Streaming NEW JAV Censored,เย็ดญี่ปุ่น, JAV Uncensored, JAV Idol, JAV Hentai, Jav Streaming, JAV Porn, Japanese Porn Star every day, JAV Japan XXx AV HD Japanese S",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JAVCCMEProvider.cs3",
+    "name": "JAVCCMEProvider"
+  },
+  {
+    "iconUrl": "https://sextb.net/images/icons/apple-icon-57x57.png",
+    "fileHash": "sha256-f1a83ad8d992b8db459860fdd7c8108df7fa6c9fe6db8a1a58060bc5dabf5b64",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 157002,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "SEXTBNETProvider",
+    "description": "The Best Free JAV online, JAV DVD online, Stream JAV Online High Quality always updated daily.",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/SEXTBNETProvider.cs3",
+    "name": "SEXTBNETProvider"
+  },
+  {
+    "iconUrl": "https://javfc2.xyz/favicon.ico",
+    "fileHash": "sha256-e60110d7c4a5af2e80bae0d61b4bd516997973af2d184ed6cc53c863e0e445b2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156781,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others",
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "JustAMomentProvider",
+    "description": "Just a moment... 自动提取影视源配置",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JustAMomentProvider.cs3",
+    "name": "JustAMomentProvider"
+  },
+  {
+    "iconUrl": "https://javsaga.ninja/img/favicon.ico",
+    "fileHash": "sha256-23e75899ee19df6dbf6014e42f608ef2e446bdf0568ac9e5b8abd0ce3eed6a17",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156937,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "JavsagaProvider",
+    "description": "Watch Free HD JAV Streaming Online, The Best Japanese Porn Videos Tube. Uncensored JAV, Censored JAV, Decensored JAV, English Subtitles JAV, High Quality Exclusive JAV Full Movies.",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavsagaProvider.cs3",
+    "name": "JavsagaProvider"
+  },
+  {
+    "iconUrl": "https://javgg.net/wp-content/uploads/2020/07/140_Gg_logo_logos-512.png",
+    "fileHash": "sha256-11759b73d9d1b6f78d9db7ef981319e2a10386f8bc8239eee0eed18b8747a9e0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156849,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "JavGGProvider",
+    "description": "Watch the latest free JAV videos in HD. Uncensored Japanese porn, English subtitles, and new releases daily on JavGG.net. Fast streaming!",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavGGProvider.cs3",
+    "name": "JavGGProvider"
+  },
+  {
+    "iconUrl": "https://missav.ws/img/favicon.ico",
+    "fileHash": "sha256-2bf6434212a54c5e105cfa309bd24deb53645f21d97b228401a61864c4b6e8f8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156871,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 3,
+    "internalName": "MissAVProvider",
+    "description": "One day, a friend asked me to go look for a couple making out on the train. The next day, I boarded the train, half-skeptical, but there really was a woman",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/MissAVProvider.cs3",
+    "name": "MissAVProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/azharbal94/TurkMS/main/TurkMS/assets/turkms-logo.png",
+    "fileHash": "sha256-bc10ba222edc0bec1d3d63edb4000a3de36496036a7023db6d762e12455bfe58",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/azharbal94/TurkMS",
+    "fileSize": 351507,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "TurkMS"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 17,
+    "internalName": "TurkMS",
+    "description": "TurkMS - TMDB-powered multi-source CloudStream plugin for Turkish movies and TV series.",
+    "url": "https://raw.githubusercontent.com/azharbal94/TurkMS/builds/TurkMS.cs3",
+    "name": "TurkMS"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime4i.com&sz=%size%",
+    "fileHash": "sha256-6e442cffe2301091b447d266c6008e28f4acac503fb3a7bb8a406a47b4369de8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 93570,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 75,
+    "internalName": "Anime4i",
+    "description": "Anime4i English-subbed donghua catalogue and episode players.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Anime4i.cs3",
+    "name": "Anime4i"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animecube.live&sz=%size%",
+    "fileHash": "sha256-ace6d87348007e974799c920732ad00d000142211d6683e3837b4c196c191c5b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 87637,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 24,
+    "internalName": "AnimeCube",
+    "description": "AnimeCube catalogue, watch pages, episode navigation and subtitle-aware playback.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/AnimeCube.cs3",
+    "name": "AnimeCube"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=chineseanime.in&sz=%size%",
+    "fileHash": "sha256-ab2dfe96e88041f8788e729bc893c19b150dd48433095f707299d5607d6dd8a8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 81414,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 67,
+    "internalName": "ChineseAnime",
+    "description": "Chinese animation and English-subbed donghua from ChineseAnime.in.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnime.cs3",
+    "name": "ChineseAnime"
+  },
+  {
+    "fileHash": "sha256-5da7d958411cbaadb4099ef4f0ecf3a1f5ff6ae062d9d88c8674588f326b5af6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 84055,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 61,
+    "internalName": "ChineseAnimeTV",
+    "description": "ChineseAnimeTV catalogue and site-provided episode mirrors.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnimeTV.cs3",
+    "name": "ChineseAnimeTV"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=donghive.vip&sz=%size%",
+    "fileHash": "sha256-1c6fd5bf3bce60746767c421935836c6c6d29ff657118948257308d7dd6e81a3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 89230,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 33,
+    "internalName": "Donghive",
+    "description": "Donghive donghua catalogue with episode archives and site-provided player links.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Donghive.cs3",
+    "name": "Donghive"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=donghuafun.com&sz=%size%",
+    "fileHash": "sha256-0606943e3828518e30d529f2530e39e17525330aa9f16d0b4ffd2ebf2a055cc6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 71213,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 12,
+    "internalName": "DonghuaFun",
+    "description": "DonghuaFun catalogue, series archives and English resource/player routes.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaFun.cs3",
+    "name": "DonghuaFun"
+  },
+  {
+    "fileHash": "sha256-8effe86b6eebeb017f6132ac6d2c6352d7999549f825f426566abc7328d5a48a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 125580,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 69,
+    "internalName": "DonghuaNation",
+    "description": "Browse DonghuaNation's Chinese animation catalog and episodes.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaNation.cs3",
+    "name": "DonghuaNation"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=donghuaworld.live&sz=%size%",
+    "fileHash": "sha256-b96f399ad7bd024031b404c42b8d45edd2089d093e0186e54dba7a2bf609a2c5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 108271,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 90,
+    "internalName": "DonghuaWorld",
+    "description": "DonghuaWorld.live catalogue and site-provided episode mirrors.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaWorld.cs3",
+    "name": "DonghuaWorld"
+  },
+  {
+    "fileHash": "sha256-195207b810f9f12bc3000970a1df04e4455ce52e3d264f6518cb6cc2e06f69ba",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 113484,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 81,
+    "internalName": "DonghuaZone",
+    "description": "DonghuaZone catalogue with English and Multi Sub episode players.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaZone.cs3",
+    "name": "DonghuaZone"
+  },
+  {
+    "iconUrl": "https://lmanime.com/wp-content/uploads/2022/09/cropped-site-icon-192x192.png",
+    "fileHash": "sha256-e13747cf97181863bfe21b6bfbf20f204af0c174208fe61eef5cfa45ff96f714",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 75537,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 54,
+    "internalName": "LMAnime",
+    "description": "English-subbed Chinese animation and donghua from LMANIME.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/LMAnime.cs3",
+    "name": "LMAnime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=misterdonghua.com&sz=%size%",
+    "fileHash": "sha256-7d9c883ec9220bb5bc4449f6eee0f03c5332bf3aff7098e4728cab3a1cfcb99e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 90045,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 75,
+    "internalName": "MisterDonghua",
+    "description": "English-subbed Chinese animation from Mister Donghua.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MisterDonghua.cs3",
+    "name": "MisterDonghua"
+  },
+  {
+    "fileHash": "sha256-66c87b1433e15370c71adcde305aebd1e50175246caca4a5959fece6ed69f4f8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 80020,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 59,
+    "internalName": "MyDonghua",
+    "description": "MyDonghua catalogue and site-provided episode mirrors.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MyDonghua.cs3",
+    "name": "MyDonghua"
+  },
+  {
+    "fileHash": "sha256-86abfb0a319894736e8ef83f00c32fb6145f5b878575e9325007ec9f75b595d3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 97432,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 61,
+    "internalName": "NarulDonghua",
+    "description": "NarulDonghua catalogue and site-provided episode mirrors.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/NarulDonghua.cs3",
+    "name": "NarulDonghua"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=xiaobhaidonghua.com&sz=%size%",
+    "fileHash": "sha256-15ab9d9be76886154ad5159fee3e10d18b01960e76681a9e1eb0a605c9cc1295",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/crazyslasher12/cloudstream-extensions-crazyslasher12",
+    "fileSize": 76860,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "crazyslasher12"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie"
+    ],
+    "version": 40,
+    "internalName": "XiaoBhai",
+    "description": "XiaoBhai Donghua catalogue with English and Multi Sub episode players.",
+    "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/XiaoBhai.cs3",
+    "name": "XiaoBhai"
+  },
+  {
+    "internalName": "MeowTv",
+    "name": "MeowTV",
+    "version": 4,
+    "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MeowTv.cs3",
+    "fileSize": 25396,
+    "apiVersion": 1,
+    "authors": [
+      "mo7AmMeD64"
+    ],
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/icons/MeowTv.png",
+    "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+    "status": 1,
+    "fileHash": "sha256-144213b2c737c51282ce84586ce90557eab6f6705efb769687cb5c8bc32405e4"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-f4e948c9e6376d6be71f93d3a7fb61afe538c2ad5e37f98ee030fdc6c3f4bbf9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 232486,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Arc018",
+    "description": "Yabancı film ve dizi arşivi (arc018).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+    "name": "Arc018"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-5139cd65a059dd9696415d067e159fe7d7382a0a0596802056822576454c70c2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 238171,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Atlantic",
+    "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+    "name": "Atlantic"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-39ea5f7e6cd6472878cb24f4f7e60539b14069c838d9f44278bc2c3279f1e65f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 230885,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Easterneuropeanmovies",
+    "description": "Doğu Avrupa sineması film arşivi (İngilizce altyazılı).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
+    "name": "Easterneuropeanmovies"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-149428e90fac567cba6bf955be517609bef31f1f12130cdddb70ddad200aab9f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 232085,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Kototv",
+    "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+    "name": "Kototv"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-eb11a4978db4d6e0c673224763ef0391d4c62021b1e9dd2e022c3b3f138c9f12",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 239319,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Movie4",
+    "description": "4Movie İngilizce film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+    "name": "Movie4"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-c57097ac560dca2d5f73311b510b4572de73d54fa1e85296beaf8d72f2c87885",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 229907,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Retroflix",
+    "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+    "name": "Retroflix"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "AnimeFlix",
+    "internalName": "AnimeFlix",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime series and movies from AnimeFlix (Japanese with English subs, some dual/multi audio). Plays the DriveSeed mirrors of every quality: Instant (Google) cannot seek; Cloud (R2) is used when reachable.",
+    "fileSize": 47233,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://animeflix.my/wp-content/uploads/2019/10/cropped-PicsArt_10-17-05.45.42-Custom-192x192.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d4eaf02ab637ff61576747885f97ecfc2b7915c8ba12a459c5efd1c8d9bf597b",
+    "jarFileSize": 233382,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.jar",
+    "jarHash": "sha256-fc3352266baec5aa30bd66523f2a4bc43fa5967330a7821e2658c260c58e5c7e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeX.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AnimeX",
+    "internalName": "AnimeX",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime from AnimeX (animex.one). Sub and dub HLS streams from several servers, with multi-language soft subtitles.",
+    "fileSize": 57623,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animex.one&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-c2906c1afb05ac9b0f69186229a7069afe94f3da6684c469df31afb8616bdc2f",
+    "jarFileSize": 288784,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeX.jar",
+    "jarHash": "sha256-856cb8aa92aa3a85a6b6ec1494959ba2750713c8ed2e19643fa65105a1fd839e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimoTvSlash.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AnimoTvSlash",
+    "internalName": "AnimoTvSlash",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime from animotvslash.org. Sub, SoftSub (ASS subtitle tracks) and Dub; first-party HLS (360p-1080p) and MP4 servers plus third-party mirrors.",
+    "fileSize": 61339,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animotvslash.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-dc7751215c7d0724ea4ccaf80a0953b32c7b2c1ff31aaae38d3a49e4df4544bd",
+    "jarFileSize": 313028,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimoTvSlash.jar",
+    "jarHash": "sha256-aa2cf1fa9cf95eff90d0a13742178b311a21a4bdb16f31a787f7b188e10abd41"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/BikiniFlix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "BikiniFlix",
+    "internalName": "BikiniFlix",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Movies, TV shows and anime from bikiniflix.xyz (TMDB catalog). Plays its Bikini 1 HLS (up to 4K, extra audio tracks) with captions.",
+    "fileSize": 41731,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=bikiniflix.xyz&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a281b98d998ce66958f16b267d8d68d94cfb9b5d66a3fd991c67f9b464e70a5f",
+    "jarFileSize": 190028,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/BikiniFlix.jar",
+    "jarHash": "sha256-7f09b947fdecdb18d42934ea29443115a7701ba31fe573cf38389c47c7610259"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Fetcharr.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Fetcharr",
+    "internalName": "Fetcharr",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Adds \"Send to Fetcharr\" and \"Send season to Fetcharr\" to the episode/movie action menu. The chosen link, its headers and subtitles are handed to the Fetcharr Android app, which queues the download on your Fetcharr server. Requires the Fetcharr app (com.istarvin.fetcharr). Torrent, magnet, DRM and split-audio sources can't be sent.",
+    "fileSize": 32690,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "apiVersion": 1,
+    "fileHash": "sha256-a1a37e8db134355bec07a51b4504b324c31ea2a3956cbebe2094363c58ca1dad"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Flicx.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Flicx",
+    "internalName": "Flicx",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Movies, TV shows and anime from fli.cx. Plays its own HLS copies (up to 4K) with backups, subtitles in many languages, and sub and dub for anime.",
+    "fileSize": 56464,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fli.cx&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-2d20c6484b0356c246d742052d333357b24f47d687f0d7007bf114aa533206c7",
+    "jarFileSize": 270835,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Flicx.jar",
+    "jarHash": "sha256-de745e61699d11c816c0c9441f26f7b0eb232bb183a2de7603d19cb3407bb663"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/GoPlay.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "GoPlay",
+    "internalName": "GoPlay",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Korean, Chinese, Japanese and Thai dramas, movies and variety shows from GoPlay. Solves GoPlay's access check in a hidden WebView.",
+    "fileSize": 50126,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://assets.goplay.su/hearticon180.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6b77adbc9be75ab835b900c2a68fe9b7d3cf3fcbe00a7f829e44e7ce8dfd62c3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "KatDrama",
+    "internalName": "KatDrama",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "K-, C-, J- and Thai dramas and Asian movies from dramahq.tv (KatDrama, formerly k-drama.in), keyed by TMDB. HLS from the Castle and KissKH servers with many subtitle languages, for the titles the site already has streams for.",
+    "fileSize": 35596,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dramahq.tv&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-0d6ffe54b1ce2333323d507f7a549b62fdace8b78e8c5cc7e50300729d052244",
+    "jarFileSize": 143962,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.jar",
+    "jarHash": "sha256-62a01c6c772d76d7a8f86036ddc05e8a13f662753ba2a720fb3e870ea2e90274"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Kayoanime.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Kayoanime",
+    "internalName": "Kayoanime",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime from kayoanime.com: HEVC 1080p Dual Audio / Eng Sub releases hosted on Google Drive. Drive files are played through your own Google Drive proxy (Cloudflare Worker); set its API key in the plugin settings. Posts hosted on the site's Drive index mirrors play without it. Posts whose Drive folders are dead or only hold archives show no episodes.",
+    "fileSize": 94126,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kayoanime.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6482f2c1a4b83ffa0a4a2cb55c04b881140165d77f8938aaaab06fc3bde1676f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "KotoPlay",
+    "internalName": "KotoPlay",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime from kotoplay.to, subbed and dubbed. HLS up to 1080p from the site's MegaPlay player, with soft subtitles in several languages. Falls back to its sister site aniyan.to when kotoplay.to is down.",
+    "fileSize": 46661,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kotoplay.to&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-d5bc8ba909dbe0c16fe604bf73a1e5dbb01ce11f43bcc9530454b3ddf99171ec",
+    "jarFileSize": 215878,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.jar",
+    "jarHash": "sha256-21263f373370e8d24a18a3cf520fb6f587f23b2b061d7e50e9898822a074fcec"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Miruro.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Miruro",
+    "internalName": "Miruro",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Anime from Miruro. Sub, soft-sub and dub tracks from several servers, with selectable subtitles.",
+    "fileSize": 69811,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=miruro.cx&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-abe59dad6c38be86cb2eba40fcfe573d8bcc5ee06ae1380d19e88f079ce453ae",
+    "jarFileSize": 294448,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Miruro.jar",
+    "jarHash": "sha256-619b454b5aceb8137a0616f0f61f1ec0db7b04d094377ea0a491b47674543252"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/NetMirror.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "NetMirror",
+    "internalName": "NetMirror",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Movies and series from NetMirror, including regional and dubbed titles. Direct MP4 qualities and subtitles.",
+    "fileSize": 29972,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://netmirror.one/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-327e1aef0b8804ff2f8fec4b7b12f002d84dfd6c96160b7bc2fcb7664d5eda00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "SevenMovies",
+    "internalName": "SevenMovies",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Movies and TV shows from 7movies.la with Vidrift sources and subtitles.",
+    "fileSize": 56607,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=7movies.la&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-68840d43afb87a2cc10b6b9336d658f21006a7b2e3561d2ab73fb61fe961867a",
+    "jarFileSize": 312377,
+    "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.jar",
+    "jarHash": "sha256-4e4ad907b19d852671a82634b5dc2e92a4afbddb4ea442648e70e3b3f0587f89"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/StreamCorner.cs3",
+    "status": 1,
+    "version": 15,
+    "name": "StreamCorner",
+    "internalName": "StreamCorner",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Live sports and TV from StreamCorner (cornerstream.tech): NBA (live and full-game replays), NFL/CFB, UEFA Nations League, soccer, all-sports schedules and 24/7 channels. The site encrypts its catalog, so the plugin runs its decoder in a hidden WebView. Supports plain HLS, Amazon ClearKey DASH and NBA replay streams; links take a few seconds.",
+    "fileSize": 130979,
+    "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://cornerstream.tech/apple-touch-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-200526fed7d9a4790fae8bfca0faed220d59dc13adeb31c164cea304812bf986"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Almostott.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Almostott",
+    "internalName": "Almostott",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV and anime from Almostott (almostott.aethoflix.world) - TMDB catalog, 13 embed servers incl. anime (MegaPlay, 4Animo, Vumeto)",
+    "fileSize": 96118,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=almostott.aethoflix.world&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-2d56427c475bb39a145616904644ef0c97ad39c6281ca188722f4ede8b371683"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Arcod.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Arcod",
+    "internalName": "Arcod",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Arcod - lossless music from player.arcod.xyz. Search songs and albums and play them in FLAC. Signing in from settings is optional - the catalogue plays without it.",
+    "fileSize": 77007,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Music",
+      "Others"
+    ],
+    "iconUrl": "https://player.arcod.xyz/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-470bc6e6edcf89ecd71ecb81ea089b13deb5a5810318238c0dc2a261d17c4f80"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/CineLite.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "CineLite",
+    "internalName": "CineLite",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from CineLite (cinelite.xyz) - TMDB catalog with HLS streams",
+    "fileSize": 150616,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://cinelite.xyz/cinelite-logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d58f381e28eda9d6c1e8dba22241dbd1e4d96829b2a0e583b1556246f877ffb2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cinesrc.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Cinesrc",
+    "internalName": "Cinesrc",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "CineSrc - search any movie or series by title and get every server it offers, resolved through the site's own player",
+    "fileSize": 67350,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cinesrc.st&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-8f9fd2bbcb12469cd7d9baac9de57fed913bb4642639616e13a109273a93a3ce"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "ClownIPTVPlus",
+    "internalName": "ClownIPTVPlus",
+    "authors": [
+      "NivinCNC"
+    ],
+    "description": "Clown IPTV playlist with a country / region filter and an NSFW toggle (settings gear)",
+    "fileSize": 65265,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sxcce.dpdns.org&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-ef4c5c9719e499ed660c3a2009e7856d61054a28db4cbf2ea073ffb5a49ffb5d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cyneva.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Cyneva",
+    "internalName": "Cyneva",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV shows and anime from Cyneva - TMDB catalogue, search, every HLS provider the site resolves, with subtitles",
+    "fileSize": 74489,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cyneva.space&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-63367bc5a93eb9ca197ba3c437fd388edc334381c0550b4476eb36bdcb65e436"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Flixoid.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Flixoid",
+    "internalName": "Flixoid",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from Flixoid (FlixTech) - TMDB catalogue with multiple stream servers (VidRock, VidLink, VidFast, Vidsrc and more), subtitles and a Cloudflare bypass",
+    "fileSize": 89306,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=flixoid.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8a6eb2716f96bdb39ae847cd0fa2850b2164e0bbba5f7ea5d7811b41410d8e22"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/FlixVision.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "FlixVision",
+    "internalName": "FlixVision",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies & series from the Flix Vision app: TMDB catalogue with its FVStream sources (Dexter, AllMovieLand multi-audio incl. Hindi, VixSrc, Cloudnestra)",
+    "fileSize": 121950,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=flixvision.tv&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-c168efa270c4e862cbff97134068159aa2e0f748b573e4144d2747c624eccbb6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HotPlot.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "HotPlot",
+    "internalName": "HotPlot",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Short dramas from HotPlot - full catalogue, search, every episode unlocked (automatic anonymous account) and multi-language subtitles",
+    "fileSize": 76746,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hotplot.ai&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-071f41a1e6098fe2d7c40cb68563f87711d6588cdf5011446fbb88235f4c642c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Jhoomo.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Jhoomo",
+    "internalName": "Jhoomo",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "JioSaavn only: search songs, albums and artists, and play them at the bitrate you choose (settings gear)",
+    "fileSize": 94574,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Music",
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jiosaavn.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-75ee73c4a1107bef4cd6bf4aca9cde85a766c00f77a7750564bf898ce88d2a28"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/KiligDrama.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "KiligDrama",
+    "internalName": "KiligDrama",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Vertical short dramas from KiligDrama (kiligdrama.com) - ReelShort, DramaBox, ShortMax, GoodShort and more, free in HD",
+    "fileSize": 120364,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kiligdrama.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-a66572b322e06d790af14936d5b258d291e6c7cc2d81725aa06de52ba310e6b1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Monochrome.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Monochrome",
+    "internalName": "Monochrome",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Lossless music from Monochrome (monochrome.st) - search songs, albums and artists; passes the site's playback check automatically",
+    "fileSize": 82106,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Music"
+    ],
+    "iconUrl": "https://monochrome.st/assets/appicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1ce835da937c69b20a7348ba6597130fc57d86a1e4f50113d010b57dead6d4a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieNerds.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "MovieNerds",
+    "internalName": "MovieNerds",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from movienerds.site - TMDB catalogue with HLS streams and subtitles",
+    "fileSize": 73310,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://movienerds.site/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-e6221c3fd46a5f5438ac0504fbf8020a47a33acd6ce0b74e3503642f90bc374e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MusicBox.cs3",
+    "status": 1,
+    "version": 85,
+    "name": "MusicBox",
+    "internalName": "MusicBox",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Music – multi-provider (JioSaavn, Deezer, TIDAL, Qobuz, Amazon, Apple Music, SoundCloud, YouTube Music, Beatport, Jellyfin; Spotify, Melon, Genie and Bugs catalogues) with ZARZ signed-session playback and in-app authorization",
+    "fileSize": 294005,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Music",
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jiosaavn.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-c856fafcb1c78008435d4aecb7e9d3c7453f5d2d8fe6bd2ab5dc445899ca187f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/NartoDrama.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "NartoDrama",
+    "internalName": "NartoDrama",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Short dramas, movies and anime from Narto Drama (narto-drama.com) - DramaBox, ReelShort, ShortMax and 50+ providers",
+    "fileSize": 120184,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://narto-drama.com/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-0d385727a66e75d81c8e0c4ef2753fdcc710a14cf1585b95477cf8bb695ef1f6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Netout.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Netout",
+    "internalName": "Netout",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "NetOut (netout.pages.dev) - movies, series, anime and dramas with the site's own HLS streams, multiple servers, audio tracks and subtitles",
+    "fileSize": 79896,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=netout.pages.dev&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-9b7fb1b3842504896c37ad834f5654a3296034b98fbf57dff75d9aab1b891ef6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Pahenime.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Pahenime",
+    "internalName": "Pahenime",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Anime from Pahenime - catalogue, search, series details and every episode/quality, with the site's image-wrapped HLS decoded through a localhost proxy",
+    "fileSize": 92160,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=pahenime.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-f09832e83030ad2cef51e8bdf10820b5b8f8473117601c602c7ba46aad36e2ab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PopupBlocker.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "PopupBlocker",
+    "internalName": "PopupBlocker",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Closes popups opened by other extensions when they contain words you choose. Add the words in this extension's settings.",
+    "fileSize": 62883,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Others"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-f036151e6661b0795dbb9652ba200504320a9e5390f0ae2264ce4feecbb06448"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/RedFlix.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "RedFlix",
+    "internalName": "RedFlix",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV and anime from RedFlix (redflix.one) - TMDB catalog, 13 embed servers incl. Hindi",
+    "fileSize": 94322,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=redflix.one&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-d911d3986f1b10e93c251df970f252b180c4b03cc9b97a416d508051a6bb30f8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Reezn.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Reezn",
+    "internalName": "Reezn",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from Reezn (reezntvapp.com) - TMDB catalogue with multiple stream servers (VidRock, VidLink and embeds), subtitles and a Cloudflare bypass",
+    "fileSize": 98261,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=reezntvapp.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-d4a9d176271495b34867a64f4de7b4745648dd9e79bf07e9f5f75222fa401945"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/StoryReel.cs3",
+    "status": 1,
+    "version": 29,
+    "name": "StoryReel",
+    "internalName": "StoryReel",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Short-form vertical drama episodes from StoryReel - Hindi, English & multi-language shows, free and premium",
+    "fileSize": 106849,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=storyreel.life&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-df6b318bced95bbae8e5502697c19b2b2249af0c696689d2d86bb756a019ecc7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TgMusic.cs3",
+    "status": 1,
+    "version": 50,
+    "name": "TgMusic",
+    "internalName": "TgMusic",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Search music in several catalogues (JioSaavn, Deezer, Apple Music, SoundCloud, YouTube Music), then let your own Telegram bots download it. Sign in to Telegram once, add any number of bots, pick the catalogue and the bot, and the file the bot sends back is played.",
+    "fileSize": 315130,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Music",
+      "Others"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=telegram.org&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-7b498499063d6c5ac3c1d83479e88e7b24037b6fa4b994a945ca0efbc23d37eb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TPlayLive.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "TPlayLive",
+    "internalName": "TPlayLive",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Live TV from T Play Ultimate — 2500+ bundled channels (Entertainment, Movies, News, Sports, Music, Kids, Religious and more) plus live iptv-org playlists (Bangla, Hindi, movies, sports, kids, music). Direct HLS, grouped and searchable.",
+    "fileSize": 61806,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-4cf187a8d5ac3568fd4b9fe18fa03d545b7387051bdaa4cb240e79abffbdeafb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vedu.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Vedu",
+    "internalName": "Vedu",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV and anime (TMDB catalog) using part of the Vedu app's sources: Orbit servers (VidRock, Vidnest, VidKing, VidLink, VidUp, Videasy, 111Movies, 2Embed, Peachify, Cinezo, Vidlove, Vidsuper), Nova (Bingr) servers and anime adapters, MovieBox, Flixer, VidFast, VidSrc, NetMirror, 9Anime, AnimePahe, Dramika, plus MovieBox ShortTV and ReelShort (free episodes) short dramas. Not included: Bollywood (Pikashow), YouTube and AnimePahe's FlixCloud server",
+    "fileSize": 265555,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=moviesbox.net.co&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-f312ba5a56165521d923175b0606cc2fb9eaba491417f0e44e4314132f3f1f98"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vivarium.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Vivarium",
+    "internalName": "Vivarium",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV from Vivarium (vivarium.su) - TMDB catalog, streams caught behind Cloudflare in a hidden browser",
+    "fileSize": 121587,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=vivarium.su&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-e8771523928913d18c309359dde319f126397d3b35cf7a705b99b76c5f88e7d8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "BasketballReplays",
+    "internalName": "BasketballReplays",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "BA Replay full games online Free . Stream NBA Basketball replays full games. Spoiler Free , No Blackouts. No signup. Free Download High quality video in HD.",
+    "fileSize": 56329,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://basketballreplays.net/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-c9b73b8516a9689a55bab37782b85ad95b9f91f799dedd74d3340ee961f80d4c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/FootReplays.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "FootReplays",
+    "internalName": "FootReplays",
+    "authors": [
+      "ByAyzen"
+    ],
+    "fileSize": 66959,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "Others"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.footreplays.com/&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-e03aadfd14b54f944f7de4cba93d87b3c5f7cd7b2bffbfe2b7404144d6278a53"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Iwatchtheoffice.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Iwatchtheoffice",
+    "internalName": "Iwatchtheoffice",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Stream The Office (US) Online Free in HD on XBOX, Playstation, MOBILE, TABLET and PC",
+    "fileSize": 15788,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://iwatchtheoffice.cc&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-6fbc42b219603b51079c568ce4289e593598bf5f638ab73f01e51bbae1d26ea7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/JPFilms.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "JPFilms",
+    "internalName": "JPFilms",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Watch online The Yagyu Code: Secret Scrolls on Japanese Classic Movies and TVSeries (https://jp-films.com) with English Subtitle.",
+    "fileSize": 16874,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://kodasusaka.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-cfb3559349aacc4138567f4492b5e6943d7820bb0e88ebdeec251bef355849ab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Nekokun.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Nekokun",
+    "internalName": "Nekokun",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Nekokun adalah tempat nonton dan streaming animu favoritmu! Di sini tersedia berbagai resolusi untuk kalian download mulai dari 480p, 720p, dan 1080p. Selain bisa download kalian juga langsung bisa streaming dengan lancar dan tanpa lag!",
+    "fileSize": 25371,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "id",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nekokun.my.id&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-f8bc12bdb75f54b4b9039d44d74b23f54c7358f8aec353cf9c31e5a281a0f7e6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Subsplease.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Subsplease",
+    "internalName": "Subsplease",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "One stop shop for new animes!",
+    "fileSize": 15792,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://subsplease.org/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-a318b63f10570e4946ab57870c5240d620629abc1600c0c95efe2c6ad5170709"
+  },
+  {
+    "fileHash": "sha256-b3b3f04571e8a38b8e3af24a2e0bb897dda97b8c39ce4a1e22b2d0903b9cdf7a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/mysdhj00-del/My-CloudStream-Repo",
+    "fileSize": 135524,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Saher"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 26,
+    "internalName": "AnimeVerse",
+    "description": "AnimeVerse - إضافة أنمي متعددة المواقع: Miruro.tv + GogoAnime + Aniwatch (مواقع أخرى قريباً)",
+    "url": "https://raw.githubusercontent.com/mysdhj00-del/My-CloudStream-Repo/builds/AnimeVerse.cs3",
+    "name": "AnimeVerse"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/NropVox/cloudstream-extensions-nropvox/builds/JavExtractors.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "JavExtractors",
+    "internalName": "JavExtractors",
+    "authors": [
+      "NropVox"
+    ],
+    "description": "Host and JAV page extractors for the NSFW sources",
+    "fileSize": 96999,
+    "repositoryUrl": "https://github.com/NropVox/cloudstream-extensions-nropvox",
+    "language": "en",
+    "tvTypes": [
+      "Others"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-77b548cc14ee010ad0fa2048e1c93764d59928d616119827230671c037d360ea"
+  },
+  {
+    "iconUrl": "https://donghualand.com/icons/Icon-192.png",
+    "fileHash": "sha256-6474849ffc1662e960ae74dfb674ff516a8cefbfa622d3781d9699d628af7690",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Pujan1306/AnilabRepo",
+    "fileSize": 114366,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Void"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "DonghuaLandProvider",
+    "description": "Donghua Land - full 3D donghua catalogue, Netflix-style rows, next-season picks, fast links & optional DubbingV3 AI dub track (install engine in settings)",
+    "url": "https://raw.githubusercontent.com/Pujan1306/AnilabRepo/builds/DonghuaLandProvider.cs3",
+    "name": "DonghuaLandProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=xhamster.com&sz=%size%",
+    "fileHash": "sha256-f4054ca6813afde1db5079ba4e47842e867e2d7ab1caad7c4ceae1dda818250c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/punistek/PARS-CloudStream-Builds",
+    "fileSize": 25125,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "PARS"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "XHamsterTiktok",
+    "description": "PARS +18 Shorts provider",
+    "url": "https://raw.githubusercontent.com/punistek/PARS-CloudStream-Builds/builds/XHamsterTiktok.cs3",
+    "name": "XHamsterTiktok"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/ShakzzVerse.png",
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 70033,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 65,
+    "internalName": "ShakzzVerse",
+    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/ShakzzVerse.cs3",
+    "name": "ShakzzVerse",
+    "fileHash": "sha256-3c02c60d8e86c9081c6f685d7000822705de996e93b304a7af8e3cd069abeb53"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/Viu.png",
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 51611,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "Viu",
+    "description": "Viu Philippines: Asian dramas, movies and shows with English subtitles.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Viu.cs3",
+    "name": "Viu",
+    "fileHash": "sha256-9a3840d38a4cf24634d245fa9de9244559e08cfb125796e7e271b529046eaf94"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/DesiPorn.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "DesiPorn",
+    "internalName": "DesiPorn",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "DesiPorn  -Watch Porn Movies with original high speed servers",
+    "fileSize": 16164,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-684a0a093037b4ee4e1e7467fe0e40de5fde583212ab5296296c3dc94af643e6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/FullPorn.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "FullPorn",
+    "internalName": "FullPorn",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "FullPorn - Watch Porn Movies with original high speed servers",
+    "fileSize": 16718,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-5fb4c4b5edb553b3c4428c2a41d33d2ecc1aa3fb2f80abf7877b960f1a3976cc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Jav.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Jav",
+    "internalName": "Jav",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "Jav - Watch Porn Movies with original high speed servers",
+    "fileSize": 19834,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-de975aa3ace0dea567191ec8c9e981bd342d136c419d2f66817b8dbc673d7938"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/PornHD3x.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "PornHD3x",
+    "internalName": "PornHD3x",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "PornHD3x  -Watch Porn Movies with original high speed servers",
+    "fileSize": 56457,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-c350771f8bf90db1bcd1b4dab3c2df8a7c477c1c189a09689e293a993a52793f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Pvzija.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Pvzija",
+    "internalName": "Pvzija",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "Multiple Languages - Watch Porn Movies with original high speed servers",
+    "fileSize": 30550,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1d4336f8d7723ee6ac7b3af43989140bd50aa129154b7e8bc6141476b393cc32"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/ThePornBang.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "ThePornBang",
+    "internalName": "ThePornBang",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "ThePornBang - Watch Porn Movies with original high speed servers",
+    "fileSize": 29965,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-90d5cf532966f1f2f20ea274cdb8689dad86565201f724dd1f9f672e7b37a628"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Watchporn.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Watchporn",
+    "internalName": "Watchporn",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "WatchPorn - Watch Porn Movies with original high speed servers",
+    "fileSize": 44286,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://watchporn.to/&size=32",
+    "apiVersion": 1,
+    "fileHash": "sha256-80dd7461130951302ebb0b67437fa5aadf16b7383465d8068da8b1c4bc8441a5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "XmoviesForYou",
+    "internalName": "XmoviesForYou",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "XMoviesForYou - Watch Porn Movies with original high speed servers",
+    "fileSize": 17405,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://xmoviesforyou.com/&size=32",
+    "apiVersion": 1,
+    "fileHash": "sha256-4aa739c94975d466f9b0ac545f211de0099d8ab2d60ddf6b0e6e1f1435147479"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "xVideos",
+    "internalName": "xVideos",
+    "authors": [
+      "sturdyfishstick"
+    ],
+    "description": "Multiple Languages is a free hosting service for porn videos.",
+    "fileSize": 15822,
+    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
+    "language": "en",
+    "tvTypes": [
+      "Movies"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.xvideos.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-ce3ee035e8c8a5bb859b47d9f5792a4e72948cb4ba6348b6abd9ca138c478706",
+    "jarFileSize": 52712,
+    "jarUrl": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.jar",
+    "jarHash": "sha256-3c980a249f1a2081cad30a6e8cfaedf037036137ef4311c659e2d952a9b0f577"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LightFlix",
+    "internalName": "LightFlix",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "LightFlix • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "fileSize": 146398,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7b5c9337953abf5f2e78263734e34361ebb6bbb988337c650c0a7a2849a4e9ab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SevenReels.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "SevenReels",
+    "internalName": "SevenReels",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "7Reels • 4K Direct Master Stream Router (VidFast, VidCore, VixSrc)",
+    "fileSize": 138286,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-28149d54b73d03ad9e48f84dd18a0d6cc413e1609431702f1d2df36b22c42b52"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Velarium.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Velarium",
+    "internalName": "Velarium",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Velarium • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "fileSize": 146431,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5a221b247e8b919774b87b6c910da32f8820dafcefc4f77919ef128b5858c0c1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimekhorBackup.cs3",
+    "status": 1,
+    "version": 23,
+    "name": "AnimekhorBackup",
+    "internalName": "AnimekhorBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime and Movies",
+    "fileSize": 28510,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-23d1b066c6672fd11245c9f0dee308764c805a033ee1bbd4ad594054a1d2173d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimesaltBackup.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "AnimesaltBackup",
+    "internalName": "AnimesaltBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime/Cartoon in Hindi",
+    "fileSize": 41638,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-191194016f6c721fe80261b03b21539d5a91462cdd115edb9608f85af7ba128f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CinefreakBackup.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "CinefreakBackup",
+    "internalName": "CinefreakBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Bangla/Hindi Movies/Series",
+    "fileSize": 68862,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/cinefreak.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-202ccf8f2a412655d8dc49cf628f0b92c0433dcdafe4a691bff837d8938004d3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/DonghuastreamBackup.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "DonghuastreamBackup",
+    "internalName": "DonghuastreamBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Donghuastream untuk donghua / Chinese anime.",
+    "fileSize": 40612,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6e4566d5ae94088139f38bd32690518ff5b03e24cdae727e018050a07a8b1239"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/GoojaraBackup.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "GoojaraBackup",
+    "internalName": "GoojaraBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Movies and Series (Mostly 720p)",
+    "fileSize": 43912,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-de5a33433573f1b8ffde7211434ead9ff20603668aee35256dc269402dc8254c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/IdlixProviderBackup.cs3",
+    "status": 1,
+    "version": 49,
+    "name": "IdlixProviderBackup",
+    "internalName": "IdlixProviderBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
+    "fileSize": 60684,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z2.idlixku.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-d0a23a053033bdbe6d347d5513e1d7c296569ab3650f035548e5a4fae20f41dc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/LayarKacaProviderBackup.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "LayarKacaProviderBackup",
+    "internalName": "LayarKacaProviderBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "LayarKaca — provider film dan series subtitle Indonesia dengan kategori LK21/Nontondrama lengkap serta parser API/player yang diperkuat.",
+    "fileSize": 60444,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://assets.lk21.party/favicons/apple-icon-144x144.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-38934b9847e241b9dfa804dcabc46de136c17606ec19cb5ab81b125d791abea2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/MovieBoxProviderBackup.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "MovieBoxProviderBackup",
+    "internalName": "MovieBoxProviderBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Multi Language Movies and Series Provider",
+    "fileSize": 45786,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/MovieBoxProvider/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f7d968a5a387c45f3c5ac45f9d4044fea25983f82f8c13adc95c9f12ebb6b4f5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/PmsmBackup.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "PmsmBackup",
+    "internalName": "PmsmBackup",
+    "authors": [
+      "sad25kag,Duro92"
+    ],
+    "description": "PMSM (Pencuri Movie Sub Malay)",
+    "fileSize": 25321,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6e51d6696c60464b215306429cb94f168d992b02320e50387be84e2001aaef26"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/StreamPlayBackup.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "StreamPlayBackup",
+    "internalName": "StreamPlayBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "#1 best extention based on MultiAPI",
+    "fileSize": 958956,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "apiVersion": 1,
+    "fileHash": "sha256-40c31fa2d2da02111b649fd3a3a34e2dc9ee4a6172c5a1f859b5952afdd5f1ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonHubBackup.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "ToonHubBackup",
+    "internalName": "ToonHubBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "ToonHub4u Multi Language",
+    "fileSize": 26425,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-056622f7238f407ef717a215229e4fbe9e25789fa8658a86c1ab1952329b424d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonstreamBackup.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "ToonstreamBackup",
+    "internalName": "ToonstreamBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "ToonStream Multi Language",
+    "fileSize": 30919,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/toonstream.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-52d7840b171319c08196ca39b54a231bcecebdbc127ac1ede244021b288ae65b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AllWish.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "AllWish",
+    "internalName": "AllWish",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Anime from all-wish.me",
+    "fileSize": 73200,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "All"
+    ],
+    "iconUrl": "https://all-wish.me/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-bd139c832fd67dac10abd23fdea6f7d0dcea6d2886ef407e1deb170fce8d207c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AninekoBackup.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AninekoBackup",
+    "internalName": "AninekoBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Anime from Anineko",
+    "fileSize": 32263,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/Anineko.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d650bda07c302de61e8b51cc81fcdd83e4a2f3da4eac56ceead26a99b1e071df"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDb.cs3",
+    "status": 1,
+    "version": 16,
+    "name": "AniDb",
+    "internalName": "AniDb",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Animes",
+    "fileSize": 100920,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/anidb.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8cc5d15adbbd9754ed1142103a8aa5df0b95665073fa1ae6437a297875b53106"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CloudPlay.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "CloudPlay",
+    "internalName": "CloudPlay",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "CloudPlay Live TV Extension",
+    "fileSize": 66705,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/cloudplay.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-fa5a664419946bfa225e89e123a7c33bbd0bb452105024b743176610187cbf92"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/KayiFamilyTv.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "KayiFamilyTv",
+    "internalName": "KayiFamilyTv",
+    "authors": [
+      "KaifTaufiq"
+    ],
+    "description": "KayiFamilyTv has Turkish Drama and Documentaries with English / Spanish Subtitles.",
+    "fileSize": 31838,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/master/KayiFamilyTv/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a9aa84ac6d42c7fdbfb702cda645aae9fc486a32755636dab81feb2c611e7773"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokusatsuUltimate.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "TokusatsuUltimate",
+    "internalName": "TokusatsuUltimate",
+    "authors": [
+      "Phisher98,YoureMotherHelped-Love-Mom"
+    ],
+    "description": "Stream tokusatsu content including Kamen Rider, Super Sentai, Metal Heroes, and other Japanese special effect series with English subs",
+    "fileSize": 27393,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/master/TokusatsuUltimate/TokusatsuUltimateIcon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a0278c38378c8c2097e343270f844c6ab3168294e832e3c99ad4a0519508e009"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokuZilla.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "TokuZilla",
+    "internalName": "TokuZilla",
+    "authors": [
+      "KaifTaufiq,Phisher98"
+    ],
+    "description": "Stream tokusatsu content including Power Ranger, Kamen Rider, Super Sentai, Metal Heroes, and other Japanese special effect series with English subs",
+    "fileSize": 18344,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/master/TokuZilla/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f8ed0a62c8355a0c2a2ca4d54cd9f0226750b09517249e09971a1b88e0440288"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnineMovies.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AnineMovies",
+    "internalName": "AnineMovies",
+    "authors": [
+      "sad25kag"
+    ],
+    "fileSize": 43813,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animemovies.org&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-ac18f4d668ec6e6f49ccd4f52cec500e8bdf06eaa905b9f8a4ddca4cd6b75920"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDbBackup.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AniDbBackup",
+    "internalName": "AniDbBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Animes",
+    "fileSize": 51463,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anidb.app/images/fav-512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-66f35e2f28bbc9966ea638f072f6aa178c43d04bd6b329f3c9a5ed75a4ede30e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/FourKHDHubBackup.cs3",
+    "status": 1,
+    "version": 34,
+    "name": "FourKHDHubBackup",
+    "internalName": "FourKHDHubBackup",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "4K Movies Extension by HDHUB4U",
+    "fileSize": 65336,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/sad25kag/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1a48af8e72ed5fe321c5953d3a8f5cab2db691d81a228d568da2bb9d56519fe6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NanimeIndo.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "NanimeIndo",
+    "internalName": "NanimeIndo",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "NanimeIndo provider with defensive homepage, search, detail, episode and playback parsing for the active nanimeindo.com source.",
+    "fileSize": 38835,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nanimeindo.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-29161a99eb8c9cdbda89374aa1949d33fbb12a42fd1c512f9773ea5109f11933"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NoDrasia.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "NoDrasia",
+    "internalName": "NoDrasia",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Provider CloudStream untuk NoDrasia - nonton drama BL/GL Asia subtitle Indonesia.",
+    "fileSize": 34149,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nodrasia.cc&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-7e962ccbf9b6d4cc591a53b45bc80d8d56b2f13c5f0e21ce7689224c1f6582ab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NontonAnimeX.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "NontonAnimeX",
+    "internalName": "NontonAnimeX",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Nonton Anime dan Donghua Subtitle Indonesia",
+    "fileSize": 33609,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nontonanimex.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-63e238e1dca2ab6e56e379ca0167a0caa83bd26860667200945c388e64374081"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CNCVerse.cs3",
+    "status": 1,
+    "version": 61,
+    "name": "CNCVerse",
+    "internalName": "CNCVerse",
+    "authors": [
+      "sad25kag"
+    ],
+    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+    "fileSize": 64831,
+    "repositoryUrl": "https://github.com/xr3ed/xr3ed-Repo",
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/CNC%20Verse/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-020e4b137c509a80bde71e789e6603ec02fa874a1d456255653d01defd148f08"
+  },
+  {
+    "fileHash": "sha256-6516ed24c7b4f425e29a33ba93a24ccbb554cd57abdb43dd74db806996e51220",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/youssefsouri90-art/animewitcher-cloudstream",
+    "fileSize": 24493,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "youssefsouri90-art"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "MappleProvider",
+    "description": "Mapple (movies and series, all subtitle languages)",
+    "url": "https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/builds/MappleProvider.cs3",
+    "name": "MappleProvider"
   }
 ]

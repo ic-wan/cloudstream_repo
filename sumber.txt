@@ -231,3 +231,135 @@ https://raw.githubusercontent.com/Young12-think/Cloudstream/builds/repo.json
 
 GitHub discovery - Zivalez/zvlzPlay:
 https://raw.githubusercontent.com/Zivalez/zvlzPlay/builds/repo.json
+
+GitHub discovery - 2Gbps/CloudStream-BonoboSubs:
+https://raw.githubusercontent.com/2Gbps/CloudStream-BonoboSubs/main/repo.json
+
+GitHub discovery - AaronStoneA113/my-cloudstream-repo:
+https://raw.githubusercontent.com/AaronStoneA113/my-cloudstream-repo/main/repo.json
+
+GitHub discovery - Abodabodd/re-3arabi:
+https://raw.githubusercontent.com/Abodabodd/re-3arabi/main/repo.json
+
+GitHub discovery - AC321-beep/DonghuaStans:
+https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/repo.json
+
+GitHub discovery - AcbNerde/inciks:
+https://raw.githubusercontent.com/AcbNerde/inciks/master/repo.json
+
+GitHub discovery - AminSiddika/AIO-Hentai:
+https://raw.githubusercontent.com/AminSiddika/AIO-Hentai/main/repo.json
+
+GitHub discovery - AYEmoon777/cloudstream-custom-repo:
+https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/main/repo.json
+
+GitHub discovery - aytzey/cs-kraptor:
+https://raw.githubusercontent.com/aytzey/cs-kraptor/master/repo.json
+
+GitHub discovery - azharbal94/TurkMS:
+https://raw.githubusercontent.com/azharbal94/TurkMS/builds/repo.json
+
+GitHub discovery - binapalawan-collab/dramawave-cloudstream:
+https://raw.githubusercontent.com/binapalawan-collab/dramawave-cloudstream/main/repo.json
+
+GitHub discovery - crazyslasher12/cloudstream-extensions-crazyslasher12:
+https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/main/repo.json
+
+GitHub discovery - doGior/doGiorsHadEnough:
+https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/repo.json
+
+GitHub discovery - dori16/dorino:
+https://raw.githubusercontent.com/dori16/dorino/main/repo.json
+
+GitHub discovery - Dragneelisdagoat/FliCxCloudStreamRepo:
+https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/repo.json
+
+GitHub discovery - elhaoy8474-png/arabic-extensions:
+https://raw.githubusercontent.com/elhaoy8474-png/arabic-extensions/main/repo.json
+
+GitHub discovery - F0Rextasy/bigbullapp-cs:
+https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json
+
+GitHub discovery - GD2021/CDEScript:
+https://raw.githubusercontent.com/GD2021/CDEScript/main/repo.json
+
+GitHub discovery - IstarVin/cloudstream-extensions-istarvin:
+https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/repo.json
+
+GitHub discovery - khalsatorrent-droid/Watchuu:
+https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/main/repo.json
+
+GitHub discovery - Kraptor123/Cs-GizliKeyif:
+https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/master/repo.json
+
+GitHub discovery - Kraptor123/Cs-Karma:
+https://raw.githubusercontent.com/Kraptor123/Cs-Karma/master/repo.json
+
+GitHub discovery - KSHITIJ8473/raghav:
+https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json
+
+GitHub discovery - lepotane/MRC-builds:
+https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json
+
+GitHub discovery - MrXtron/CloudStream-Extension:
+https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/repo.json
+
+GitHub discovery - mysdhj00-del/My-CloudStream-Repo:
+https://raw.githubusercontent.com/mysdhj00-del/My-CloudStream-Repo/builds/repo.json
+
+GitHub discovery - Nahsor1234/med:
+https://raw.githubusercontent.com/Nahsor1234/med/main/repo.json
+
+GitHub discovery - NropVox/cloudstream-extensions-nropvox:
+https://raw.githubusercontent.com/NropVox/cloudstream-extensions-nropvox/builds/repo.json
+
+GitHub discovery - phisher98/cloudstream-extensions-phisher:
+https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/repo.json
+
+GitHub discovery - PobloMert/PobloStream:
+https://raw.githubusercontent.com/PobloMert/PobloStream/master/repo.json
+
+GitHub discovery - Pujan1306/AnilabRepo:
+https://raw.githubusercontent.com/Pujan1306/AnilabRepo/main/repo.json
+
+GitHub discovery - punistek/PARS-CloudStream-Builds:
+https://raw.githubusercontent.com/punistek/PARS-CloudStream-Builds/builds/repo.json
+
+GitHub discovery - Sartuck/ruststream-plugins:
+https://raw.githubusercontent.com/Sartuck/ruststream-plugins/main/repo.json
+
+GitHub discovery - Shakzz890/cloudstream-extensions-shakzz:
+https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/repo.json
+
+GitHub discovery - tasirin1/moviebox-tasirin:
+https://raw.githubusercontent.com/tasirin1/moviebox-tasirin/main/repo.json
+
+GitHub discovery - techmind09/sitcky:
+https://raw.githubusercontent.com/techmind09/sitcky/main/repo.json
+
+GitHub discovery - techmind09/sturdy:
+https://raw.githubusercontent.com/techmind09/sturdy/main/repo.json
+
+GitHub discovery - techmind09/sturdyfishstick:
+https://raw.githubusercontent.com/techmind09/sturdyfishstick/main/repo.json
+
+GitHub discovery - TheSMandal/zayn-play-repo:
+https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/repo.json
+
+GitHub discovery - voidece/kyren-repo:
+https://raw.githubusercontent.com/voidece/kyren-repo/builds/repo.json
+
+GitHub discovery - Wiojelt/TurkSinema:
+https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json
+
+GitHub discovery - Wiojelt/TurkSpor:
+https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json
+
+GitHub discovery - xr3ed/xr3ed-Repo:
+https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/repo.json
+
+GitHub discovery - yeliseyup/yeliseyup:
+https://raw.githubusercontent.com/yeliseyup/yeliseyup/master/repo.json
+
+GitHub discovery - youssefsouri90-art/animewitcher-cloudstream:
+https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/main/repo.json
