@@ -2822,5 +2822,2042 @@
     "description": "Unified TMDB provider for Movies, TV Series, Asian Dramas, and Anime with Indonesian Subtitles via IDLIX, LK21, BlurayUFR, Rebahin, and Otakudesu",
     "url": "https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/releases/download/v29/TMDBIndo.cs3",
     "name": "TMDBIndo"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/arranoust/MiraiExt-CloudStream/builds/SokujaProvider.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "SokujaProvider",
+    "internalName": "SokujaProvider",
+    "authors": [
+      "arranoust"
+    ],
+    "description": "Sokuja - Nonton anime subtitle Indonesia.",
+    "fileSize": 50205,
+    "repositoryUrl": "https://github.com/arranoust/MiraiExt-CloudStream",
+    "language": "id",
+    "tvTypes": [
+      "Anime"
+    ],
+    "iconUrl": "https://x6.sokuja.uk/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-02e02623923e7216a123838394686bf47dada3c53d2da7642a6b0bde6ff3c69c"
+  },
+  {
+    "name": "IndoAV",
+    "internalName": "IndoAV",
+    "description": "IndoAV (indoav.com) — video Indonesia, kategori, pencarian, trending",
+    "authors": [
+      "Xiaodi"
+    ],
+    "version": 13,
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/cloudstream-indoav/main/IndoAV12.cs3",
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ]
+  },
+  {
+    "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD5KTf3taknWZ6YLFfkHAvDCoeC79LCjfh1T5VsBajkI0hFV4afH6WBwDeiHrGtkYKaRMX4pAWa_M2kG8LXefpk8g6Ug35PnJyXpiro5lPw8tcXMPA_6RFcRw3dYQkoZgXDdjiMdHde2k8ZfwTlazvlVerXAhdrLDNAeo5NysoU-CScOAcVmsosVl_cA/s1600/NewLogo.png",
+    "fileHash": "sha256-5f3aa6b0970c547897c86d2f0384fcc6f1736f869de2e30177333c040a071e8e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590576,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "TvSeries"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderAnichin",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🎬 Anichin - Streaming Anime China Subtitle Indonesia dengan kualitas tinggi dan update tercepat!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnichin.cs3",
+    "name": "ProviderAnichin"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.animasu.top&size=%size%",
+    "fileHash": "sha256-f5825c40063820251d219228cc323c865c5a09c5508fdd420576d0b247885184",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590595,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated",
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderAnimasu",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🐰 Animasu - Streaming Anime Subtitle Indonesia dengan kualitas tinggi dan update tercepat!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnimasu.cs3",
+    "name": "ProviderAnimasu"
+  },
+  {
+    "iconUrl": "https://animexin.dev/wp-content/uploads/2026/01/cropped-New-Logo-e1768365053967-192x192.png",
+    "fileHash": "sha256-7e80049cb75763d16575b8c2595924aa0051ddc3f190eee267377a39c585efee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590543,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "TvSeries"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderAnimexin",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🎬 AnimexinDev - Streaming Anime Subtitle Indonesia dengan multi-server player!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnimexin.cs3",
+    "name": "ProviderAnimexin"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=donghive.vip&sz=128",
+    "fileHash": "sha256-a8cdc23a56f33fc48a01471bc1cf34f01cffac58f3bbf816fd12684ff020e2a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590544,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "TvSeries"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderDonghive",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🐝 Donghive - Platform streaming donghua China dengan subtitle Indonesia, dari jaringan Auratail!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDonghive.cs3",
+    "name": "ProviderDonghive"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+    "fileHash": "sha256-e19f895e12eb53f99a63855df4525241bc6fdc4e2089f01981a7bbb0d9972aad",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590613,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderDonghuastream",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🐉 Donghuastream - Platform streaming anime Donghua China dengan subtitle Indonesia terlengkap!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDonghuastream.cs3",
+    "name": "ProviderDonghuastream"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=simplycufflinks.com&sz=%size%",
+    "fileHash": "sha256-3879c27b64eacec00d92cc925d3f1eb84a2fae7da73263ebd7c7901934d606e4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590568,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderDutamovie21",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] Dutamovie21 - Nonton film box office, series, dan serial TV subtitle Indonesia",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDutamovie21.cs3",
+    "name": "ProviderDutamovie21"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=indodr21.putar.in&sz=%size%",
+    "fileHash": "sha256-c7c15005d99e2bfa626e45091ede24eaf493c2b2c53628c8fe36b065cc47e639",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590564,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderIndoDrama21",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🎬 IndoDrama21 - Nonton film box office, series, dan Asian drama dengan subtitle Indonesia gratis!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderIndoDrama21.cs3",
+    "name": "ProviderIndoDrama21"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=d21.team&sz=%size%",
+    "fileHash": "sha256-cfce42bb38d66acd51a80a0a878f5cd5867f7cd45e54349fab0a4914aa076b86",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590567,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderLayarKaca21",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🎬 LayarKaca21 - Nonton film box office, series, dan Asian drama dengan subtitle Indonesia gratis!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderLayarKaca21.cs3",
+    "name": "ProviderLayarKaca21"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.samehadaku.how&size=%size%",
+    "fileHash": "sha256-d271eedae3fabcf81141c2cbad19c444a9f4c59c179b9e031cc22e33dd10710a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590577,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz",
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderSamehadaku",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] ⛩️ Samehadaku - Streaming Anime Subtitle Indonesia dengan kualitas tinggi dan update tercepat!",
+    "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderSamehadaku.cs3",
+    "name": "ProviderSamehadaku"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anichin.moe&sz=%size%",
+    "fileHash": "sha256-44033ec710d48f3146112b1abafbff2e026135ca6e0e86de2462a27a4426d14d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/etziv/zivstream-ext",
+    "fileSize": 224158,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "etziv"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 6,
+    "internalName": "Dongziv",
+    "description": "Nonton donghua sub Indo dari beberapa sumber dalam satu katalog: judul yang sama digabung, episode saling melengkapi, server terbaik diutamakan.",
+    "url": "https://raw.githubusercontent.com/etziv/zivstream-ext/builds/Dongziv.cs3",
+    "name": "Dongziv"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AlqanimeProvider.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AlqanimeProvider",
+    "internalName": "AlqanimeProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Alqanime — Streaming Anime, Donghua Subtitle Indonesia",
+    "fileSize": 92656,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-80cb741d9bfbba8b1e08078eb16d6a1a3292a7296acc2672f62aae8741bbd13d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimasuProvider.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "AnimasuProvider",
+    "internalName": "AnimasuProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Animasu — Streaming Anime Subtitle Indonesia",
+    "fileSize": 60437,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://1.bp.blogspot.com/-713bWoqV1B8/XcKqwjGjsZI/AAAAAAAAFiM/3nA8P_d50FcCWEnw6uhSeVEtPzKDH6_eQCLcBGAsYHQ/s1600/animasu.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-5c6d23e02093e47c7262e5daaf9a32d7ee639e6a51923d4133fdc59511904305"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimeinProvider.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "AnimeinProvider",
+    "internalName": "AnimeinProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Animein — Streaming Anime Subtitle Indonesia (API)",
+    "fileSize": 49261,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animein.net&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-f5af5f42b320023c66b56d52019a3362aef60a169d7f6cdc4c080822f770b420"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/NekopoiProvider.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "NekopoiProvider",
+    "internalName": "NekopoiProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "NekoPoi — Streaming Hentai, Porn and JAV Subtitle Indonesia",
+    "fileSize": 42820,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nekopoi.care&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-953734b5f45d609520f25a8a6f462ab8bb2902d44c8398dc0e3d3a88d8c44ecc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/NimegamiProvider.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "NimegamiProvider",
+    "internalName": "NimegamiProvider",
+    "authors": [
+      "Hexated"
+    ],
+    "description": "Nimegami — Streaming Anime Subtitle Indonesia",
+    "fileSize": 51134,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nimegami.id&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-94fc6e3590324fcfb66ab84b6635132bea15067789d4bc617f23a5da47c3905d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/WinbuProvider.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "WinbuProvider",
+    "internalName": "WinbuProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Winbu — Streaming Anime & Series with Indonesian Subtitles",
+    "fileSize": 53132,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "TvSeries"
+    ],
+    "iconUrl": "https://winbu.org/wp-content/uploads/2025/04/file-0000000068a051f6aed60f781c75581b-conversation-id-67ef899f-e0f8-8011-8643-02848517c045-message-i-1-e1744432620825.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a732328a039b25d64f07e0bddbfc49206e92688e2f7fae91afd601bba9d2de3c"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=154.26.137.28&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/kagemdhamel/CSIndo",
+    "fileSize": 17700,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated",
+      "TeKuma25"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 15,
+    "internalName": "AnimeSail",
+    "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/AnimeSail.cs3",
+    "name": "AnimeSail"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=oploverz.care&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/kagemdhamel/CSIndo",
+    "fileSize": 25222,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 32,
+    "internalName": "OploverzProvider",
+    "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/OploverzProvider.cs3",
+    "name": "OploverzProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anoboy.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Anoboy",
+    "internalName": "Anoboy",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate dari Anoboy.",
+    "fileSize": 33402,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.lat&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a7f5ff6f23ab868ee68d634f74c31db591e5935aee929d698685cf1d62f60d36"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Budi.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Budi",
+    "internalName": "Budi",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Koleksi buku video edukasi anak dan literasi digital dari BUDI Kemendikdasmen.",
+    "fileSize": 16973,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://budi.kemendikdasmen.go.id/assets/images/logo/si-glen.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8a868e01f6fc89e97793be79cedff369850ec4f9efdc24366ba7901415419137"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/DramaQu.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "DramaQu",
+    "internalName": "DramaQu",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terupdate dari DramaQu.",
+    "fileSize": 30979,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dramaqu.ad&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-ad41adafa66ef018bcf5c09c7e54f3823f30551e05eb780fc545cd739aa9ebf5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Layaranime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Layaranime",
+    "internalName": "Layaranime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime terlengkap dan terupdate dari Layaranime.",
+    "fileSize": 19105,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=layaranime.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-e6d3f952b3ff72cf6423883ea1f2e88f1abd3e9ee9edbbbc6f3bf73d90ee1228"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "Minioppai",
+    "internalName": "Minioppai",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai.",
+    "fileSize": 35745,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minioppai.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a374004e80229a95236597914ce4ba0a194866ebdc31f3df40b7eaf4533951c0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "NontonAnimeID",
+    "internalName": "NontonAnimeID",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate gratis dari NontonAnimeID.",
+    "fileSize": 39564,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nontonanime.id&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-753776fde360120d832e77a100b3090a5fdb1df41ae04ac0af7facbde20e0e7c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "NontonDrama",
+    "internalName": "NontonDrama",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming drama Asia, drama Korea, dan serial TV sub Indo dari NontonDrama (Dramamu).",
+    "fileSize": 29701,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.nontondrama.vip&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-f9c3e7046b442ac7263a6ad90abff5e25208960087846fe9ca987151d7514b0b"
+  },
+  {
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://allpornstream.com/&size=128",
+    "fileHash": "sha256-84428e023c4f196b64270accd566760aeddeeb1c860fd00ba685fb11c1a30d4b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 18582,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "Allpornstream",
+    "description": "Semua Aliran Porno - Video HD Porno Gratis. Tonton film seks definisi tinggi terbaik dengan gadis-gadis seksi. Allpornstream.com memberi Anda ribuan video porno 1080p, 4k, dan gratis, hd porn tube",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Allpornstream.cs3",
+    "name": "Allpornstream"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://auratail.vip&size=%size%",
+    "fileHash": "sha256-2acaf24739f86357c581582418e5279e3f6d750b80a07a3e4d5122cc23200ab1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 36267,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "AuraTail",
+    "description": "AuraTail Donghua",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AuraTail.cs3",
+    "name": "AuraTail"
+  },
+  {
+    "iconUrl": "https://www.themoviedb.org/favicon.ico",
+    "fileHash": "sha256-0e0c1bcd67d19ee1c444cd4fbf67aa0eb262a2dacc555936cb12ff4b2e256eeb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 62259,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "AutoEmbedProvider",
+    "description": "AutoEmbed TMDB-backed movie and TV catalog provider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AutoEmbedProvider.cs3",
+    "name": "AutoEmbedProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://azmovies.to&size=%size%",
+    "fileHash": "sha256-9467e21864b03ea06e81a03b7ea45a2d28079118466280bd5ec545635f152033",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 53928,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Azmovies",
+    "description": "Azmovies",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Azmovies.cs3",
+    "name": "Azmovies"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.aznude.com/&size=48",
+    "fileHash": "sha256-c836434e32881dbe9986bbfd7e9af5173f7d83995dde17f56b0dd2cf3a96fbef",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 31153,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 8,
+    "internalName": "AZNude",
+    "description": "Welcome to AZNUDE! We have a large, free, every day growing universe of celebrity nudity where stars from all movies and series shine.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AZNude.cs3",
+    "name": "AZNude"
+  },
+  {
+    "fileHash": "sha256-ba8f8ebc2805c86d78d2e29e50a934d5d54d648931941b14c4930e45664d5924",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 56784,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "OpenAI"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "BstationProvider",
+    "description": "Provider anime Bstation region Indonesia",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/BstationProvider.cs3",
+    "name": "BstationProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Cinemacity.png",
+    "fileHash": "sha256-16b868c19965faec57112ddb0069061a0475cf74afd5aa33283afbdbc107f6b9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 55046,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "CinemacityProvider",
+    "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/CinemacityProvider.cs3",
+    "name": "CinemacityProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama.sansekai.my.id&size=%size%",
+    "fileHash": "sha256-41e725482248b5af241d6f13b677ec2573bae139906e7b3763e1829d916ade8f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 39916,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Dramabox",
+    "description": "DramaBox provider via Sansekai API",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Dramabox.cs3",
+    "name": "Dramabox"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama-id.com&size=%size%",
+    "fileHash": "sha256-82bd2d3739027410f5024f1a813fb8ee92c72c762141c6d520c4ab67882c6685",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 46572,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DramaIdProvider",
+    "description": "DramaID - drama Asia subtitle Indonesia.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/DramaIdProvider.cs3",
+    "name": "DramaIdProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmapik.singles&size=%size%",
+    "fileHash": "sha256-4ffbd53287b8c7d3531cc2c548636c865af6b586a1bf30009fd4db4caf0c4687",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 24312,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 3,
+    "internalName": "FilmApik",
+    "description": "Filmapik",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FilmApik.cs3",
+    "name": "FilmApik"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=fitnakedgirls.com",
+    "fileHash": "sha256-18b54b61fe60c02d2a1fd1d415bc72e421236f7c9202c5c5595ecce0853f05bb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 16562,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 6,
+    "internalName": "FitNakedGirls",
+    "description": "FitNakedGirls NSFW video provider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FitNakedGirls.cs3",
+    "name": "FitNakedGirls"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=freepornvideos.xxx&sz=%size%",
+    "fileHash": "sha256-eab7d810403372061bc02b8bd6106b02784d7b809124ba911f924c0d81f472da",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 20171,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 7,
+    "internalName": "FreePornVideos",
+    "description": "Premium porn with 4K support",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FreePornVideos.cs3",
+    "name": "FreePornVideos"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=freeuseporn.com&sz=%size%",
+    "fileHash": "sha256-84ec346476aa939006f3d5d044fbebe0d216bad7611070f5c3a7a7fd4eee9086",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 13909,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "FreeUsePorn",
+    "description": "FreeUsePorn NSFW video provider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FreeUsePorn.cs3",
+    "name": "FreeUsePorn"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fufafilm.com&size=%size%",
+    "fileHash": "sha256-4ddecdbfa876f516056060d7b9e8c6ff91cd28e04bdae63abb1f5a0d35d3306d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 27856,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 3,
+    "internalName": "Fufafilm",
+    "description": "Fufafilm",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Fufafilm.cs3",
+    "name": "Fufafilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gojodesu.com&size=%size%",
+    "fileHash": "sha256-0931265b694e5d72cdd4398e45b4789a160f73e8984e842e5ea2d5dcc2319c04",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 25433,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "GojodesuProvider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/GojodesuProvider.cs3",
+    "name": "GojodesuProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=haho.moe&sz=%size%",
+    "fileHash": "sha256-f9ba2c3a0362a1b2cdf8661221f61a785e3084ce329b631259ad2d0a203f8653",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 24406,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "Hahomoe",
+    "description": "Hentai AHO Streaming",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Hahomoe.cs3",
+    "name": "Hahomoe"
+  },
+  {
+    "iconUrl": "https://happy2hub.eu/wp-content/uploads/2023/02/Logo-2x.png",
+    "fileHash": "sha256-f81969f75cde0c6d10e19f10f99e163882f2203915dbe6a6ab480c07b5f6326b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 28791,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Happy2hub",
+    "description": "Provider CloudStream untuk Happy2hub",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Happy2hub.cs3",
+    "name": "Happy2hub"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.heavy-r.com/&size=128",
+    "fileHash": "sha256-97ade32752fceed2908cb7cd6687a9d4b0caf86b538f00fbefdcd027aab45948",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 21187,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "HeavyR",
+    "description": "Heavy-R.com provider for CloudStream",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HeavyR.cs3",
+    "name": "HeavyR"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hentaicity.com&sz=%size%",
+    "fileHash": "sha256-6e631966abc640005b2dece92afc84cc6c2e6cda743a3fec855a1f36a3a92540",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 21493,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "HentaiCity",
+    "description": "Provider CloudStream untuk HentaiCity",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiCity.cs3",
+    "name": "HentaiCity"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hentaicop.com&sz=256",
+    "fileHash": "sha256-0d063ed9abfcd0b0dbd2b85a4cf66982ac8358653266cc774bbf808c390ff04b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 46653,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Betbet"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 5,
+    "internalName": "HentaiCop",
+    "description": "HentaiCop provider dengan struktur split dan kategori website terbaru.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiCop.cs3",
+    "name": "HentaiCop"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hentaiworld.tv/&size=128",
+    "fileHash": "sha256-0950f42630bedd73b2fe514c37884a27a72c8348d1ead0269009000faee78218",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 23910,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "HentaiWorld",
+    "description": "Provider CloudStream untuk HentaiWorld",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiWorld.cs3",
+    "name": "HentaiWorld"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v8.hidoristream.online&size=%size%",
+    "fileHash": "sha256-a199cce70aac1d0f8fa8faab152d41c44a88dc0011a501cbcc1913ee6b2e702e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 49167,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "Hidoristream",
+    "description": "Hidoristream",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Hidoristream.cs3",
+    "name": "Hidoristream"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=indo18.com&sz=%size%",
+    "fileHash": "sha256-94cdc064c15ed8fc4b8eeb61ac6b20148ae835f5b735e5a91a6c072854a9c619",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 38268,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "Indo18",
+    "description": "Indo18 provider for indo18.com with safe adult categories, search, detail parsing, related videos, jomblo/playmogo wrapper support, direct playback, packed script extraction, iframe fallback, nested host resolving, and public HLS/MP4 detection.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Indo18.cs3",
+    "name": "Indo18"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=89.124.111.64&sz=%size%",
+    "fileHash": "sha256-02e74d08afca961f8480068c6dc823c49e7c21acce5bd78f5af56752a9fc333d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 44711,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "IndoDrama21",
+    "description": "IndoDrama21 active IP build with compact website-backed categories, stable episode mapping, and hardened playback extraction.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/IndoDrama21.cs3",
+    "name": "IndoDrama21"
+  },
+  {
+    "iconUrl": "https://homecookingrocks.com/wp-content/uploads/2024/10/cropped-indomax21-favicon-color-1.png",
+    "fileHash": "sha256-c6bf0c183001b1a3835aa86a9b9594509986956146ed4124f8ad8f34667c5802",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 26044,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Miku"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "IndoMax21Provider",
+    "description": "IndoMax21 — Streaming Anime, Donghua, Hentai, Porn, Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/IndoMax21Provider.cs3",
+    "name": "IndoMax21Provider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
+    "fileHash": "sha256-3c5c357f557ef7d611a90a2fd7af6889d675da5dbe32b2bb8cb25f28a63447da",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 10503,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 5,
+    "internalName": "InternetChicks",
+    "description": "InternetChicks",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/InternetChicks.cs3",
+    "name": "InternetChicks"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=javfc2.xyz&sz=256",
+    "fileHash": "sha256-52e379249e41797984cd5e3641cb29434ac3dfeb953ed747e91f99ec95499875",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 29750,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 6,
+    "internalName": "JavFC",
+    "description": "JavFC provider with refreshed categories, tolerant parsing, keyed episode playback, classic player src recovery, URL-decoded media candidates, and hardened extractor handling.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavFC.cs3",
+    "name": "JavFC"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jav.guru&sz=%size%",
+    "fileHash": "sha256-fa1c9c91052045d25d2e112522d9316b78e1eb786926ab7d5f630af600b24db5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 38284,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 11,
+    "internalName": "JavGuru",
+    "description": "JavGuru",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavGuru.cs3",
+    "name": "JavGuru"
+  },
+  {
+    "iconUrl": "https://javhd.today/logo/javhd1.png",
+    "fileHash": "sha256-c62a6216abb67629295a090489be092d8c8994a42898ee12f9bc2f34a3fa9687",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 32817,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 7,
+    "internalName": "JAVHd",
+    "description": "Provider JAVHD dengan kategori situs yang dirapikan, pencarian, subtitle eksternal, dan extractor playback aktif.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JAVHd.cs3",
+    "name": "JAVHd"
+  },
+  {
+    "iconUrl": "https://missav.ws/missav/logo-square.png",
+    "fileHash": "sha256-7c85c08b533eaf1a11ddaa8fab45ca8006f38140fad7e89111b518e12e3eeda7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 22166,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "JavHey",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavHey.cs3",
+    "name": "JavHey"
+  },
+  {
+    "iconUrl": "https://homecookingrocks.com/wp-content/uploads/2024/10/cropped-indomax21-favicon-color-1.png",
+    "fileHash": "sha256-058e3ab4ba9ea98141a4419273a97fb93d053c9e60f3510a3cbfb516c2e8df15",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 24172,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "JavHeyProvider",
+    "description": "IndoMax21 — Streaming Anime, Donghua, Hentai, Porn, Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavHeyProvider.cs3",
+    "name": "JavHeyProvider"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://javtiful.com/main&size=128",
+    "fileHash": "sha256-fadbc386e356427d3184f2ac0f84c07800a4406bf55d5ab1e275f5f90253abcf",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 17053,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 6,
+    "internalName": "Javtiful",
+    "description": "Watch more than 60,000 Full HD JAV Online For Free at Javtiful",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Javtiful.cs3",
+    "name": "Javtiful"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=javx.org&sz=%size%",
+    "fileHash": "sha256-5924e2c2959891d4ff59b83f4ce31a244d30e1f0f2da99c26b2fd392ed257cd3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 16365,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Javx",
+    "description": "JAVX provider by sad25kag with source-backed categories and stable playback handling.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Javx.cs3",
+    "name": "Javx"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kingbokep.tv&sz=256",
+    "fileHash": "sha256-2cd25807e4e26094082aa2e3effd0d3225b6c7902d81a1d9f1c674290b61e14c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 34092,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Betbet"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "KingBokep",
+    "description": "KingBokep provider dengan struktur split dan kategori terbaru dari website sumber.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KingBokep.cs3",
+    "name": "KingBokep"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kisskh.ovh&size=%size%",
+    "fileHash": "sha256-2f2d29860d6eff62ee01f123d2d0433e6d8ec18797af7c1696255c1c8284e007",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 30554,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "KisskhProvider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KisskhProvider.cs3",
+    "name": "KisskhProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kitanonton2.guru&size=%size%",
+    "fileHash": "sha256-fb5127639a1eb86d7aa9782e9158047754ef69be2ba9e3044602da85afddeee3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 38476,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "KitanontonProvider",
+    "description": "Kitanonton",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KitanontonProvider.cs3",
+    "name": "KitanontonProvider"
+  },
+  {
+    "iconUrl": "https://krx18.com/wp-content/uploads/2022/10/krx18B.png",
+    "fileHash": "sha256-0ee5bd8e80ef1ba34091bdc311951e4706707596bd0598b67a75094d5aa66b28",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 22040,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 9,
+    "internalName": "KRX18",
+    "description": "18+ Asian",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KRX18.cs3",
+    "name": "KRX18"
+  },
+  {
+    "iconUrl": "http://mangoporn.net/wp-content/uploads/2024/07/mangoporn.net_.png",
+    "fileHash": "sha256-2ecd7d90e02d21f925452d195f092881dd35a74134a0f3a3aef678c82461122d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 19068,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Mangoporn",
+    "description": "MangoPorn",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Mangoporn.cs3",
+    "name": "Mangoporn"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://melolo.com&size=%size%",
+    "fileHash": "sha256-75a32f4cbabc88613e0546c00b860878052499f08043c86ac59b020fcaae669f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 30776,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "Melolo",
+    "description": "Melolo short drama provider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melolo.cs3",
+    "name": "Melolo"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tv11.melongmovies.com&size=%size%",
+    "fileHash": "sha256-18dd7ae592b3c90afa803e85aeda6fb1702412fe40ad8fa09bd926873266f64c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 22562,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 9,
+    "internalName": "Melongmovie",
+    "description": "Melongmovie",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melongmovie.cs3",
+    "name": "Melongmovie"
+  },
+  {
+    "iconUrl": "https://missav.ws/missav/logo-square.png",
+    "fileHash": "sha256-42dd84d4ed52d9e7402109614b12d71b7fe397c919b78cdcfd64193cff5ba1d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 17777,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 11,
+    "internalName": "MissAv",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/MissAv.cs3",
+    "name": "MissAv"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nekokun.my.id&size=%size%",
+    "fileHash": "sha256-8a393d0b2023a5811eae32ededb20ee06e8965e4ee31b66af2578370824bbbd5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 29433,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "NekokunProvider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/NekokunProvider.cs3",
+    "name": "NekokunProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=noodlemagazine.com/&sz=%size%",
+    "fileHash": "sha256-de6c619c08852dece401719bb0b18e2d24c731231bff240c4ec6f907459cc8c4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 11546,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 14,
+    "internalName": "NoodleMagazineProvider",
+    "description": "type .nofap in discord - Full Length",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/NoodleMagazineProvider.cs3",
+    "name": "NoodleMagazineProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
+    "jarFileSize": 166595,
+    "fileHash": "sha256-e3ee8e73f5df87d67cca13e2fddf01e876930db4bb2e8aa1e801ec880f6e1b34",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 37380,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "OneTouchTV",
+    "jarUrl": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/OneTouchTV.jar",
+    "description": "Asian Dramas",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/OneTouchTV.cs3",
+    "name": "OneTouchTV",
+    "jarHash": "sha256-677f1fa7c0f9524577f677b37be3b0b9b75703c9e932a9ac59f7d8903abba25b"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=%size%",
+    "fileHash": "sha256-ee0593443135c144aba821ec2857d78b32e3da521f9b4b63455b4bf177e60567",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 15821,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "Perverzija",
+    "description": "Contains all the videos from Perverzija",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Perverzija.cs3",
+    "name": "Perverzija"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pimpbunny.com/&size=128",
+    "fileHash": "sha256-788d8c32e4b5517f080430eea664c43154e27b128a8e0ef6e519e26fc80c45eb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 18538,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 5,
+    "internalName": "Pimpbunny",
+    "description": "Looking for the hottest content on the internet? PimpBunny brings you the hottest porn videos and lets you chat with the content creators.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pimpbunny.cs3",
+    "name": "Pimpbunny"
+  },
+  {
+    "iconUrl": "https://podjav.tv/wp-content/uploads/2025/02/favicon-podjav.ico",
+    "fileHash": "sha256-8ffa9aa5283ee2b75b3c8542b3871bd378e8619c9edbf7c2f5dce16150afe5b3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 20010,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 9,
+    "internalName": "PODJAV",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PODJAV.cs3",
+    "name": "PODJAV"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn00.org&sz=%size%",
+    "fileHash": "sha256-27d842501e379fd407ac49e6beae8d97f5b0dd734c321bc1bb5e1eae351832fc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 20568,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 5,
+    "internalName": "Porn00",
+    "description": "Porn00 provides hd porn videos for fee. And we're offering latest 720p porn, xxx and sex videos at porn00.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porn00.cs3",
+    "name": "Porn00"
+  },
+  {
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.porn36.com&size=32",
+    "fileHash": "sha256-cf947c6a8b61874ec9ccd0cef8cfd4d3b7e0946aa0ce88060dd546001d21ca04",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 13193,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 5,
+    "internalName": "Porn36",
+    "description": "Dive into a wild world of Porn Videos! Feast on free movies in spicy 4K & HD. Ads won’t crash your party!",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porn36.cs3",
+    "name": "Porn36"
+  },
+  {
+    "iconUrl": "https://www.pornhat.com/android-icon-192x192.png",
+    "fileHash": "sha256-9f96add58e2c53ceba9d671c2aabb153cdc63a444993d2e981de7fa4a00f1e70",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 11676,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "PornHat",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornHat.cs3",
+    "name": "PornHat"
+  },
+  {
+    "iconUrl": "https://imgur.com/download/bF7P7os/",
+    "fileHash": "sha256-08ce0c559998b82ef73d6c6ad09c2fd0c9dfdc36c24ac59c2cc56115bc61f667",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 12837,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 8,
+    "internalName": "Pornhoarder",
+    "description": "Pornhoarder",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornhoarder.cs3",
+    "name": "Pornhoarder"
+  },
+  {
+    "iconUrl": "https://www.pornhub.com/favicon.ico",
+    "fileHash": "sha256-24b7245be5b3be1b4a97a8693fcd0799de5273f5c5f5a886fd45cff54747cd71",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 17314,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "aldey84"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "Pornhub",
+    "description": "Awas Jangan Coli Kawan",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornhub.cs3",
+    "name": "Pornhub"
+  },
+  {
+    "iconUrl": "https://pornone.com/favicon.ico",
+    "fileHash": "sha256-ff3c68a3aa1a9c4bab80129e3c80e525d26fbe46efdababc2905e9beeb794b2d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 11322,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "PornOne",
+    "description": "Free Porn & HD Porno Videos in full length! Every minute new porn video for download and streaming. Tons of the Best XXX Movies daily from top porno tube PornOne.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornOne.cs3",
+    "name": "PornOne"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pornslash.com/embed/E3mJAZANNge&size=128",
+    "fileHash": "sha256-5923e7dc7f624817ed672c18367b4dcd26b1a5e2cda02cc2d8edde1bb3eff780",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 15184,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "Pornslash",
+    "description": "Watch millions of top and fresh porn videos for free, stream the hottest HD porn videos for free on PornSlash, full-length porn videos",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornslash.cs3",
+    "name": "Pornslash"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.porntrex.com&sz=%size%",
+    "fileHash": "sha256-3442c735c26efa82d62a18ed9e6716bf019163d9b708b2a8838368b406db9c9b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 12889,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Porntrex",
+    "description": "Porntrex",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porntrex.cs3",
+    "name": "Porntrex"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pornwatch.ws/&size=128",
+    "fileHash": "sha256-87b3b2a3c7f437dfb14f9df1dd986828458ec6cf051e99b78fd93b4500d8604f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 30081,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiror"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "PornWatch",
+    "description": "PornWatch - Porn Watch Online Free. Biggest Porn Movies Online Database. Watch and Download Full Porn Movie DVD in High Definition Quality. Latest Collection of Porn Movies DVD Free",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornWatch.cs3",
+    "name": "PornWatch"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v3.pusatfilm21info.com&size=%size%",
+    "fileHash": "sha256-ccfeaf3798222c07c5d5aca449982eea32092888336d3fb64594cac1a36b5f1b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 30967,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Pusatfilm21Provider",
+    "description": "Pusatfilm21",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pusatfilm21Provider.cs3",
+    "name": "Pusatfilm21Provider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sflix.film&size=%size%",
+    "fileHash": "sha256-cc490b3fa01f56572b6ef81d1af8fe8cbbee026fa7d29f99be30cd7e8ec094d9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 35669,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Sflix",
+    "description": "Sflix - Movie & Series subtitle indonesia",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Sflix.cs3",
+    "name": "Sflix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.sobatmov.xyz&sz=%size%",
+    "fileHash": "sha256-a37edab3c2992cff827d9ddfaef95b7fe72616b7ac5d2dffd53160c83987a9cf",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 35272,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 2,
+    "internalName": "SobatKeren21",
+    "description": "SobatKeren21 provider for tv.sobatmov.xyz with compact provider, homepage categories, search, drama/movie detail parsing, episode mapping, and download-host playback fallback.",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/SobatKeren21.cs3",
+    "name": "SobatKeren21"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tensei.club&size=%size%",
+    "fileHash": "sha256-cd8fc6f396895ed39d6f05dd25dbd951d0ce572db65d16f88f279fb8a60cb1e9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 34560,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "TenseiProvider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TenseiProvider.cs3",
+    "name": "TenseiProvider"
+  },
+  {
+    "iconUrl": "https://pbs.twimg.com/profile_images/1054618246551298048/Dkj4DQSt_400x400.jpg",
+    "fileHash": "sha256-1be1d24e5ef204b4808f81935d9c80a5c783a13fb695af5fde8c754f9ba1b13a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 9335,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "TrendyPorn",
+    "description": "TrendyPorn",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TrendyPorn.cs3",
+    "name": "TrendyPorn"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tvtokusatsuindo.com&size=%size%",
+    "fileHash": "sha256-204d8cd7cb66fd0616d9e27d5ed37de43ae51d8d66d9f4710dd92c030c179770",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 13074,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "AiCurv"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "TVTokusatsuIndo",
+    "description": "Nonton Streaming Online Kamen Rider, Ultraman, Power Ranger, Super Sentai",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TVTokusatsuIndo.cs3",
+    "name": "TVTokusatsuIndo"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://watchwrestling.ae/&size=32",
+    "fileHash": "sha256-e15fdfd70434f608abaaed1779e639ee463797c88d017225076f1627432e5891",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 17857,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 25,
+    "internalName": "WatchWrestling",
+    "description": "Watch WWE | WWE Raw | Smackdown Live",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/WatchWrestling.cs3",
+    "name": "WatchWrestling"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://winbu.net&size=%size%",
+    "fileHash": "sha256-0663a033c92ea031bec14ab557354deeac55d566f9ce9c8638a6f0cdc47ee74b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 32843,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Winbu",
+    "description": "Winbu",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Winbu.cs3",
+    "name": "Winbu"
+  },
+  {
+    "iconUrl": "https://static.xhpingcdn.com/xh-mobile/images/favicon/favicon-v2-512x512.png?v=1",
+    "fileHash": "sha256-49d2888fe5343994eb726fc21283891b5f841ba732a89cfe59c29b1cb17c7848",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 16028,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 9,
+    "internalName": "Xhamster",
+    "description": "Awas Jangan Coli Kawan",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Xhamster.cs3",
+    "name": "Xhamster"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.xnxx.com&sz=256",
+    "fileHash": "sha256-38106dd32db5a2a62230361bcaeebfa9eabe226a5927a6e18da51d23cbb27e75",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 25265,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "XNXX",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/XNXX.cs3",
+    "name": "XNXX"
+  },
+  {
+    "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
+    "fileHash": "sha256-e13dcd14435f215bf3e111ec1cb75d8b9df32290dc33a10ca105fadb2d5958b2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 236583,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "XSMovies",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/XSMovies.cs3",
+    "name": "XSMovies"
+  },
+  {
+    "iconUrl": "https://yflix.to/favicon.ico",
+    "fileHash": "sha256-a99117e09d385a2c81665f79fce13dcef4061c2e046a050121b4762bf3fd75ca",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/verozadi1/CloudXPro",
+    "fileSize": 52781,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "YflixProvider",
+    "description": "Yflix TMDB-backed movie and TV catalog provider",
+    "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/YflixProvider.cs3",
+    "name": "YflixProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/IndonesiaTV/IndonesiaTV.cs3",
+    "status": 1,
+    "version": 3,
+    "apiVersion": 1,
+    "name": "IndonesiaTv",
+    "internalName": "IndonesiaTv",
+    "authors": [
+      "Alivsc",
+      "Sofie"
+    ],
+    "language": "id",
+    "tvTypes": [
+      "Live"
+    ],
+    "fileSize": 14590,
+    "iconUrl": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/IndonesiaTV/IndonesiaTv.jpg",
+    "description": "IndonesiaTv Live streaming"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Nontonfilm",
+    "internalName": "Nontonfilm",
+    "authors": [
+      "Asm0d3usX",
+      "Alivsc"
+    ],
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama",
+      "Movie"
+    ],
+    "fileSize": 26680,
+    "iconUrl": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.jpg",
+    "description": "Nontonfilm sub indo"
+  },
+  {
+    "name": "DrakorAsia",
+    "internalName": "DrakorAsia",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://drakorid.co&sz=%size%",
+    "version": 1,
+    "apiVersion": 1,
+    "language": "id",
+    "authors": [
+      "cs-indo"
+    ],
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "url": "https://github.com/vvian1998/cs-indo/raw/builds/DrakorAsia.cs3",
+    "fileSize": 0
   }
 ]
