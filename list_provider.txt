@@ -361,7 +361,7 @@
 360/Eclipsia/Movie,Series/en
 361/Adfree/Others/en
 362/Anim4i/Movie,Anime,Asian Drama/en
-363/FootballReplays/Others/en
+363/FootballReplays/Livestream/en
 364/LiveSports/Livestream/en
 365/MyAnimeLive/Anime/en
 366/OnShort/Series/en
