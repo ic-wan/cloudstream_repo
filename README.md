@@ -81,7 +81,7 @@ Urutan kerja setiap eksekusi:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-26 07:47:33 WIB**
+- Terakhir dijalankan: **2026-12-26 07:54:17 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
 - Plugin aktif di katalog: **848**
 - Repo sumber baru ditemukan: **0**
@@ -100,12 +100,20 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2026-12-26 07:47:41 WIB**
+- Pemeriksaan terakhir: **2026-12-26 07:54:34 WIB**
 - Sinkronisasi katalog: **SUCCESS**
-- Quality gate: **SUCCESS**
-- Status keseluruhan: **BERHASIL**
-- [Detail GitHub Actions run #51872572075](https://github.com/ic-wan/cloudstream_repo/actions/runs/51872572075)
-- Laporan kualitas belum tersedia pada eksekusi ini.
+- Quality gate: **SUCCESS — ADA TEMUAN**
+- Status keseluruhan: **PERLU PERHATIAN**
+- [Detail GitHub Actions run #51873355713](https://github.com/ic-wan/cloudstream_repo/actions/runs/51873355713)
+
+**Hasil pemeriksaan kualitas terakhir:**
+- Paket diperiksa: **848**
+- Lulus validasi statis: **842**
+- Gagal validasi statis: **6**
+- Peringatan metadata: **199**
+- Perbaikan metadata: **0**
+- Konflik provider: **5**
+- Duplikat identik dibersihkan: **0**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->
