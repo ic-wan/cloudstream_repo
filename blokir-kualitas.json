@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "description": "URL paket yang dikeluarkan permanen karena gagal validasi kompatibilitas statis. Bukan arsip URL mati; tidak dipulihkan otomatis.",
+  "updatedAt": "2026-12-26",
+  "urls": [
+    {
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
+      "internalName": "Streamed",
+      "name": "Streamed",
+      "reason": "pluginClassName manifest tidak valid"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/DonghuaWorld.cs3",
+      "internalName": "DonghuaWorld",
+      "name": "DonghuaWorld",
+      "reason": "manifest version tidak positif; metadata katalog version/apiVersion tidak valid"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/MisterDonghua.cs3",
+      "internalName": "MisterDonghua",
+      "name": "MisterDonghua",
+      "reason": "manifest version tidak positif; metadata katalog version/apiVersion tidak valid"
+    }
+  ]
+}
