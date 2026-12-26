@@ -16,18 +16,19 @@ Katalog metadata dan tautan distribusi plugin Cloudstream. Daftar utama berada d
 | `.github/workflows/audit-plugin-urls.yml` | Otomatisasi discovery, sinkronisasi, audit, dan pembaruan dokumentasi. |
 
 ## Kategori katalog
+`kategori.json` mengikuti sepuluh kategori Cloudstream:
+1. **Movie** — film.
+2. **Series** — serial dan acara episodik.
+3. **Anime** — anime, film anime, dan OVA.
+4. **Cartoon** — kartun dan animasi.
+5. **Asian Drama** — drama Asia.
+6. **Livestream** — siaran langsung dan TV live.
+7. **Documentary** — dokumenter.
+8. **Torrent** — provider bertipe torrent.
+9. **Audio** — audio dan musik.
+10. **Others** — tipe lain atau metadata yang belum dikenal.
 
-`kategori.json` menggunakan enam kategori tetap:
-
-1. **Anime & Donghua** — anime, film anime, dan OVA.
-2. **Film & Serial** — film, serial TV, drama Asia, kartun, dan animasi non-anime.
-3. **TV & Live** — siaran TV, livestream, dan olahraga.
-4. **Dokumenter** — konten dokumenter.
-5. **Musik** — konten musik.
-6. **Lainnya** — tipe konten tidak dikenal atau belum terklasifikasi.
-
-Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata sumber untuk Cloudstream. `list_provider.txt` adalah sumber kontrol yang diedit manusia dengan format satu baris `nomor/nama/kategori/language`; beberapa kategori dipisahkan koma. Nama dan bahasa diterapkan ke `plugins.json`, sedangkan kategori diterapkan ke `kategori.json` tanpa menimpa `tvTypes`. `provider_map.json` menyimpan pemetaan nomor permanen ke URL dan `internalName`; jangan edit file pemetaan ini secara manual. Nomor provider tidak digeser, dan provider baru mendapat nomor berikutnya. Baris yang dihapus dari `list_provider.txt` akan dikeluarkan dari katalog aktif. Tipe yang tidak dikenal dan entri yang tidak memiliki klasifikasi dimasukkan ke **Lainnya**. Torrent adalah metode distribusi, bukan kategori konten.
-
+Pemetaan dilakukan dari `tvTypes` asli, termasuk variasi penulisan seperti `TvSeries`, `AnimeMovie`, dan `AsianDrama`. Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata sumber Cloudstream. `list_provider.txt` memakai kategori yang sama dan tetap menjadi sumber kontrol manual; kategori ganda dipisahkan koma. Nama dan bahasa diterapkan ke `plugins.json`, sedangkan kategori diterapkan ke `kategori.json` tanpa menimpa `tvTypes`. `provider_map.json` menyimpan pemetaan nomor permanen ke URL dan `internalName`; jangan edit file pemetaan ini secara manual. Nomor provider tidak digeser, dan provider baru mendapat nomor berikutnya. Baris yang dihapus dari `list_provider.txt` akan dikeluarkan dari katalog aktif. Tipe yang tidak dikenal atau tidak terklasifikasi dimasukkan ke **Others**.
 ## Kebijakan kualitas dan penghapusan
 
 - Hanya HTTP 404/410 yang terkonfirmasi setelah percobaan ulang yang boleh dipindahkan ke `hapus.txt`.
