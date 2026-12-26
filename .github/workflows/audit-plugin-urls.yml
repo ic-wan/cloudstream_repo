@@ -660,17 +660,16 @@ jobs:
           CATEGORY_MAP = {
               "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
               "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
-              "tv series": "Film & Serial", "asiandrama": "Drama Asia",
-              "cartoon": "Kartun & Animasi", "cartoons": "Kartun & Animasi",
-              "live": "TV Live", "tvlive": "TV Live", "live tv": "TV Live", "livetv": "TV Live",
-              "sport": "Live & Olahraga", "sports": "Live & Olahraga", "olahraga": "Live & Olahraga",
+              "tv series": "Film & Serial", "asiandrama": "Film & Serial",
+              "cartoon": "Film & Serial", "cartoons": "Film & Serial",
+              "live": "TV & Live", "tvlive": "TV & Live", "live tv": "TV & Live", "livetv": "TV & Live",
+              "livestream": "TV & Live", "live stream": "TV & Live",
+              "sport": "TV & Live", "sports": "TV & Live", "olahraga": "TV & Live",
               "documentary": "Dokumenter", "music": "Musik",
-              "nsfw": "Dewasa", "others": "Lainnya", "other": "Lainnya",
-              "all": "Lainnya", "custommedia": "Lainnya",
+              "others": "Lainnya", "other": "Lainnya", "all": "Lainnya", "custommedia": "Lainnya",
           }
           CATEGORY_ORDER = [
-              "Anime & Donghua", "Film & Serial", "Drama Asia", "Kartun & Animasi",
-              "TV Live", "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"
+              "Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"
           ]
           category_counts = {name: 0 for name in CATEGORY_ORDER}
           category_index = []
