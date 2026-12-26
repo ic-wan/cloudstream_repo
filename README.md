@@ -96,7 +96,7 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 - Duplikat identik dibersihkan: **0**
 - URL dikategorikan: **477**
 - URL perlu tinjauan kategori: **3**
-- Distribusi kategori: **Movie=226; Series=227; Anime=237; Cartoon=24; Asian Drama=104; Livestream=29; Documentary=4; Torrent=6; Audio=6; Others=43**
+- Distribusi kategori: **Movie=226; Series=227; Anime=237; Cartoon=24; Asian Drama=104; Livestream=30; Documentary=4; Torrent=6; Audio=6; Others=42**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->

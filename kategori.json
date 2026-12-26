@@ -24,7 +24,7 @@
     },
     {
       "name": "Livestream",
-      "urlCount": 29
+      "urlCount": 30
     },
     {
       "name": "Documentary",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Others",
-      "urlCount": 43
+      "urlCount": 42
     }
   ],
   "urlCount": 477,
@@ -5655,7 +5655,7 @@
       "name": "FootballReplays",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/FootballReplays.cs3",
       "categories": [
-        "Others"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Sports"
