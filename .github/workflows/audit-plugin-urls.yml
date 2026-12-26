@@ -780,7 +780,7 @@ jobs:
                   original.extend(x.strip() for x in re.split(r"[,;|]", str(value)) if x.strip())
               assigned, unknown = set(), []
               for value in original:
-                  key = re.sub(r"\\s+", " ", value.casefold()).strip()
+                  key = re.sub(r"\s+", " ", value.casefold()).strip()
                   compact = re.sub(r"[^a-z0-9]+", "", key)
                   category = category_map.get(key) or category_map.get(compact)
                   if category:
@@ -820,7 +820,7 @@ jobs:
               raise SystemExit("Ada URL tanpa kategori; kategori.json tidak dipublikasikan")
           with open("kategori.json", "w", encoding="utf-8") as f:
               json.dump(result, f, ensure_ascii=False, indent=2)
-              f.write("\\n")
+              f.write("\n")
           print(f"Final category refresh: {len(items)} URL; {review_count} perlu tinjauan.")
           print("Distribusi: " + "; ".join(f"{x}={counts[x]}" for x in order if counts[x]))
           PY
