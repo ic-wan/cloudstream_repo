@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=%size%",
-    "fileHash": "sha256-5244448fc54bb7d65a2968d700a6bb563bd534aa71e8e047d83dc83f436aa57e",
+    "fileHash": "sha256-89becc626d7ad2bcdcbd03fec164cd5389e28da08931a5faa7172bfaf725eaf9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 33922,
+    "fileSize": 57909,
     "status": 1,
     "language": "id",
     "authors": [
@@ -23,10 +23,10 @@
   },
   {
     "iconUrl": "https://aghanim.xyz/wp-content/themes/animesail/assets/images/ico.png",
-    "fileHash": "sha256-16f3f55c84be8028fb511d3e4e6ec2559aaf12107b8b44be723d76ce4ce568ee",
+    "fileHash": "sha256-faa56d54de8e179aa209791e811ea3043c4a28cbf689d1fa4b1b8dbd57925019",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 34482,
+    "fileSize": 42911,
     "status": 1,
     "language": "id",
     "authors": [
@@ -45,10 +45,10 @@
   },
   {
     "iconUrl": "https://animexin.dev/wp-content/uploads/2020/06/animexinv1.png",
-    "fileHash": "sha256-270c071f6a2d0fed56e819c6e7bc2176b9b26279abb014bd655bf6aa36a40516",
+    "fileHash": "sha256-b729781fad2b7f809266a937c7dbbfa4369b3742ec2c4e13eb84c04daaf996bd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 14956,
+    "fileSize": 17093,
     "status": 1,
     "language": "id",
     "authors": [
@@ -75,7 +75,7 @@
       "ByAyzen"
     ],
     "description": "Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.",
-    "fileSize": 15715,
+    "fileSize": 15657,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -83,14 +83,14 @@
     ],
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-5dd63f82c8e80f4051c6968f74bece3e81a3115104fe5393a0aad47d64d2be93"
+    "fileHash": "sha256-021886e32fcf3b9b9de3354d568fca7654547d25192c35ae2628074461dba083"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
-    "fileHash": "sha256-16a49016269c2e20f83f9f83f79621ddb53a399748ec1e46a7156586f3d165fa",
+    "fileHash": "sha256-dd049032bf837b0f6b31401cc5044b32d9aedecec4b379f4d7d404e69d92c33a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 18883,
+    "fileSize": 20526,
     "status": 1,
     "language": "id",
     "authors": [
@@ -109,10 +109,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.dubbindo.site&sz=%size%",
-    "fileHash": "sha256-7ae1540c4a5de8ee373c613b3de02ac8d2a3f8c227735103da1b251ee4d205cf",
+    "fileHash": "sha256-365f09022ff0d97ad17166c9167d29323d4449c9eb7cccff5bc33aadd0c3cd9d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 26266,
+    "fileSize": 33113,
     "status": 1,
     "language": "id",
     "authors": [
@@ -134,7 +134,7 @@
     "iconUrl": "https://tv1.filmlokal.me/wp-content/uploads/2022/01/cropped-02B03F76-64AE-4D9C-8DE7-C4EE4DC115B2.jpeg",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 19786,
+    "fileSize": 20434,
     "status": 1,
     "language": "id",
     "authors": [
@@ -149,7 +149,8 @@
     "internalName": "Filmlokal",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Filmlokal.cs3",
-    "name": "Filmlokal"
+    "name": "Filmlokal",
+    "fileHash": "sha256-69cfadc0e6be1123354bb08ee42d5151d785597c3bb1f33b86163af4f1d33777"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Footballia.cs3",
@@ -162,7 +163,7 @@
       "ByAyzen"
     ],
     "description": "1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.",
-    "fileSize": 43444,
+    "fileSize": 43402,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -170,7 +171,7 @@
     ],
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://footballia.net/tr&size=48",
     "apiVersion": 1,
-    "fileHash": "sha256-70589db074e599da6a8e971e60c016a98d3d06886d318c8397d718c16e7e7fa0"
+    "fileHash": "sha256-86537cb0b500aea1d93ac533ec5eb3cdee56d450276e1a755895bebce3dd4447"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/FullRaces.cs3",
@@ -182,7 +183,7 @@
       "kerimmkirac"
     ],
     "description": "Formula 1 is one of the most popular and dramatic sports in the world. You can watch Formula One races replays videos online and enjoy every moment of this exciting sports event. We offer to watch F1 Full Races replays FREE in HD",
-    "fileSize": 10593,
+    "fileSize": 67885,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -190,13 +191,13 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=fullraces.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-2caf859e12b4b716c76d0a25ac5bfc6b73fa62c2f2a899fef9bdee9567072286"
+    "fileHash": "sha256-9cbdc07955ac1327632cdc6136339e067cb1cf35ffdf5acfe64ecc23c3a2e107"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
-    "fileSize": 21396,
+    "fileSize": 21145,
     "status": 1,
     "language": "id",
     "authors": [
@@ -209,13 +210,14 @@
     "internalName": "IndoTV",
     "description": "Indo IPTV",
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/IndoTV.cs3",
-    "name": "IndoTV"
+    "name": "IndoTV",
+    "fileHash": "sha256-6b73fa46399deac0cb593ce6ee70b02a0884692cc057bb5a2c1a7b4415ab92a4"
   },
   {
     "iconUrl": "https://movie21.indomax21.org/wp-content/uploads/2024/10/cropped-indomax21-favicon-color-1.png",
     "apiVersion": 1,
     "repositoryUrl": "https://raw.githubusercontent.com/Asm0d3usX",
-    "fileSize": 20989,
+    "fileSize": 20883,
     "status": 1,
     "language": "id",
     "authors": [
@@ -231,13 +233,14 @@
     "internalName": "Indomax",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Indomax.cs3",
-    "name": "Indomax"
+    "name": "Indomax",
+    "fileHash": "sha256-f5b4f2e370485114cf775a6e0a21de3f53d3a6d3d177457222194590c1c66d54"
   },
   {
     "iconUrl": "https://tv2.kawanfilm21.co/wp-content/uploads/2020/08/cropped-icon-baru-kawanfilm21-1-60x60.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 26763,
+    "fileSize": 27616,
     "status": 1,
     "language": "id",
     "authors": [
@@ -253,13 +256,14 @@
     "internalName": "Kawanfilm",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Kawanfilm.cs3",
-    "name": "Kawanfilm"
+    "name": "Kawanfilm",
+    "fileHash": "sha256-271cf55372a3cb5ec1dc83ccc7718e45280b145e10cfe7c3bc6ec766d62201d4"
   },
   {
     "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 18960,
+    "fileSize": 20005,
     "status": 1,
     "language": "id",
     "authors": [
@@ -274,13 +278,14 @@
     "internalName": "KlikXXi",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/KlikXXi.cs3",
-    "name": "KlikXXi"
+    "name": "KlikXXi",
+    "fileHash": "sha256-527c442274ffa62662eb1b3b7b2611c3be856852cd68083ad5726932d771c0bf"
   },
   {
     "iconUrl": "https://play5.layarwarna21.tv/wp-content/uploads/2023/06/cropped-FAV-ICON-2-60x60.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 23892,
+    "fileSize": 24214,
     "status": 1,
     "language": "id",
     "authors": [
@@ -295,13 +300,14 @@
     "internalName": "LayarWarna",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarWarna.cs3",
-    "name": "LayarWarna"
+    "name": "LayarWarna",
+    "fileHash": "sha256-cfaa4f793682813187ffc3a0ae284b20233dc2612d2cfef250bbccf72ec3e616"
   },
   {
     "iconUrl": "https://midasxxi.com/wp-content/uploads/2024/01/cropped-favicon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 21789,
+    "fileSize": 23444,
     "status": 1,
     "language": "id",
     "authors": [
@@ -316,13 +322,14 @@
     "internalName": "MidasXXi",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/MidasXXi.cs3",
-    "name": "MidasXXi"
+    "name": "MidasXXi",
+    "fileHash": "sha256-d3dd46ed56af6a704f689541a717f8f99c3c02f907125531f42d80b11041684b"
   },
   {
     "iconUrl": "https://www.ngefilm21.pw/favicon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 21685,
+    "fileSize": 21909,
     "status": 1,
     "language": "id",
     "authors": [
@@ -337,14 +344,15 @@
     "internalName": "Ngefilm",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Ngefilm.cs3",
-    "name": "Ngefilm"
+    "name": "Ngefilm",
+    "fileHash": "sha256-4641795e14b16d53e1c9dc1ffe7d369d84757cb0e886c090b33b47da3d204d0d"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-sfek8gXmLpcAppEpaYbUDVtndQbCm_boh1-E91QrmSvsw-2l3-s2JOP&s=10",
-    "fileHash": "sha256-04a80e67682c2b0835ea9365c44b27429949a50b9ff626f0a37d052a4abc9459",
+    "fileHash": "sha256-7af1f286703519f5ba9455e95203a6da8d1e935ebe73e2af644c0c915b13e775",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 34976,
+    "fileSize": 46598,
     "status": 1,
     "language": "id",
     "authors": [
@@ -363,10 +371,10 @@
   },
   {
     "iconUrl": "https://lh3.googleusercontent.com/zwKn_6sdYOdIiWg6Gtnx-Ar2DrVamlADnPN8BE4f84-a9aRo2Zc7mxbW5Qd26Z8cPFc",
-    "fileHash": "sha256-c3f5c6068d778926985a98c9bd9a7de2cbe735bcdfccd0e0fc5905d1f1003cff",
+    "fileHash": "sha256-f7a04eaed66dc20fac5048e9e62f5dccadad15983f6aaacdc83fabca73636858",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/HatsuneMikuUwU/cloudstream-extensions-uwu",
-    "fileSize": 29833,
+    "fileSize": 41162,
     "status": 1,
     "language": "id",
     "authors": [
@@ -387,7 +395,7 @@
     "iconUrl": "https://sarangfilm.fit/wp-content/uploads/2023/09/cropped-popcorn-2.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 26060,
+    "fileSize": 28666,
     "status": 1,
     "language": "id",
     "authors": [
@@ -402,13 +410,14 @@
     "internalName": "Sarangfilm",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Sarangfilm.cs3",
-    "name": "Sarangfilm"
+    "name": "Sarangfilm",
+    "fileHash": "sha256-9be9cb884a6c83fc441be4406cd1fe3a1b026813f818b5b19ceab7662fa210e7"
   },
   {
     "iconUrl": "https://savefilm21.info/favicon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 21860,
+    "fileSize": 21933,
     "status": 1,
     "language": "id",
     "authors": [
@@ -423,13 +432,14 @@
     "internalName": "Savefilm",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Savefilm.cs3",
-    "name": "Savefilm"
+    "name": "Savefilm",
+    "fileHash": "sha256-5bb52630a1c5fc326ace7665c43a645cd2555dc7b925f32cdb740908334e4329"
   },
   {
     "iconUrl": "https://go1.wgfilm21.com/wp-content/uploads/2025/08/wgfilm21-fav-2-60x60.webp",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 22081,
+    "fileSize": 24012,
     "status": 1,
     "language": "id",
     "authors": [
@@ -443,14 +453,15 @@
     "internalName": "WGFilm21",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/WGFilm21.cs3",
-    "name": "WGFilm21"
+    "name": "WGFilm21",
+    "fileHash": "sha256-35832a5e612b5931564a24fbbe042b125fc92ba495c4734d157f54375eead0d8"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=anizone.to&sz=256",
-    "fileHash": "sha256-8eccd56a7b1eee4fec94d0ca921b345a37c2a009b516113b9d410d6332e3f3c5",
+    "fileHash": "sha256-7d56d40c3204d1e8f4d7f4af2b0dffa63fb48bbc96d8146126400897b052c801",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 25028,
+    "fileSize": 39651,
     "status": 1,
     "language": "id",
     "authors": [
@@ -467,10 +478,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://anime-indo.lol&sz=%size%",
-    "fileHash": "sha256-c7b0f307f9a76ab497858cc9ffefddc39b56a715cc5630c5410bcb6944315314",
+    "fileHash": "sha256-5cbcc9352444c7b6b0aeef6a899a072046feeb2339064a18fa1691de0a15f331",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 34045,
+    "fileSize": 63521,
     "status": 1,
     "language": "id",
     "authors": [
@@ -489,10 +500,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-    "fileHash": "sha256-a018ba44f69d3bfa94e72a7ad864c69f771552ed2cee9659ff6272236ee2bcb6",
+    "fileHash": "sha256-e2fb6c0d3365c16ea59ea0a94d1f5e928ecdfd00ba59b8e9f66d882141f24e84",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 80298,
+    "fileSize": 81636,
     "status": 3,
     "language": "id",
     "authors": [
@@ -511,10 +522,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kisskh.id/&size=256",
-    "fileHash": "sha256-2098efbbbefc086e4efb9ed0d44965d85ad1de700c284bf6329c9597cc850f35",
+    "fileHash": "sha256-e8f467e932f951b2b90876fe31ca3a6ad6ee8e5ffa6d62fc6f13213f6d1f7817",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 38564,
+    "fileSize": 34563,
     "status": 1,
     "language": "id",
     "authors": [
@@ -531,10 +542,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=layarasia.lol&sz=%size%",
-    "fileHash": "sha256-678adc171c92d23581129195710d34d79a0a5ecfca7861a9dd26dad5a52c4465",
+    "fileHash": "sha256-3c47bcb1450a811ba499d8b601a2b22a859238c1044cc26105c041a766cb42c8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 32364,
+    "fileSize": 31817,
     "status": 1,
     "language": "id",
     "authors": [
@@ -553,10 +564,10 @@
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/MovieBoxProvider/icon.png",
-    "fileHash": "sha256-4d1f1ef0d3099c02f5da5fc7811727156f740e4555c3976906443ee5c120ad5a",
+    "fileHash": "sha256-ecd340328f6b2bf5f7bed51a9aee581108e26809661fe72be930cdea47daee03",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 38032,
+    "fileSize": 43338,
     "status": 1,
     "language": "id",
     "authors": [
@@ -574,10 +585,10 @@
   },
   {
     "iconUrl": "https://www.youtube.com/s/desktop/711fd789/img/logos/favicon_144x144.png",
-    "fileHash": "sha256-b034c2a97187b97e2b415e74e555becc02b4ebd39edb833b5d31b56ae42f09de",
+    "fileHash": "sha256-6b7a25a5cf537682ba62e9a86a3909257dbec97a7d261d42dd461931e535c390",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 22616,
+    "fileSize": 22607,
     "status": 1,
     "language": "id",
     "authors": [
@@ -594,10 +605,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drakorid.co&size=%size%",
-    "fileHash": "sha256-8364a52dfe787483761195bd8db3dc753cda549ab321d47045d83b8069f0f330",
+    "fileHash": "sha256-2251dfdc89e802b2a17a8d071c2b604cdd6772a8266c645944cefa40c8353d39",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-    "fileSize": 25421,
+    "fileSize": 41801,
     "status": 1,
     "language": "id",
     "authors": [
@@ -2043,7 +2054,7 @@
       "sad25kag"
     ],
     "description": "#1 best extention based on MultiAPI",
-    "fileSize": 183617,
+    "fileSize": 183470,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
     "language": "id",
     "tvTypes": [
@@ -2054,7 +2065,7 @@
     ],
     "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-823691321e863ce614125411d878a68534d754ff632132fd2e12d8941c0d4ebf"
+    "fileHash": "sha256-8bb6cd2f1e9375fb720e30f9b6c07306322b2afd33f042741f0b04c6df7088f6"
   },
   {
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/StreamPlay.cs3",
@@ -2066,7 +2077,7 @@
       "sad25kag"
     ],
     "description": "#1 best extention based on MultiAPI",
-    "fileSize": 958757,
+    "fileSize": 958230,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
     "language": "id",
     "tvTypes": [
@@ -2079,7 +2090,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-6c1abdba268b9bca0699ca601c6b4f27f77d4dea8b28041bd1450bd0b587fadf"
+    "fileHash": "sha256-231c757d3fd5dd9f2a003f75a6fd8fcc67f8a41092bc918a3232c58d86368544"
   },
   {
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Terbit21.cs3",
@@ -2193,7 +2204,7 @@
     "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension/tree/master",
-    "fileSize": 74677,
+    "fileSize": 75157,
     "status": 1,
     "language": "id",
     "authors": [
@@ -2209,7 +2220,8 @@
     "internalName": "Moviebox",
     "description": "Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/master/Provider/Moviebox.cs3",
-    "name": "Moviebox"
+    "name": "Moviebox",
+    "fileHash": "sha256-882a5caf6139041a35811c8da7039dac434fba7f23730818de53888876f353b8"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=%size%",
@@ -2681,7 +2693,7 @@
     "iconUrl": "https://i.ibb.co.com/9HDVpFFT/layarkaca.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 51923,
+    "fileSize": 66317,
     "status": 1,
     "language": "id",
     "authors": [
@@ -2696,7 +2708,8 @@
     "internalName": "LayarKaca",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarKaca.cs3",
-    "name": "LayarKaca"
+    "name": "LayarKaca",
+    "fileHash": "sha256-e7a563424684c5c8c1e19781ef5e0eafafbfc8c1516acdda45af354d09dea7d1"
   },
   {
     "iconUrl": "https://i.ibb.co.com/Y7dqMBrr/pencurimovie.png",
@@ -2717,7 +2730,8 @@
     "internalName": "Pencurimovie",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pencurimovie.cs3",
-    "name": "Pencurimovie"
+    "name": "Pencurimovie",
+    "fileHash": "sha256-21060e44e73398f189700f39d02fe238228a7c678a5732fd6f0171cea5ddef87"
   },
   {
     "iconUrl": "https://i.ibb.co.com/qFdDYpcD/pusatmovie.png",
@@ -2737,7 +2751,8 @@
     "internalName": "Pusatmovie",
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pusatmovie.cs3",
-    "name": "Pusatmovie"
+    "name": "Pusatmovie",
+    "fileHash": "sha256-d1ac2b4bad4cfec0fd5fc357cf30b5be259c7ba56031428c13a07cd9024c9826"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.dubbindo.site&sz=256",
@@ -2759,7 +2774,8 @@
     "version": 2,
     "internalName": "Dubbindo",
     "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/Dubbindo.cs3",
-    "name": "Dubbindo"
+    "name": "Dubbindo",
+    "fileHash": "sha256-f60cc728207885ee32e6241441e16ed016dba11b7cb1b12eeb21a249393aff85"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Funmovieslix.png",
@@ -2779,7 +2795,8 @@
     "internalName": "Funmovieslix",
     "description": "Indonesia Source",
     "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/Funmovieslix.cs3",
-    "name": "Funmovieslix"
+    "name": "Funmovieslix",
+    "fileHash": "sha256-24527bec1fda3a61f3c982d581e5c1a6b68cf0296d4e9f41422550344278b275"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://app.animexin.ch&sz=%size%",
@@ -2856,7 +2873,9 @@
     "language": "id",
     "tvTypes": [
       "NSFW"
-    ]
+    ],
+    "fileSize": 28917,
+    "fileHash": "sha256-f48adf758abd700e1248036ec5c4cc5269812f9673343a8ba546e888ef54a9ef"
   },
   {
     "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD5KTf3taknWZ6YLFfkHAvDCoeC79LCjfh1T5VsBajkI0hFV4afH6WBwDeiHrGtkYKaRMX4pAWa_M2kG8LXefpk8g6Ug35PnJyXpiro5lPw8tcXMPA_6RFcRw3dYQkoZgXDdjiMdHde2k8ZfwTlazvlVerXAhdrLDNAeo5NysoU-CScOAcVmsosVl_cA/s1600/NewLogo.png",
@@ -3230,7 +3249,8 @@
     "version": 15,
     "internalName": "AnimeSail",
     "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/AnimeSail.cs3",
-    "name": "AnimeSail"
+    "name": "AnimeSail",
+    "fileHash": "sha256-4ac140d374583af81d038b1c2e44605037972993c3d03239a885b7bb63c25024"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=oploverz.care&sz=%size%",
@@ -3250,7 +3270,8 @@
     "version": 32,
     "internalName": "OploverzProvider",
     "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/OploverzProvider.cs3",
-    "name": "OploverzProvider"
+    "name": "OploverzProvider",
+    "fileHash": "sha256-024c0d5e9536d4392a8824badb949e445aab6e83dd8ff45066bdfd94a41ce662"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anoboy.cs3",
@@ -4819,7 +4840,8 @@
     ],
     "fileSize": 14590,
     "iconUrl": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/IndonesiaTV/IndonesiaTv.jpg",
-    "description": "IndonesiaTv Live streaming"
+    "description": "IndonesiaTv Live streaming",
+    "fileHash": "sha256-504c2f0862aeda85ba743722ea92731bbbe3f0879a5a770a7a1e3ebdd6fb643c"
   },
   {
     "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.cs3",
@@ -4838,9 +4860,10 @@
       "AsianDrama",
       "Movie"
     ],
-    "fileSize": 26680,
+    "fileSize": 26059,
     "iconUrl": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.jpg",
-    "description": "Nontonfilm sub indo"
+    "description": "Nontonfilm sub indo",
+    "fileHash": "sha256-47c2bb7b03e54c52539363c33ff38e88acd306bea3ae96cc28fee08c09e389bc"
   },
   {
     "name": "DrakorAsia",
@@ -4858,7 +4881,8 @@
       "TvSeries"
     ],
     "url": "https://github.com/vvian1998/cs-indo/raw/builds/DrakorAsia.cs3",
-    "fileSize": 0
+    "fileSize": 14607,
+    "fileHash": "sha256-e92073ad8c34de5245167f678d7808c13d05eefefdaa6a533a39e0b227868448"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/recloudstream/cloudstream/master/app/src/main/ic_launcher-playstore.png",
@@ -4900,7 +4924,8 @@
     "internalName": "NGEFILM21",
     "description": "Film & serial TV dari ngefilm.site",
     "url": "https://raw.githubusercontent.com/asop-linu/csrepo/builds/NGEFILM21.cs3",
-    "name": "NGEFILM21"
+    "name": "NGEFILM21",
+    "fileHash": "sha256-aec27157adb4f2cda2a9a94d7ab931f4da7d9e825273da7badd24f8bc125e231"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.badtv.net/&sz=%size%",
@@ -5466,7 +5491,7 @@
   },
   {
     "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
-    "fileHash": "sha256-CxJDXUN9lYb0Osph8t/yHFi6aOssSCKk2ZteZjVGduQ=",
+    "fileHash": "sha256-0b12435d437d9586f43aca61f2dff21c58ba68eb2c4822a4d99b5e66354676e4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/diioradhitya/CS3xHermesAdult",
     "fileSize": 214878,
@@ -5486,7 +5511,7 @@
   },
   {
     "iconUrl": "https://podjav.tv/wp-content/uploads/2025/02/cropped-podjav-192x192.png",
-    "fileHash": "sha256-riyyfY7VxHXFXFwksGqyVdeDm0KVvqDwl3QfgvNf4TI=",
+    "fileHash": "sha256-ae2cb27d8ed5c475c55c5c24b06ab255d7839b4295bea0f097741f82f35fe132",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/diioradhitya/CS3xHermesAdult",
     "fileSize": 15050,
@@ -5900,7 +5925,8 @@
     "internalName": "MegaProvider",
     "description": "This plugin adds all repositories each time the app is opened. Uninstall after one run if you do not want all repositories. Does not automatically refresh the repository list.",
     "url": "https://raw.githubusercontent.com/self-similarity/MegaRepo/builds/MegaProvider.cs3",
-    "name": "MegaProvider"
+    "name": "MegaProvider",
+    "fileHash": "sha256-7062fa86531ad8b8c34244c564adcba97176870a186499adbc369189ac848dbe"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -8455,7 +8481,8 @@
     "version": 1,
     "internalName": "AltadefinizioneProvider",
     "url": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/AltadefinizioneProvider.cs3",
-    "name": "AltadefinizioneProvider"
+    "name": "AltadefinizioneProvider",
+    "fileHash": "sha256-905b0b1ef8b722a1599ecfee3f65d37954dd6a87e8c13e0624d36f74776441ba"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=guardaserie.ceo&sz=%size%",
@@ -8474,7 +8501,8 @@
     "version": 1,
     "internalName": "GuardaSerieProvider",
     "url": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/GuardaSerieProvider.cs3",
-    "name": "GuardaSerieProvider"
+    "name": "GuardaSerieProvider",
+    "fileHash": "sha256-1bc6f551461dbfa6a851265d8e50ea6a51c3bfc13e8ad5ccebeeea838e5d56bf"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
@@ -9620,7 +9648,7 @@
   },
   {
     "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
-    "fileSize": 17609,
+    "fileSize": 17639,
     "apiVersion": 4,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9640,11 +9668,12 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/NetCine.jar",
     "description": "NetCine - FHD.",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/NetCine.cs3",
-    "name": "NetCine"
+    "name": "NetCine",
+    "fileHash": "sha256-33a09a3cc6b67c7cecee74443c7b65596dae5f65dabad347cbe6153e81beaba5"
   },
   {
     "iconUrl": "https://www.pobreflixtv.club/uploads/set_resources_14/a5bd102ac3b4e1362ac25aed38707f87_favicon.ico",
-    "fileSize": 20855,
+    "fileSize": 21182,
     "apiVersion": 7,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9663,7 +9692,8 @@
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/PobreFlix.cs3",
     "name": "PobreFlix",
     "description": "PobreFlix - FHD e HD.",
-    "language": "pt-br"
+    "language": "pt-br",
+    "fileHash": "sha256-1d81671914c63aacadd44f91fda62e0fb1da66a51d511d92b6e478d3ee81f0f8"
   },
   {
     "iconUrl": "https://www.topfilmes.biz/assets/theme/red/favicon/favicon-128.png",
@@ -9684,11 +9714,12 @@
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/TopFilmes.cs3",
     "name": "TopFilmes",
     "description": "TopFilmes - SD e HD.",
-    "language": "pt-br"
+    "language": "pt-br",
+    "fileHash": "sha256-b41897d42e323293f64d37d61a27c5c5c4be52a6627c42ba7a2db9cf63d296f3"
   },
   {
     "iconUrl": "https://i.imgur.com/tYNiHZN.png",
-    "fileSize": 22370,
+    "fileSize": 20299,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9705,11 +9736,12 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/AnimesCloud.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/AnimesCloud.cs3",
     "name": "AnimesCloud",
-    "description": "AnimesCloud - FHD."
+    "description": "AnimesCloud - FHD.",
+    "fileHash": "sha256-524c7b561d6ddb94a7c3ec05f92a869b6e101807a3e4f325a59ebf14eb12cb6d"
   },
   {
     "iconUrl": "https://i.imgur.com/Y7gXItF.png",
-    "fileSize": 18950,
+    "fileSize": 15126,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9726,11 +9758,12 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/MegaFlix.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/MegaFlix.cs3",
     "name": "MegaFlix",
-    "description": "MegaFlix - HD e FHD."
+    "description": "MegaFlix - HD e FHD.",
+    "fileHash": "sha256-4b5c136019fdb91c8c102495371c01cfbf6fe5c1858503534d7cfec85ee365a7"
   },
   {
     "iconUrl": "https://ultracine.org/wp-content/uploads/2024/07/cropped-favicon-300x300.png",
-    "fileSize": 17435,
+    "fileSize": 17621,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9747,7 +9780,8 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/UltraCine.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/UltraCine.cs3",
     "name": "UltraCine",
-    "description": "UltraCine - FHD."
+    "description": "UltraCine - FHD.",
+    "fileHash": "sha256-57702c3158101ba26a96c6f4ba289e1ac1dd35d20502c6f742aa57c20958c2af"
   },
   {
     "iconUrl": "https://donghuanosekai.com/wp-content/uploads/2020/09/cropped-icon_dnsk.png",
@@ -9768,11 +9802,12 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/DonghuaNoSekai.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/DonghuaNoSekai.cs3",
     "name": "DonghuaNoSekai",
-    "description": "DonghuaNoSekai - Donghuas em FHD."
+    "description": "DonghuaNoSekai - Donghuas em FHD.",
+    "fileHash": "sha256-eecfd93f62bdb92396367fded6ef331b432fe77135441b56748ca832f009895a"
   },
   {
     "iconUrl": "https://doramasonline.co/wp-content/uploads/2025/07/cropped-doramas2-180x180.png",
-    "fileSize": 16603,
+    "fileSize": 16792,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9789,7 +9824,8 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/Doramas.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/Doramas.cs3",
     "name": "Doramas",
-    "description": "Doramas - FHD."
+    "description": "Doramas - FHD.",
+    "fileHash": "sha256-74aff74e09297ab18a1aa3aa03b4465e01f73bc7b39c6534fa7bc3c0b6cb47a0"
   },
   {
     "iconUrl": "https://animesdigital.org/wp-content/uploads/2025/03/cropped-logo-e1740827992823-192x192.png",
@@ -9811,11 +9847,12 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/AnimesDigital.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/AnimesDigital.cs3",
     "name": "AnimesDigital",
-    "description": "AnimesDigital - FHD."
+    "description": "AnimesDigital - FHD.",
+    "fileHash": "sha256-642bef4ca09caa69ce984b82d53159219578e8d9a941c63038eb3bbc9315446a"
   },
   {
     "iconUrl": "https://overflix.me/assets/img/android-chrome-192x192.png",
-    "fileSize": 21093,
+    "fileSize": 22835,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
     "status": 1,
@@ -9832,7 +9869,8 @@
     "jarUrl": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/OverFlix.jar",
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/OverFlix.cs3",
     "name": "OverFlix",
-    "description": "OverFlix - HD+ e FHD."
+    "description": "OverFlix - HD+ e FHD.",
+    "fileHash": "sha256-b114e7411ce7d35f630572b6de4a01ed64ad06b35b7e0a34bb793763e36621db"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=skillshare.com&sz=%size%",
@@ -9852,7 +9890,8 @@
     "internalName": "SkillShareProvider",
     "description": "Watch Skillshare courses for free!",
     "url": "https://raw.githubusercontent.com/techtanic/SkillShare-Repo/builds/SkillShareProvider.cs3",
-    "name": "SkillShareProvider"
+    "name": "SkillShareProvider",
+    "fileHash": "sha256-fc6ffe2d4e687d9c52864f0803092f413f983baa28ba72394f2d8f53080d7f74"
   },
   {
     "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AnimeUnion.cs3",
@@ -10793,7 +10832,8 @@
     "internalName": "BingedReview",
     "description": "Data about streaming and review",
     "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/BingedReview.cs3",
-    "name": "BingedReview"
+    "name": "BingedReview",
+    "fileHash": "sha256-b0793b093256a5c2feb5468099941f4e8b6058682a13f146e973675738991c3e"
   },
   {
     "iconUrl": "https://i.ibb.co/nMdxZgkR/8-CM3-5q-ARZYELDWg6-Erqfg-NYpo-Sdh-Yw-HRB5-CMhf-Vgg-Ygn-PMHCVYWQf-EEJMt9gwd6-EFP5t-LYgd-LAm-Zerm-KCX.png",
@@ -10813,7 +10853,8 @@
     "internalName": "Cinevood",
     "description": "unstable right now but good regional content",
     "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Cinevood.cs3",
-    "name": "Cinevood"
+    "name": "Cinevood",
+    "fileHash": "sha256-a53a794d12207be359106971c16cf91b88f50974b352cae57025c7c698b44657"
   },
   {
     "iconUrl": "https://skymovieshd.mba/images/logo2.png",
@@ -10834,7 +10875,8 @@
     "internalName": "SkymoviesHD",
     "description": "just testing",
     "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/SkymoviesHD.cs3",
-    "name": "SkymoviesHD"
+    "name": "SkymoviesHD",
+    "fileHash": "sha256-944c9644ca9c8ee455a161e6154b20f6c764d2f7be0b355d902e997d8d63795f"
   },
   {
     "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
@@ -10854,7 +10896,8 @@
     "internalName": "Tamilblasters",
     "description": "Movies & Series",
     "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Tamilblasters.cs3",
-    "name": "Tamilblasters"
+    "name": "Tamilblasters",
+    "fileHash": "sha256-f320daff36b90dd3ce57dddbcc45418c302ae6063e5c26c4c616a7617e6ab1e5"
   },
   {
     "iconUrl": "https://www.arabic-toons.com/images/logo.png",
@@ -12710,7 +12753,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Castlevania%20-%20Aria%20of%20Sorrow%20(USA).png",
-    "fileSize": 4511456
+    "fileSize": 4511456,
+    "fileHash": "sha256-2f9d8387212d17fa06e674e0774acbd8b7e64e648e636e3314cae604e019513b"
   },
   {
     "name": "AvatarAirbender",
@@ -12728,7 +12772,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Avatar%20-%20The%20Last%20Airbender%20(USA).png",
-    "fileSize": 3111325
+    "fileSize": 3111325,
+    "fileHash": "sha256-73b8179fb0a896e49ccb95905290967d7b1d912e854880974b01235a66c31e0c"
   },
   {
     "name": "Castlevania",
@@ -12746,7 +12791,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Castlevania%20(USA).png",
-    "fileSize": 159336
+    "fileSize": 159336,
+    "fileHash": "sha256-273209e7723415b84c0f95e59e1e15975647af2e9128310a71bb5fc1d63ec2ea"
   },
   {
     "name": "Contra",
@@ -12764,7 +12810,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20(USA).png",
-    "fileSize": 182275
+    "fileSize": 182275,
+    "fileHash": "sha256-256823f14a7568ce0cbec382cb15e5b503b763c17d3bbeb038a19f1cc7c5a924"
   },
   {
     "name": "DesertStrike",
@@ -12782,7 +12829,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Desert%20Strike%20Advance%20(USA).png",
-    "fileSize": 2396453
+    "fileSize": 2396453,
+    "fileHash": "sha256-0ae15aecc7261848a0a3e736f462ae9fd8a3bb98ee20f2e1afeba626649d0e59"
   },
   {
     "name": "Doom",
@@ -12800,7 +12848,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Doom%20%28USA%2C%20Europe%29.png",
-    "fileSize": 3276326
+    "fileSize": 3276326,
+    "fileHash": "sha256-ad8bae0a0cd60e936ae28d120f018d25e3fe24871b0aadae467b6604081df13a"
   },
   {
     "name": "FlappyBird",
@@ -12818,7 +12867,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/samuelcust/flappy-bird-assets/master/sprites/yellowbird-midflap.png",
-    "fileSize": 139482
+    "fileSize": 139482,
+    "fileHash": "sha256-998f291e5e05bd192a7a409285fccdc9cc98ecaa546d80315d19c15193cb9bec"
   },
   {
     "name": "Game2048",
@@ -12836,7 +12886,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/gabrielecirulli/2048/master/meta/apple-touch-icon.png",
-    "fileSize": 24226
+    "fileSize": 24226,
+    "fileHash": "sha256-f98d1d59ef05dbbd1f17e59e7749c5a408adc2bb900119cb287e107edd119352"
   },
   {
     "name": "JackieChan",
@@ -12854,7 +12905,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jackie%20Chan%20Adventures%20-%20Legend%20of%20the%20Dark%20Hand%20(USA%2C%20Europe).png",
-    "fileSize": 2384148
+    "fileSize": 2384148,
+    "fileHash": "sha256-d260c85265288dc0cd8dc241cf0828fd0e90312c6615dc44c187d5e2851d7c8c"
   },
   {
     "name": "LittleMermaid",
@@ -12872,7 +12924,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Little%20Mermaid%2C%20The%20-%20Magic%20in%20Two%20Kingdoms%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-    "fileSize": 4475388
+    "fileSize": 4475388,
+    "fileHash": "sha256-52f627a6859ca068a75cf37a2cc6922634c88f71c8c1c8e79446f0dd7ebee8a7"
   },
   {
     "name": "MedalOfHonor",
@@ -12890,7 +12943,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Medal%20of%20Honor%20-%20Infiltrator%20(USA%2C%20Europe)%20(En%2CFr%2CDe).png",
-    "fileSize": 8336733
+    "fileSize": 8336733,
+    "fileHash": "sha256-faaac5ba8d0d670d0bbb9113d0769a233a0857dc8d1f97028f692896575508ee"
   },
   {
     "name": "MetalSlugAdvance",
@@ -12908,7 +12962,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Metal%20Slug%20Advance%20(USA).png",
-    "fileSize": 3975971
+    "fileSize": 3975971,
+    "fileHash": "sha256-7c0295cde52acdf4eb96352f3cbc9ac23fe85fd5b622fc9a15cd99acd947acf6"
   },
   {
     "name": "MinishCap",
@@ -12926,7 +12981,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
-    "fileSize": 7732050
+    "fileSize": 7732050,
+    "fileHash": "sha256-a69fbcd2aae6c491518b43c396c01a86f04e025684fb8cc40c634cb078423505"
   },
   {
     "name": "OnePiece",
@@ -12944,7 +13000,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/One%20Piece%20(USA).png",
-    "fileSize": 2639369
+    "fileSize": 2639369,
+    "fileHash": "sha256-fed9d427a4573195b519a48b241ddec5e3bdcd980078eb1d02e90bab5d86b966"
   },
   {
     "name": "Pokemon",
@@ -12962,7 +13019,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20(USA%2C%20Europe).png",
-    "fileSize": 5460456
+    "fileSize": 5460456,
+    "fileHash": "sha256-03dd8e08e55814dcb3b97433d7a27e380b41cadb71940d73d89ea8ef4bba55e0"
   },
   {
     "name": "PrinceOfPersia",
@@ -12980,7 +13038,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
-    "fileSize": 5276231
+    "fileSize": 5276231,
+    "fileHash": "sha256-280820c825da13857181a31d2d15b197e4c58bd733c4872d37c95cc6d64f61ae"
   },
   {
     "name": "SeriousSam",
@@ -12998,7 +13057,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Serious%20Sam%20Advance%20(USA)%20(En%2CFr%2CDe).png",
-    "fileSize": 4521782
+    "fileSize": 4521782,
+    "fileHash": "sha256-ab4a4d88916095c2c7fba1f64753fad99e5f8f21725c7994e740e6b72a508a24"
   },
   {
     "name": "SuperMario",
@@ -13016,7 +13076,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
-    "fileSize": 528621
+    "fileSize": 528621,
+    "fileHash": "sha256-38069cae7afba85a23159f91730683e66f2f70e70e67789a607733f9dbf5f23e"
   },
   {
     "name": "TekkenAdvance",
@@ -13034,7 +13095,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Tekken%20Advance%20(USA).png",
-    "fileSize": 6381028
+    "fileSize": 6381028,
+    "fileHash": "sha256-883b92e9270805cb8370d3846e54c9f63451ef65961e6acb815b1e99f8db6a24"
   },
   {
     "name": "TombRaider",
@@ -13052,7 +13114,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Lara%20Croft%20Tomb%20Raider%20-%20Legend%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-    "fileSize": 6711363
+    "fileSize": 6711363,
+    "fileHash": "sha256-f307bbc357cb585ed7a072e3027711ba086b61e66b6fdd4aca5b107adf4c8d9b"
   },
   {
     "name": "Zelda",
@@ -13070,7 +13133,8 @@
     ],
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA).png",
-    "fileSize": 151849
+    "fileSize": 151849,
+    "fileHash": "sha256-65f7f2d7797f97340af57e82098649e08c2776d896653e45d1527b2d8c090972"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/BingeCloud/icon.png",
@@ -13123,7 +13187,7 @@
       "Faisal"
     ],
     "description": "Extracts Anime from Animegg (Subbed & Dubbed)",
-    "fileSize": 34371,
+    "fileSize": 62409,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -13133,7 +13197,7 @@
     ],
     "iconUrl": "https://www.animegg.org/images/anime.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4cec4d806767849ec93e54b9c6070e273362d9d49f6134658ac8b45030381603"
+    "fileHash": "sha256-78afd93e16513c2e7854850ee05b48d6a1887de6b88326872b19e4ed87b158a9"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeVilla.cs3",
@@ -13145,7 +13209,7 @@
       "Faisal"
     ],
     "description": "Hindi Dubbed Anime from AnimeVilla",
-    "fileSize": 36937,
+    "fileSize": 70009,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13155,7 +13219,7 @@
     ],
     "iconUrl": "https://animevilla.org/wp-content/uploads/2026/04/fevicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ebb42ce8d4524c1a24a42ea8ade0c65b8d57df1a70a1570a9d8324006f398671"
+    "fileHash": "sha256-cf3cf251b40e0dd4529472953d45a6c72b8749ce7e83381139122fb16d797617"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AniStream.cs3",
@@ -13167,7 +13231,7 @@
       "Faisal"
     ],
     "description": "Watch anime in HD with English Sub and Dub from AniStream",
-    "fileSize": 43942,
+    "fileSize": 60087,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -13176,7 +13240,7 @@
     ],
     "iconUrl": "https://anistream.one/og.png",
     "apiVersion": 1,
-    "fileHash": "sha256-14d3529bc15c12eeddc53c2aa59c242667a586ef167df2d9de620cba7250f117"
+    "fileHash": "sha256-a042cd7ab06ea830f425f0a5b6e85eb5b5c1778af7c18cca6a7a4567f32c2a28"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Cinedoz.cs3",
@@ -13188,7 +13252,7 @@
       "Faisal"
     ],
     "description": "Provider for CineDoze - Hindi Dubbed, BanglaDub, Bollywood, Hollywood Movies & Web Series.",
-    "fileSize": 45554,
+    "fileSize": 73657,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "bn",
     "tvTypes": [
@@ -13198,7 +13262,7 @@
     ],
     "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/cropped-4980085-192x192.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ceac6f2bead12bf073b5fbcac686628f12386288f5be1dc41e6eec91c1eb589b"
+    "fileHash": "sha256-67403c0d78e4352a1112f0f9edac116cca8835c63dc9760f504bcc670faf66cf"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
@@ -13210,7 +13274,7 @@
       "Faisal"
     ],
     "description": "FilmyFly Provider for Bollywood, South Hindi Dubbed, Hollywood Movies & Web Series",
-    "fileSize": 29907,
+    "fileSize": 67092,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13220,7 +13284,7 @@
     ],
     "iconUrl": "https://img.iwebp.store/images/files/afaa901b76bc48d57a346319423035dd384208.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f1ec51af3aa384e16db9bfb1ab947397778234fe857e9a1e97e1e9be31a1daca"
+    "fileHash": "sha256-2548ad4e714735c3cba6ef36d0add34063cdcf10bfc250a2c2a71771dd1087e3"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
@@ -13232,7 +13296,7 @@
       "Faisal Ansari"
     ],
     "description": "Watch and download free movies and web series. (Use VPN in India)",
-    "fileSize": 27541,
+    "fileSize": 55785,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "bn",
     "tvTypes": [
@@ -13242,7 +13306,7 @@
     ],
     "iconUrl": "https://joya9tv1.com/wp-content/uploads/2024/02/cropped-JAYA9-APK-512x512-1.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d58d4b7d96487d70a7d57c83dbd6a89e3c1ac27e639cbab61905035aa11f0c48"
+    "fileHash": "sha256-f5146189f60bfe296a83a944933329b584e0826b5a9a34a1763ce8706802441c"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
@@ -13254,7 +13318,7 @@
       "Faisal"
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
-    "fileSize": 33791,
+    "fileSize": 97523,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13264,7 +13328,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-284d74af0a3da6bf37a307d6dbac3d1129b42c7bc97a0c92bdebff1e0b79950a"
+    "fileHash": "sha256-ae2ce93ce1e968f8f1b039d589532a1660a83eb5b460e3c3c1cf8801336008f2"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesHunt.cs3",
@@ -13276,7 +13340,7 @@
       "Faisal"
     ],
     "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
-    "fileSize": 34450,
+    "fileSize": 73103,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13286,7 +13350,7 @@
     ],
     "iconUrl": "https://movieshunt.living/wp-content/uploads/2024/11/favicon-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-60a9dbea8793b31f17d652e57b0db9e66a565faf9d23e2c467b6190802c1e7a0"
+    "fileHash": "sha256-5b33eef75c0dbd06763f0e3a8aef58fc6db758cc051ce90630aed2f73b6d1e90"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
@@ -13298,7 +13362,7 @@
       "Faisal"
     ],
     "description": "NetMovie Provider",
-    "fileSize": 33590,
+    "fileSize": 61344,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13308,7 +13372,7 @@
     ],
     "iconUrl": "",
     "apiVersion": 1,
-    "fileHash": "sha256-c40114f5211decfde234f3191e13a5ac04ea1fd469782926dc706b5b8f4a0097"
+    "fileHash": "sha256-56a760ee526b052a284e243d042ff4ec29dd21141706edebc0fd03f72edce485"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
@@ -13320,7 +13384,7 @@
       "Faisal"
     ],
     "description": "ReelFren Provide Shorts Videos From Various Providers",
-    "fileSize": 45582,
+    "fileSize": 71967,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -13331,7 +13395,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/ReelFren.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cf552ddfdb2ec63fe315513bf8332637aec913ede492a977cb7bd4e98d552a4a"
+    "fileHash": "sha256-f3ffdecca2ad625109996fe3ac4a145b32a91487ea2022d15568862b3330da5b"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SDmovies.cs3",
@@ -13343,7 +13407,7 @@
       "Faisal"
     ],
     "description": "Multi language Movies and Tv shows provider",
-    "fileSize": 36885,
+    "fileSize": 63420,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13355,7 +13419,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/3a33c253fe5e25b4d61a6a8eb78da2a1.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-1706c269ad4f820d38b751e2c8e7db6a3dd080913e7496dabf7687d6aa75374d"
+    "fileHash": "sha256-3e85615bba2c5038998bcda03c252da0e3c8a558a67f55aade75ebc9afd8be1f"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
@@ -13367,7 +13431,7 @@
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1171846,
+    "fileSize": 1841437,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13379,7 +13443,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-10badbe9a0da2a7e386937bd081559a97b9ed8122aa438cb56ad8d35c8c7418c"
+    "fileHash": "sha256-87e9e4ef6fa699cd911cf7ef422348862e63951db04a5d57b2dba902978bb5c4"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
@@ -13391,7 +13455,7 @@
       "Toon"
     ],
     "description": "TamilTvToons provider for Hindi-dubbed & Tamil Movies & TV shows, Anime and Asian dramas",
-    "fileSize": 45246,
+    "fileSize": 73870,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13402,7 +13466,7 @@
     ],
     "iconUrl": "https://tamiltvtoons.sbs/wp-content/uploads/2025/10/cropped-photo_2025-05-20_17-44-49.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-3236dd400b3de9c9ce6e4b7342366bcfb16d23c0f5d4982a01dd98b384550fd5"
+    "fileHash": "sha256-704c3e3d2860c4736f768a841c203f5c57df57bbc8889a4abe5fd2d370f5006b"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/WatchDrama.cs3",
@@ -13414,7 +13478,7 @@
       "Faisal"
     ],
     "description": "WatchDrama — Free Short Drama Streaming",
-    "fileSize": 34927,
+    "fileSize": 61204,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -13424,7 +13488,7 @@
     ],
     "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
     "apiVersion": 1,
-    "fileHash": "sha256-ae656085800cacc31ed0c0d47bc8fbd0f710bb498a2f5b63946155d5f2fd6887"
+    "fileHash": "sha256-fe7469eef18b7f41f1e3b5065da06962af3cf3b31ed3028defe2e7a44946bdb3"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=anikage.cc&sz=%size%",
@@ -15276,7 +15340,7 @@
   {
     "iconUrl": "https://besthdgayporn.com/wp-content/uploads/2023/11/cropped-New-Logo-Site-110423-32x32.png",
     "apiVersion": 1,
-    "fileSize": 18198,
+    "fileSize": 18121,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15289,12 +15353,13 @@
     "internalName": "BestHDgayporn",
     "description": "BestHDgayporn is Stream and download fan content as well as scenes from your favorite studios. This site is up updated daily and is always 100% free gay porn",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/BestHDgayporn.cs3",
-    "name": "BestHDgayporn"
+    "name": "BestHDgayporn",
+    "fileHash": "sha256-353bee469da3c0c953ed10e9c9ea99eccb96a5ae8745469dd5f87893e36dd637"
   },
   {
     "iconUrl": "https://cdn77.boyfriendtv.com/bftv/www/img/bftv/logo-b.png",
     "apiVersion": 1,
-    "fileSize": 13068,
+    "fileSize": 15110,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15307,12 +15372,13 @@
     "internalName": "BoyfriendTV",
     "description": "BoyfriendTV is the best free full length porn video site. Choose from millions of hardcore videos that stream quickly and in high quality and only full length",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/BoyfriendTV.cs3",
-    "name": "BoyfriendTV"
+    "name": "BoyfriendTV",
+    "fileHash": "sha256-3477fb5f9abbbcf618456c7861773cb4ec852f32f298b03cc95803bf84fb31a3"
   },
   {
     "iconUrl": "https://fullboys.com/Content/image/logo-144-v9.png",
     "apiVersion": 1,
-    "fileSize": 14928,
+    "fileSize": 17163,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -15325,12 +15391,13 @@
     "internalName": "Fullboys",
     "description": "Fullboys is the best free full length porn video site. Choose from millions of hardcore videos that stream quickly and in high quality and only full length",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Fullboys.cs3",
-    "name": "Fullboys"
+    "name": "Fullboys",
+    "fileHash": "sha256-f23f4347c4fe497eac16f4ff12273128e78161004ec3c6ef0bf29a364bc56041"
   },
   {
     "iconUrl": "https://fxggxt.org/wp-content/uploads/2024/08/logo.png",
     "apiVersion": 1,
-    "fileSize": 18223,
+    "fileSize": 18456,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15343,12 +15410,13 @@
     "internalName": "Fxggxt",
     "description": "(VPN) Premium porn with 4K support",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Fxggxt.cs3",
-    "name": "Fxggxt"
+    "name": "Fxggxt",
+    "fileHash": "sha256-54c2c5c76ed627c60e3a198a254b67065b27c884d20eba6f2a9b31ab1ffb77e3"
   },
   {
     "iconUrl": "https://gaycock4u.com/wp-content/uploads/2024/12/logonew-fav.svg",
     "apiVersion": 1,
-    "fileSize": 21181,
+    "fileSize": 21501,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15361,12 +15429,13 @@
     "internalName": "Gaycock4U",
     "description": "The very best of gay porn, just for you! We bring you free, high quality gay porn videos at GayCock4U.com - Updated Daily!",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gaycock4U.cs3",
-    "name": "Gaycock4U"
+    "name": "Gaycock4U",
+    "fileHash": "sha256-5489feb6c27a16753fb161cd8454527d9ed9509fbbe6e0a5272f36818eebc8a8"
   },
   {
     "iconUrl": "https://gaystream.pw/wp-content/themes/gaystream2/img/logo.png",
     "apiVersion": 1,
-    "fileSize": 26588,
+    "fileSize": 27205,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15379,12 +15448,13 @@
     "internalName": "GayKinkyPorn",
     "description": "GayKinkyPorn Where kinks and fetishes for gay men live.",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GayKinkyPorn.cs3",
-    "name": "GayKinkyPorn"
+    "name": "GayKinkyPorn",
+    "fileHash": "sha256-20947c8e2ceeb6771a0bd6d584b16585988f0d125e78a4e2bfa309e9fc9f76f2"
   },
   {
     "iconUrl": "https://images.squarespace-cdn.com/content/v1/6624208c3da552548254a769/960085a5-68e0-4106-ba8b-b8b17d2ffbb6/Untitled1.png",
     "apiVersion": 1,
-    "fileSize": 23047,
+    "fileSize": 23452,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15397,12 +15467,13 @@
     "internalName": "Gaypornvidsxxx",
     "description": "The Best Free JAV Gay online, Free Download and Watching jav porn videos. Tons of hot jav censored,Japanese tube,Japanese sex online. Update everyday, javhd.today are waiting for you. Enjoy!",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gaypornvidsxxx.cs3",
-    "name": "Gaypornvidsxxx"
+    "name": "Gaypornvidsxxx",
+    "fileHash": "sha256-055733bf5a440c7c3496ecee17c5475c6cc65dba674577fbc9989ec2af31bdb0"
   },
   {
     "iconUrl": "https://gaystream.pw/wp-content/themes/gaystream2/img/logo.png",
     "apiVersion": 1,
-    "fileSize": 27992,
+    "fileSize": 29137,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15415,12 +15486,13 @@
     "internalName": "GayStream",
     "description": "GayStream is the best video porn video site.",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GayStream.cs3",
-    "name": "GayStream"
+    "name": "GayStream",
+    "fileHash": "sha256-6e830bef918071afa1d19b306d43c7797d93b6db1ba3d37a750f63d5873ac114"
   },
   {
     "iconUrl": "https://gayxx.net/wp-content/themes/yolotube-mod-v2/images/logo.png",
     "apiVersion": 1,
-    "fileSize": 35561,
+    "fileSize": 36411,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15433,12 +15505,13 @@
     "internalName": "Gayxx",
     "description": "Gayxx.net is the best free Asian porn video site.",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gayxx.cs3",
-    "name": "Gayxx"
+    "name": "Gayxx",
+    "fileHash": "sha256-69d0b1f1b068621604c6649610bc20a4e1d3b7497ef10a60641ac57486608839"
   },
   {
     "iconUrl": "https://static-eu-cdn.eporner.com/favicon.png",
     "apiVersion": 1,
-    "fileSize": 12269,
+    "fileSize": 12676,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15451,12 +15524,13 @@
     "internalName": "GEPorner",
     "description": "Eporner Gay is the best free full length porn video site. Choose from millions of hardcore videos that stream quickly and in high quality and only full length",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GEPorner.cs3",
-    "name": "GEPorner"
+    "name": "GEPorner",
+    "fileHash": "sha256-e62cf812e0dc8a65daadd53283532f517c08206c090830755d9975c50b5962d3"
   },
   {
     "iconUrl": "https://pornone.com/favicon.ico",
     "apiVersion": 1,
-    "fileSize": 10911,
+    "fileSize": 11002,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -15469,12 +15543,13 @@
     "internalName": "GPornOne",
     "description": "PornOne Gay is the best free full length porn video site. Choose from millions of hardcore videos that stream quickly and in high quality and only full length",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GPornOne.cs3",
-    "name": "GPornOne"
+    "name": "GPornOne",
+    "fileHash": "sha256-d9b7aa8ae2cbe0820e6d5ddcef40212b068f3351e3b954c136931ad101d3c1d5"
   },
   {
     "iconUrl": "https://gay.xtapes.in/wp-content/uploads/logo6.png",
     "apiVersion": 1,
-    "fileSize": 18740,
+    "fileSize": 19112,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15487,12 +15562,13 @@
     "internalName": "GXtapes",
     "description": "Xtapes is the best free full length porn video site. Choose from millions of hardcore videos that stream quickly and in high quality and only full length",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GXtapes.cs3",
-    "name": "GXtapes"
+    "name": "GXtapes",
+    "fileHash": "sha256-f1eb86195271f4b4c1393cdaec9ce03f0fef48ab56ed2ab7a8276885b7543990"
   },
   {
     "iconUrl": "https://cdn.igay69.com/wp-content/uploads/2023/10/06172235/Logo-2.png",
     "apiVersion": 1,
-    "fileSize": 43597,
+    "fileSize": 44400,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15505,12 +15581,13 @@
     "internalName": "iGay69",
     "description": "iGay69 is the best free Asian porn video site.",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/iGay69.cs3",
-    "name": "iGay69"
+    "name": "iGay69",
+    "fileHash": "sha256-22b7fdba4571f034017afbc1d98878680c39dfc771c15cf61725459ed1b7c280"
   },
   {
     "iconUrl": "https://www.javboys.tv/wp-content/uploads/2025/04/177d33e6.webp",
     "apiVersion": 1,
-    "fileSize": 27402,
+    "fileSize": 30645,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15523,12 +15600,13 @@
     "internalName": "Jayboys",
     "description": "The Best Free JAV Gay online, Free Download and Watching jav porn videos. Tons of hot jav censored,Japanese tube,Japanese sex online. Update everyday, javhd.today are waiting for you. Enjoy!",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Jayboys.cs3",
-    "name": "Jayboys"
+    "name": "Jayboys",
+    "fileHash": "sha256-c4121b68f025dcb6e4afa3e29e18b419ef76ae52ae073dbde3e428b2f69f0b75"
   },
   {
     "iconUrl": "https://justthegays.com/wp-content/uploads/2026/01/JustTheGays.png",
     "apiVersion": 1,
-    "fileSize": 15326,
+    "fileSize": 15373,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15541,12 +15619,13 @@
     "internalName": "Justthegays",
     "description": "Just The Gays | JustTheGays.com - Stream the newest and hottest gay videos for free from your favorite performers from OnlyFans, Just for Fans, and more",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Justthegays.cs3",
-    "name": "Justthegays"
+    "name": "Justthegays",
+    "fileHash": "sha256-67eb9de60c77dc955d151460087c41471d4e3dcb1572d93b713914e65744e039"
   },
   {
     "iconUrl": "https://nurgay.to/wp-content/uploads/2023/10/logo.png",
     "apiVersion": 1,
-    "fileSize": 28559,
+    "fileSize": 32303,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15559,12 +15638,13 @@
     "internalName": "Nurgay",
     "description": "Nurgay is the best free full movies porn video site.",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Nurgay.cs3",
-    "name": "Nurgay"
+    "name": "Nurgay",
+    "fileHash": "sha256-fd8e1b364f4d825bd1a19f1303f7a2611a37cfbd403dadf8997b8907a92a9485"
   },
   {
     "iconUrl": "https://besthdgayporn.com/wp-content/uploads/2023/11/cropped-New-Logo-Site-110423-32x32.png",
     "apiVersion": 1,
-    "fileSize": 15935,
+    "fileSize": 15737,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15577,12 +15657,13 @@
     "internalName": "topHDgayporn",
     "description": "BestHDgayporn is Stream and download fan content as well as scenes from your favorite studios. This site is up updated daily and is always 100% free gay porn",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/topHDgayporn.cs3",
-    "name": "topHDgayporn"
+    "name": "topHDgayporn",
+    "fileHash": "sha256-160f3c57201c95cfca63549fb0bce0034c939e1658725accad5c9825647594fa"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.xvideos.com&sz=256",
     "apiVersion": 1,
-    "fileSize": 17051,
+    "fileSize": 16046,
     "status": 1,
     "language": "en",
     "authors": [
@@ -15595,7 +15676,8 @@
     "internalName": "XvideosGay",
     "jarUrl": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/XvideosGay.jar",
     "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/XvideosGay.cs3",
-    "name": "XvideosGay"
+    "name": "XvideosGay",
+    "fileHash": "sha256-461fdfe813ff9fe7a63f7ebb164c802a5fdcde4e318329f888aec4024e9dba49"
   },
   {
     "iconUrl": "https://amp.kazefuri.cloud/assets/favicon.webp",
@@ -15726,7 +15808,8 @@
       "Movie"
     ],
     "iconUrl": "https://tv.nodrakor22.sbs/wp-content/uploads/2025/01/22-2.png",
-    "apiVersion": 1
+    "apiVersion": 1,
+    "fileHash": "sha256-501ec016acaf6f0ca0014cc94768b33a77cc8df883da4750f2423897ab899a1e"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=gomov.bio&sz=%size%",
@@ -15748,7 +15831,8 @@
     "internalName": "Gomov",
     "description": "Includes: DutaMovie, Ngefilm, Nodrakorid, Multiplex, Pusatfilm",
     "url": "https://raw.githubusercontent.com/IntellQueue/testing/builds/Gomov.cs3",
-    "name": "Gomov"
+    "name": "Gomov",
+    "fileHash": "sha256-cbbe5940fc7d80fa15959f5c7cb7a034a9d01d9ca0b176d8fab723ff174e6689"
   },
   {
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Archivebate.cs3",
@@ -17462,7 +17546,8 @@
     "internalName": "AnimeLoversProvider",
     "description": "Anime Sub Indo",
     "url": "https://raw.githubusercontent.com/lesmanae/cloudstream-plugins/builds/AnimeLoversProvider.cs3",
-    "name": "AnimeLoversProvider"
+    "name": "AnimeLoversProvider",
+    "fileHash": "sha256-a8885eef321df97ea1f8e2c87c1e81236865f23b3b372549db9eba3b573b2287"
   },
   {
     "iconUrl": "https://p19-novel-sg.ibyteimg.com/origin/novel-static-sg/004ff2b9ffde0cb106ff58c2a961e5a8",
@@ -17481,7 +17566,8 @@
     "internalName": "MeloloProvider",
     "description": "Short Drama dari Melolo",
     "url": "https://raw.githubusercontent.com/lesmanae/cloudstream-plugins/builds/MeloloProvider.cs3",
-    "name": "MeloloProvider"
+    "name": "MeloloProvider",
+    "fileHash": "sha256-77ccbde2da0660594634594f51306a8e037b33a8803a1bf0687b2c9226d24f00"
   },
   {
     "name": "AnimeSail",
@@ -17501,7 +17587,8 @@
     "description": "AnimeSail Extension for Cloudstream",
     "status": 1,
     "fileSize": 14889,
-    "language": "id"
+    "language": "id",
+    "fileHash": "sha256-3df12b2e840d26e9fa7f83b01874d296d6c283dd4b5c85305c6b4d3af3695760"
   },
   {
     "name": "Bstation",
@@ -17521,7 +17608,8 @@
     "description": "Bstation Extension for Cloudstream",
     "status": 1,
     "fileSize": 42840,
-    "language": "id"
+    "language": "id",
+    "fileHash": "sha256-cda78f3a03606fde8f5c03ccae5174487ff616ce25b545101d6776b281505748"
   },
   {
     "iconUrl": "https://klikfilm.web.id/favicon.ico",
@@ -17541,14 +17629,15 @@
     "internalName": "KlikFilm",
     "description": "Nonton 29+ platform Drama Pendek China & Korea sub Indo gratis. BiliTV, DramaBox, Melolo, dan banyak lagi.",
     "url": "https://raw.githubusercontent.com/Makairamei/DRACIN/builds/KlikFilm.cs3",
-    "name": "KlikFilm"
+    "name": "KlikFilm",
+    "fileHash": "sha256-f2a01964b79df0aa1e6ab4bfd6325af3ddd3a3d342d404679922d91efaffce82"
   },
   {
     "iconUrl": "https://i.ibb.co.com/vCtZLCQf/LAYAR21.png",
-    "fileHash": "sha256-16309a17226e436f24b7d21cbd88e23e87590dbbec0d284901af56a286eb1e76",
+    "fileHash": "sha256-78f1988624f1d079ba3ee30f692a222ea3a43817036d96c8460128160c9465ca",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/noritoshikamou/Inferno",
-    "fileSize": 21190,
+    "fileSize": 19969,
     "status": 1,
     "language": "id",
     "authors": [
@@ -17584,7 +17673,8 @@
     "version": 182,
     "internalName": "Adicinemax21",
     "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adicinemax21.cs3",
-    "name": "Adicinemax21"
+    "name": "Adicinemax21",
+    "fileHash": "sha256-57e2940cb00e005272eb6d35487fe2dc3856d3b1bc66fb20d4584c2de25f5410"
   },
   {
     "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
@@ -17604,7 +17694,8 @@
     "version": 6,
     "internalName": "AdiDrakor",
     "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/AdiDrakor.cs3",
-    "name": "AdiDrakor"
+    "name": "AdiDrakor",
+    "fileHash": "sha256-c7cbaddb02f095c4617c1352718d0195d43c29a6f86541921035227cdcc9cd41"
   },
   {
     "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
@@ -17624,7 +17715,8 @@
     "version": 6,
     "internalName": "Adimoviebox",
     "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adimoviebox.cs3",
-    "name": "Adimoviebox"
+    "name": "Adimoviebox",
+    "fileHash": "sha256-4e4e4c9b06fb7a033c0ae983f78b7c5f0b7c225ba3e3cc2cf199482bfc55919e"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://drakorid.co&sz=%size%",
@@ -17775,7 +17867,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=ani.pm&sz=%size%",
     "language": "en",
-    "fileSize": 240415
+    "fileSize": 240415,
+    "fileHash": "sha256-a0b7cf1fd928efaa45b23e5a227cfa2a2b5edf1a9e36b11ef665787a3a4c8be3"
   },
   {
     "url": "https://raw.githubusercontent.com/Young12-think/Cloudstream/builds/Cgvindo.cs3",
