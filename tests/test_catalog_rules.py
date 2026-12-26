@@ -94,7 +94,7 @@ class WorkflowSyntaxTests(unittest.TestCase):
                     block.append(lines[index])
                     index += 1
                 self.assertLess(index, len(lines), "Python heredoc tidak ditutup")
-                source = textwrap.dedent("\\n".join(block))
+                source = textwrap.dedent("\n".join(block))
                 compile(source, f"audit-plugin-urls.yml:block-{checked + 1}", "exec")
                 checked += 1
             index += 1
