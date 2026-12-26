@@ -986,5 +986,5 @@ jobs:
           # Rebase generated output on any newer main commit before pushing.
           # This prevents a stale workflow checkout from losing a concurrent update.
           git fetch origin main
-          git rebase origin/main
+          git rebase -X ours origin/main
           git push origin HEAD:main
