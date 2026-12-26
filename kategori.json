@@ -4,7 +4,7 @@
   "categories": [
     {
       "name": "Anime & Donghua",
-      "urlCount": 328
+      "urlCount": 326
     },
     {
       "name": "Film & Serial",
@@ -12,7 +12,7 @@
     },
     {
       "name": "TV & Live",
-      "urlCount": 52
+      "urlCount": 51
     },
     {
       "name": "Dokumenter",
@@ -27,8 +27,8 @@
       "urlCount": 46
     }
   ],
-  "urlCount": 660,
-  "needsReviewCount": 46,
+  "urlCount": 657,
+  "needsReviewCount": 1,
   "items": [
     {
       "internalName": "AnichinProvider",
@@ -444,7 +444,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "DrakoridProvider",
@@ -754,7 +754,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "DonghuaFilm",
@@ -894,7 +894,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Film21",
@@ -1065,7 +1065,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "JuraganFilm",
@@ -2956,7 +2956,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "TwitchProvider",
@@ -2988,7 +2988,7 @@
       "unknownTvTypes": [
         "Other"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "MegaProvider",
@@ -3337,7 +3337,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Chikianimation",
@@ -3494,7 +3494,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Gotaku",
@@ -4038,7 +4038,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "StremioAddon",
@@ -4216,7 +4216,7 @@
       "unknownTvTypes": [
         "All"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "XDMovies",
@@ -4413,7 +4413,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "SimklProvider",
@@ -4460,7 +4460,7 @@
         "Others",
         "CustomMedia"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "StreamingCommunity",
@@ -4685,7 +4685,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "UAFlixProvider",
@@ -4865,7 +4865,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "BdixRoarZone",
@@ -4890,7 +4890,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "MoviPK",
@@ -4902,19 +4902,6 @@
       "originalTvTypes": [
         "Movie",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Streamed",
-      "name": "Streamed",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
-      "categories": [
-        "TV & Live"
-      ],
-      "originalTvTypes": [
-        "Live"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -5134,7 +5121,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "HDrezkaProvider",
@@ -5179,7 +5166,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "LivXowProvider",
@@ -5677,7 +5664,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "AnimeUnion",
@@ -5707,7 +5694,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "GuardaPlay",
@@ -5812,7 +5799,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Stremio",
@@ -5858,7 +5845,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "AllCalidadProvider",
@@ -7181,7 +7168,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "SmartTube",
@@ -7198,7 +7185,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "SimpMusic",
@@ -7434,7 +7421,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "HindiDrama",
@@ -7636,7 +7623,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "AvatarAirbender",
@@ -7651,7 +7638,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Castlevania",
@@ -7666,7 +7653,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Contra",
@@ -7681,7 +7668,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "DesertStrike",
@@ -7696,7 +7683,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Doom",
@@ -7711,7 +7698,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "FlappyBird",
@@ -7726,7 +7713,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Game2048",
@@ -7741,7 +7728,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "JackieChan",
@@ -7756,7 +7743,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "LittleMermaid",
@@ -7771,7 +7758,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "MedalOfHonor",
@@ -7786,7 +7773,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "MetalSlugAdvance",
@@ -7801,7 +7788,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "MinishCap",
@@ -7816,7 +7803,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "OnePiece",
@@ -7831,7 +7818,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Pokemon",
@@ -7846,7 +7833,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "PrinceOfPersia",
@@ -7861,7 +7848,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "SeriousSam",
@@ -7876,7 +7863,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "SuperMario",
@@ -7891,7 +7878,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "TekkenAdvance",
@@ -7906,7 +7893,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "TombRaider",
@@ -7921,7 +7908,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "Zelda",
@@ -7936,7 +7923,7 @@
       "unknownTvTypes": [
         "Others"
       ],
-      "needsReview": true
+      "needsReview": false
     },
     {
       "internalName": "BingeCloud",
@@ -8330,19 +8317,6 @@
       "needsReview": false
     },
     {
-      "internalName": "DonghuaWorld",
-      "name": "DonghuaWorld",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/DonghuaWorld.cs3",
-      "categories": [
-        "Anime & Donghua"
-      ],
-      "originalTvTypes": [
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "DongStream",
       "name": "DongStream",
       "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/DongStream.cs3",
@@ -8376,19 +8350,6 @@
       "internalName": "LuciferDonghuaProvider",
       "name": "LuciferDonghuaProvider",
       "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/LuciferDonghuaProvider.cs3",
-      "categories": [
-        "Anime & Donghua"
-      ],
-      "originalTvTypes": [
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "MisterDonghua",
-      "name": "MisterDonghua",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/MisterDonghua.cs3",
       "categories": [
         "Anime & Donghua"
       ],
