@@ -630,6 +630,81 @@ jobs:
                   json.dump(plugins, f, ensure_ascii=False, indent=2)
                   f.write("\n")
           
+          # Build a separate normalized category index for every catalog URL.
+          # Keep plugins.json tvTypes untouched: CloudStream consumes that schema.
+          CATEGORY_MAP = {
+              "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
+              "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
+              "tv series": "Film & Serial", "asiandrama": "Drama Asia",
+              "cartoon": "Kartun & Animasi", "cartoons": "Kartun & Animasi",
+              "live": "Live & Olahraga", "documentary": "Dokumenter", "music": "Musik",
+              "nsfw": "Dewasa", "others": "Lainnya", "other": "Lainnya",
+              "all": "Lainnya", "custommedia": "Lainnya",
+          }
+          CATEGORY_ORDER = [
+              "Anime & Donghua", "Film & Serial", "Drama Asia", "Kartun & Animasi",
+              "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"
+          ]
+          category_counts = {name: 0 for name in CATEGORY_ORDER}
+          category_index = []
+          category_review_count = 0
+          unknown_tv_types = set()
+          for item in plugins:
+              raw_types = item.get("tvTypes")
+              if isinstance(raw_types, list):
+                  original_types = [str(value).strip() for value in raw_types if str(value).strip()]
+              elif isinstance(raw_types, str):
+                  original_types = [value.strip() for value in re.split(r"[,;|]", raw_types) if value.strip()]
+              else:
+                  original_types = []
+              assigned = set()
+              unknown = []
+              for value in original_types:
+                  key = re.sub(r"\\s+", " ", value.casefold()).strip()
+                  compact = re.sub(r"[^a-z0-9]+", "", key)
+                  category = CATEGORY_MAP.get(key) or CATEGORY_MAP.get(compact)
+                  if category:
+                      assigned.add(category)
+                  elif compact == "torrent":
+                      # Torrent is a delivery method, not a content category.
+                      continue
+                  else:
+                      unknown.append(value)
+                      unknown_tv_types.add(value)
+              if unknown:
+                  assigned.add("Lainnya")
+              if not assigned:
+                  assigned.add("Lainnya")
+              categories = [name for name in CATEGORY_ORDER if name in assigned]
+              for name in categories:
+                  category_counts[name] += 1
+              needs_review = not original_types or bool(unknown)
+              if needs_review:
+                  category_review_count += 1
+              category_index.append({
+                  "internalName": item.get("internalName"),
+                  "name": item.get("name"),
+                  "url": item.get("url"),
+                  "categories": categories,
+                  "originalTvTypes": original_types,
+                  "unknownTvTypes": unknown,
+                  "needsReview": needs_review,
+              })
+          category_document = {
+              "schemaVersion": 1,
+              "description": "Indeks kategori konten terstandardisasi per URL. Sumber klasifikasi: tvTypes pada plugins.json; metadata asli tidak diubah.",
+              "categories": [{"name": name, "urlCount": category_counts[name]} for name in CATEGORY_ORDER],
+              "urlCount": len(category_index),
+              "needsReviewCount": category_review_count,
+              "items": category_index,
+          }
+          with open("kategori.json", "w", encoding="utf-8") as f:
+              json.dump(category_document, f, ensure_ascii=False, indent=2)
+              f.write("\\n")
+          category_summary = "; ".join(f"{name}={category_counts[name]}" for name in CATEGORY_ORDER if category_counts[name])
+          print(f"Kategori URL dibuat: {len(category_index)}; perlu tinjauan: {category_review_count}")
+          print("Distribusi kategori: " + category_summary)
+
           report = [
               "# Laporan kompatibilitas, metadata, manifest, dan provider",
               "",
@@ -640,6 +715,9 @@ jobs:
               f"- Perbaikan metadata/fakta paket: {repaired_count}",
               f"- Konflik provider yang perlu verifikasi: {collision_count}",
               f"- Duplikat binary identik dihapus: {len(remove_urls)}",
+              f"- URL dikategorikan: {len(category_index)}",
+              f"- URL perlu tinjauan kategori: {category_review_count}",
+              f"- Distribusi kategori URL: {category_summary}",
               "",
               "Catatan: ini adalah pemeriksaan kompatibilitas statis terhadap ZIP/manifest dan metadata. Ini bukan eksekusi plugin di aplikasi Android Cloudstream; pengujian runtime memerlukan emulator/perangkat Android dengan aplikasi Cloudstream.",
               "",
@@ -694,6 +772,9 @@ jobs:
                   ("Perbaikan metadata/fakta paket", "metadata_repairs"),
                   ("Konflik provider yang perlu verifikasi", "provider_conflicts"),
                   ("Duplikat binary identik dihapus", "identical_duplicates_removed"),
+                  ("URL dikategorikan", "categorized_urls"),
+                  ("URL perlu tinjauan kategori", "category_review"),
+                  ("Distribusi kategori URL", "category_distribution"),
               ):
                   match = re.search(r"^- " + re.escape(label) + r":\s*(?:\*\*)?([^*\r\n]+?)(?:\*\*)?\s*$", report, re.M)
                   if match:
@@ -730,6 +811,9 @@ jobs:
                   ("metadata_repairs", "Perbaikan metadata"),
                   ("provider_conflicts", "Konflik provider"),
                   ("identical_duplicates_removed", "Duplikat identik dibersihkan"),
+                  ("categorized_urls", "URL dikategorikan"),
+                  ("category_review", "URL perlu tinjauan kategori"),
+                  ("category_distribution", "Distribusi kategori"),
               ):
                   if key in metrics:
                       lines.append(f"- {label}: **{metrics[key]}**")
@@ -768,12 +852,12 @@ jobs:
         if: always()
         shell: bash
         run: |
-          if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt | grep -q .; then
+          if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt kategori.json | grep -q .; then
             echo "Tidak ada perubahan yang perlu di-commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json hapus.txt README.md sumber.txt
+          git add plugins.json hapus.txt README.md sumber.txt kategori.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           git push
