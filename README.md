@@ -81,15 +81,15 @@ Urutan kerja setiap eksekusi:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-26 07:20:59 WIB**
+- Terakhir dijalankan: **2026-12-26 07:31:07 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
-- Plugin aktif di katalog: **128**
+- Plugin aktif di katalog: **132**
 - Arsip plugin tidak aktif: **10**
 - Dipindahkan ke hapus.txt: **0**
 - Dipulihkan dari hapus.txt: **0**
-- Plugin baru dari sumber: **0**
-- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **0**
-- Daftar sumber gagal dibaca: **0**
+- Plugin baru dari sumber: **4**
+- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **53**
+- Daftar sumber gagal dibaca: **8**
 
 Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL harus unik; plugin baru dengan internalName yang sudah ada dilewati. Konflik internalName lama dilaporkan, bukan dihapus otomatis.
 
