@@ -1,206 +1,357 @@
-name: Audit Cloudstream plugin URLs
+name: Cloudstream Catalog Sync
 
 on:
+  schedule:
+    # 03:00 WIB (UTC+7) = 20:00 UTC pada hari sebelumnya.
+    - cron: "0 20 * * *"
   push:
     branches: [main]
     paths:
       - ".github/workflows/audit-plugin-urls.yml"
       - "plugins.json"
+      - "hapus.txt"
+      - "sumber.txt"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: cloudstream-plugin-url-audit
+  group: cloudstream-catalog-sync
   cancel-in-progress: false
 
 jobs:
-  audit:
+  sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Load latest cumulative removal archive
-        shell: bash
-        run: |
-          git fetch origin main
-          git checkout origin/main -- hapus.txt
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      - name: Audit plugin packages
-        id: audit
+      - name: Audit, restore, import sources, and update README
+        id: sync
         shell: bash
         run: |
           python3 <<'PY'
-          import json, os, time, urllib.request, urllib.error, zipfile, io, hashlib
-          from datetime import datetime, timezone
+          import concurrent.futures
+          import hashlib
+          import io
+          import json
+          import re
+          import time
+          import urllib.error
+          import urllib.request
+          import zipfile
+          from datetime import datetime, timezone, timedelta
 
-          path = "plugins.json"
-          with open(path, "r", encoding="utf-8") as f:
-              data = json.load(f)
-          if not isinstance(data, list):
-              raise SystemExit("plugins.json harus berupa array JSON")
+          USER_AGENT = "cloudstream-catalog-sync/1.0"
+          TIMEOUT = 25
+          MAX_BYTES = 25 * 1024 * 1024
+          WIB = timezone(timedelta(hours=7))
 
-          inactive = []
-          uncertain = []
-          active = []
-          mismatches = []
-          report = [
-              "# Hasil audit URL plugin Cloudstream",
-              "",
-              "Waktu UTC: " + datetime.now(timezone.utc).isoformat(),
-              "Jumlah entri diperiksa: " + str(len(data)),
-              "",
-              "| internalName | name | HTTP | Pemeriksaan paket | Kecocokan metadata | URL |",
-              "|---|---|---:|---|---|---|"
-          ]
+          def load_json(path, expected):
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      value = json.load(f)
+              except (OSError, json.JSONDecodeError) as exc:
+                  raise SystemExit(f"{path} hilang/rusak; proses dihentikan tanpa menimpa data: {exc}")
+              if not isinstance(value, expected):
+                  raise SystemExit(f"{path} harus berupa {expected.__name__}")
+              return value
 
-          def check_url(url):
+          def save_json(path, value):
+              with open(path, "w", encoding="utf-8") as f:
+                  json.dump(value, f, ensure_ascii=False, indent=2)
+                  f.write("\n")
+
+          def get_bytes(url):
+              req = urllib.request.Request(url, headers={
+                  "User-Agent": USER_AGENT,
+                  "Accept": "application/octet-stream,application/json,*/*"
+              })
+              with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+                  body = response.read(MAX_BYTES + 1)
+                  if len(body) > MAX_BYTES:
+                      raise ValueError("respons melebihi batas 25 MiB")
+                  return response.status, body, response.geturl()
+
+          def check_package(url):
+              if not isinstance(url, str) or not url.startswith("https://"):
+                  return {"state": "uncertain", "http": None, "detail": "URL kosong/tidak menggunakan HTTPS"}
               last = None
               for attempt in range(2):
-                  req = urllib.request.Request(
-                      url,
-                      headers={"User-Agent": "cloudstream-repository-url-audit/1.0",
-                               "Accept": "application/octet-stream,*/*"},
-                      method="GET"
-                  )
                   try:
-                      with urllib.request.urlopen(req, timeout=30) as response:
-                          status = response.status
-                          body = response.read(25 * 1024 * 1024 + 1)
-                          final_url = response.geturl()
-                          if len(body) > 25 * 1024 * 1024:
-                              return ("uncertain", status, "File melebihi batas audit 25 MiB", None, final_url)
-                          if status in (200, 206):
-                              try:
-                                  with zipfile.ZipFile(io.BytesIO(body)) as zf:
-                                      bad = zf.testzip()
-                                      if bad:
-                                          return ("uncertain", status, "ZIP rusak pada " + bad, None, final_url)
-                                      names = zf.namelist()
-                                      manifest_name = next((n for n in names if n.lower().endswith("manifest.json")), None)
-                                      manifest = None
-                                      if manifest_name:
-                                          manifest = json.loads(zf.read(manifest_name).decode("utf-8-sig"))
-                                      return ("active", status, "Paket ZIP valid", manifest, final_url)
-                              except (zipfile.BadZipFile, json.JSONDecodeError, UnicodeDecodeError):
-                                  return ("uncertain", status, "HTTP berhasil tetapi isi bukan paket ZIP/manifest yang valid", None, final_url)
-                          last = (status, "HTTP tidak menunjukkan unduhan sukses", None, final_url)
-                  except urllib.error.HTTPError as e:
-                      last = (e.code, str(e.reason), None, url)
-                      if e.code not in (404, 410):
+                      status, body, final_url = get_bytes(url)
+                      if status not in (200, 206):
+                          last = (status, f"HTTP {status}")
+                      else:
+                          try:
+                              with zipfile.ZipFile(io.BytesIO(body)) as zf:
+                                  bad = zf.testzip()
+                                  if bad:
+                                      return {"state": "uncertain", "http": status, "detail": f"ZIP rusak: {bad}"}
+                                  manifest_name = next((n for n in zf.namelist() if n.lower().endswith("manifest.json")), None)
+                                  manifest = None
+                                  if manifest_name:
+                                      manifest = json.loads(zf.read(manifest_name).decode("utf-8-sig"))
+                                  return {
+                                      "state": "active", "http": status, "detail": "ZIP valid",
+                                      "manifest": manifest, "final_url": final_url,
+                                      "sha256": hashlib.sha256(body).hexdigest()
+                                  }
+                          except (zipfile.BadZipFile, json.JSONDecodeError, UnicodeDecodeError):
+                              return {"state": "uncertain", "http": status, "detail": "Respons bukan ZIP/manifest valid"}
+                  except urllib.error.HTTPError as exc:
+                      last = (exc.code, str(exc.reason))
+                      if exc.code not in (404, 410):
                           break
-                  except Exception as e:
-                      last = (None, type(e).__name__ + ": " + str(e), None, url)
+                  except Exception as exc:
+                      last = (None, f"{type(exc).__name__}: {exc}")
                       break
                   if attempt == 0:
                       time.sleep(2)
               if last and last[0] in (404, 410):
-                  return ("inactive", last[0], last[1], None, last[3])
-              return ("uncertain", last[0] if last else None, last[1] if last else "Tidak ada respons", None, last[3] if last else url)
+                  return {"state": "inactive", "http": last[0], "detail": last[1]}
+              return {"state": "uncertain", "http": last[0] if last else None,
+                      "detail": last[1] if last else "Tidak ada respons"}
 
-          for i, item in enumerate(data, 1):
-              internal = str(item.get("internalName", ""))
-              name = str(item.get("name", ""))
-              url = str(item.get("url", ""))
-              if not url.startswith("https://"):
-                  result = ("uncertain", None, "URL kosong/tidak menggunakan HTTPS", None, url)
+          def parallel_check(items):
+              def one(item):
+                  return item, check_package(str(item.get("url", "")))
+              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+                  return list(pool.map(one, items))
+
+          plugins = load_json("plugins.json", list)
+          archive = load_json("hapus.txt", list)
+
+          # Fail-safe: katalog harus punya URL dan internalName yang unik sebelum diproses.
+          seen_urls, seen_names = set(), set()
+          for item in plugins:
+              if not isinstance(item, dict) or not item.get("url") or not item.get("internalName"):
+                  raise SystemExit("plugins.json memuat objek tanpa url/internalName; hentikan sinkronisasi.")
+              url = item["url"].strip()
+              name = item["internalName"].casefold()
+              if url in seen_urls:
+                  raise SystemExit(f"Duplikasi URL ditemukan di plugins.json: {url}")
+              if name in seen_names:
+                  raise SystemExit(f"Duplikasi internalName ditemukan di plugins.json: {item['internalName']}")
+              seen_urls.add(url)
+              seen_names.add(name)
+
+          archive_by_url = {}
+          for item in archive:
+              if isinstance(item, dict) and item.get("url"):
+                  archive_by_url[str(item["url"]).strip()] = item
+          archive = list(archive_by_url.values())
+
+          report = []
+          inactive_count = restored_count = imported_count = uncertain_count = 0
+
+          # 1. Audit semua paket katalog; hanya 404/410 terkonfirmasi yang diarsipkan.
+          current_results = parallel_check(plugins)
+          retained = []
+          for item, result in current_results:
+              if result["state"] == "inactive":
+                  archive_by_url[item["url"].strip()] = item
+                  inactive_count += 1
+                  report.append(f"- DIARSIPKAN {item.get('internalName')}: HTTP {result['http']}")
               else:
-                  result = check_url(url)
-              state, http, package, manifest, final_url = result
-              match = "tidak diperiksa"
-              if state == "active":
+                  retained.append(item)
+                  if result["state"] == "uncertain":
+                      uncertain_count += 1
+                      report.append(f"- TIDAK PASTI, dipertahankan {item.get('internalName')}: {result['detail']}")
+          plugins = retained
+
+          # 2. Periksa arsip kumulatif; paket ZIP yang kembali aktif dipulihkan.
+          active_urls = {str(x["url"]).strip() for x in plugins}
+          active_names = {str(x["internalName"]).casefold() for x in plugins}
+          archive_items = list(archive_by_url.values())
+          archive_results = parallel_check(archive_items)
+          remaining_archive = []
+          for item, result in archive_results:
+              url = str(item.get("url", "")).strip()
+              name = str(item.get("internalName", "")).casefold()
+              if result["state"] == "active" and url not in active_urls and name not in active_names:
+                  plugins.append(item)
+                  active_urls.add(url)
+                  active_names.add(name)
+                  restored_count += 1
+                  report.append(f"- DIPULIHKAN {item.get('internalName')}: paket kembali aktif")
+              else:
+                  remaining_archive.append(item)
+                  if result["state"] == "uncertain":
+                      uncertain_count += 1
+                      report.append(f"- ARSIP TIDAK PASTI, tetap dihapus {item.get('internalName')}: {result['detail']}")
+                  elif result["state"] == "active":
+                      report.append(f"- ARSIP AKTIF TIDAK DIPULIHKAN karena URL/nama sudah ada: {item.get('internalName')}")
+          archive = remaining_archive
+
+          # 3. Baca sumber.txt -> repo.json -> pluginLists -> plugins.json.
+          with open("sumber.txt", "r", encoding="utf-8") as f:
+              source_text = f.read()
+          repo_urls = list(dict.fromkeys(re.findall(r"https://raw\.githubusercontent\.com/[^\s<>\"]+?repo\.json", source_text)))
+          if not repo_urls:
+              raise SystemExit("Tidak ada URL repo.json yang dapat dibaca dari sumber.txt")
+
+          source_plugin_urls = []
+          for repo_url in repo_urls:
+              try:
+                  _, body, _ = get_bytes(repo_url)
+                  repo_data = json.loads(body.decode("utf-8-sig"))
+                  lists = repo_data.get("pluginLists", [])
+                  if not isinstance(lists, list):
+                      raise ValueError("pluginLists bukan array")
+                  source_plugin_urls.extend(x for x in lists if isinstance(x, str) and x.startswith("https://"))
+                  report.append(f"- SUMBER OK: {repo_data.get('name', repo_url)} ({len(lists)} daftar plugin)")
+              except Exception as exc:
+                  report.append(f"- SUMBER GAGAL, proses berlanjut untuk sumber lain: {repo_url} ({exc})")
+
+          if not source_plugin_urls:
+              raise SystemExit("Tidak ada pluginLists yang berhasil dibaca; hentikan agar katalog tidak dianggap tersinkron.")
+
+          candidates = []
+          source_list_errors = 0
+          for list_url in dict.fromkeys(source_plugin_urls):
+              try:
+                  _, body, _ = get_bytes(list_url)
+                  entries = json.loads(body.decode("utf-8-sig"))
+                  if not isinstance(entries, list):
+                      raise ValueError("daftar plugin bukan array")
+                  candidates.extend(x for x in entries if isinstance(x, dict) and x.get("status") == 1 and x.get("url"))
+              except Exception as exc:
+                  source_list_errors += 1
+                  report.append(f"- DAFTAR SUMBER GAGAL: {list_url} ({exc})")
+
+          # Sumber yang gagal dibaca dilaporkan; entri lain tetap diproses.
+          # Jangan masukkan URL/nama yang sudah aktif atau tercatat dalam arsip.
+          known_urls = active_urls | {str(x.get("url", "")).strip() for x in archive}
+          known_names = active_names | {str(x.get("internalName", "")).casefold() for x in archive}
+          new_candidates = []
+          seen_candidate_urls = set()
+          for item in candidates:
+              url = str(item.get("url", "")).strip()
+              name = str(item.get("internalName", "")).casefold()
+              if not url or not name or url in known_urls or url in seen_candidate_urls or name in known_names:
+                  continue
+              seen_candidate_urls.add(url)
+              new_candidates.append(item)
+
+          candidate_results = parallel_check(new_candidates)
+          for item, result in candidate_results:
+              if result["state"] == "active":
+                  manifest = result.get("manifest")
                   if isinstance(manifest, dict):
                       mi = str(manifest.get("internalName", ""))
                       mn = str(manifest.get("name", ""))
-                      checks = []
-                      if mi:
-                          checks.append(mi.casefold() == internal.casefold())
-                      if mn:
-                          checks.append(mn.casefold() == name.casefold())
-                      if checks:
-                          match = "cocok" if all(checks) else "TIDAK COCOK"
-                      else:
-                          match = "manifest tidak memuat name/internalName"
-                      if match == "TIDAK COCOK":
-                          mismatches.append((internal, name, url, mi, mn))
-                  else:
-                      match = "manifest tidak ditemukan"
-                  active.append(item)
-              elif state == "inactive":
-                  inactive.append((item, http, package, final_url))
+                      if mi and mi.casefold() != str(item.get("internalName", "")).casefold():
+                          report.append(f"- DITOLAK: manifest internalName tidak cocok untuk {item.get('internalName')} ({mi})")
+                          continue
+                      if mn and item.get("name") and mn.casefold() != str(item.get("name")).casefold():
+                          report.append(f"- DITOLAK: manifest name tidak cocok untuk {item.get('internalName')} ({mn})")
+                          continue
+                  plugins.append(item)
+                  known_urls.add(str(item["url"]).strip())
+                  known_names.add(str(item["internalName"]).casefold())
+                  imported_count += 1
+              elif result["state"] == "uncertain":
+                  uncertain_count += 1
+                  report.append(f"- SUMBER TIDAK PASTI, tidak ditambahkan: {item.get('internalName')} ({result['detail']})")
               else:
-                  uncertain.append((item, http, package, final_url))
-              report.append("| " + internal.replace("|","\\|") + " | " + name.replace("|","\\|") + " | " +
-                             str(http or "-") + " | " + package.replace("|","\\|") + " | " +
-                             match.replace("|","\\|") + " | " + url + " |")
+                  report.append(f"- SUMBER TIDAK AKTIF, tidak ditambahkan: {item.get('internalName')} (HTTP {result['http']})")
 
-          # Hanya 404/410 yang terkonfirmasi setelah percobaan ulang yang dikeluarkan.
-          if inactive:
-              dead_ids = {id(x[0]) for x in inactive}
-              remaining = [x for x in data if id(x) not in dead_ids]
-              with open(path, "w", encoding="utf-8") as f:
-                  json.dump(remaining, f, ensure_ascii=False, indent=2)
-                  f.write("\n")
+          # Pemeriksaan akhir katalog dan arsip: URL serta internalName tidak boleh ganda.
+          def assert_unique(items, label):
+              urls, names = set(), set()
+              for item in items:
+                  url = str(item.get("url", "")).strip()
+                  name = str(item.get("internalName", "")).casefold()
+                  if not url or not name:
+                      raise SystemExit(f"{label}: ada objek tanpa url/internalName")
+                  if url in urls:
+                      raise SystemExit(f"{label}: URL duplikat: {url}")
+                  if name in names:
+                      raise SystemExit(f"{label}: internalName duplikat: {name}")
+                  urls.add(url); names.add(name)
+          assert_unique(plugins, "plugins.json")
+          assert_unique(archive, "hapus.txt")
 
-          # hapus.txt adalah arsip kumulatif objek plugin lengkap yang pernah
-          # dipindahkan. Jangan kosongkan arsip saat audit berikutnya tidak menemukan
-          # URL mati baru.
-          # Fail closed: arsip adalah catatan historis; jangan pernah
-          # mengubah file hilang/rusak menjadi [] secara diam-diam.
-          try:
-              with open("hapus.txt", "r", encoding="utf-8") as f:
-                  removed_history = json.load(f)
-          except (FileNotFoundError, json.JSONDecodeError) as exc:
-              raise SystemExit("hapus.txt hilang atau JSON tidak valid; arsip tidak akan ditimpa") from exc
-          if not isinstance(removed_history, list):
-              raise SystemExit("hapus.txt harus berupa array JSON; arsip tidak akan ditimpa")
-          removed_by_url = {
-              str(entry.get("url", "")): entry
-              for entry in removed_history
-              if isinstance(entry, dict) and entry.get("url")
-          }
-          for entry, http, reason, final_url in inactive:
-              removed_by_url[str(entry.get("url", ""))] = entry
-          with open("hapus.txt", "w", encoding="utf-8") as f:
-              json.dump(list(removed_by_url.values()), f, ensure_ascii=False, indent=2)
-              # json.dump already writes valid JSON; avoid escaped newline suffix.
-          report += ["", "## Ringkasan",
-                     "- Paket aktif/terunduh dan ZIP valid: " + str(len(active)),
-                     "- URL 404/410 terkonfirmasi (dikeluarkan dari plugins.json): " + str(len(inactive)),
-                     "- Belum dapat dipastikan (dipertahankan): " + str(len(uncertain)),
-                     "- Ketidakcocokan metadata manifest: " + str(len(mismatches))]
-          with open("audit-report.md", "w", encoding="utf-8") as f:
-              f.write("\n".join(report) + "\n")
-          print("\n".join(report[-6:]))
-          print("Inactive:", len(inactive), "Uncertain:", len(uncertain), "Metadata mismatch:", len(mismatches))
+          save_json("plugins.json", plugins)
+          save_json("hapus.txt", archive)
+
+          now = datetime.now(timezone.utc)
+          now_wib = now.astimezone(WIB)
+          summary = [
+              "## Sinkronisasi otomatis",
+              "",
+              f"- Terakhir dijalankan: **{now_wib:%Y-%m-%d %H:%M:%S WIB}**",
+              "- Jadwal: setiap hari pukul **03.00 WIB**.",
+              f"- Plugin aktif di katalog: **{len(plugins)}**",
+              f"- Arsip plugin tidak aktif: **{len(archive)}**",
+              f"- Dipindahkan ke hapus.txt: **{inactive_count}**",
+              f"- Dipulihkan dari hapus.txt: **{restored_count}**",
+              f"- Plugin baru dari sumber: **{imported_count}**",
+              f"- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **{uncertain_count}**",
+              f"- Daftar sumber gagal dibaca: **{source_list_errors}**",
+              "",
+              "Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL dan internalName harus unik.",
+              "",
+              "Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.txt), dan [workflow](.github/workflows/audit-plugin-urls.yml).",
+          ]
+          readme_path = "README.md"
+          with open(readme_path, "r", encoding="utf-8") as f:
+              readme = f.read()
+          start = "<!-- AUTO-SYNC-STATUS:START -->"
+          end = "<!-- AUTO-SYNC-STATUS:END -->"
+          block = start + "\n" + "\n".join(summary) + "\n" + end
+          if start in readme and end in readme:
+              before, rest = readme.split(start, 1)
+              _, after = rest.split(end, 1)
+              readme = before + block + after
+          else:
+              readme = readme.rstrip() + "\n\n" + block + "\n"
+          with open(readme_path, "w", encoding="utf-8") as f:
+              f.write(readme)
+
+          audit = [
+              "# Laporan sinkronisasi katalog Cloudstream",
+              "",
+              f"Waktu: {now_wib:%Y-%m-%d %H:%M:%S WIB}",
+              f"- Katalog akhir: {len(plugins)}",
+              f"- Arsip akhir: {len(archive)}",
+              f"- Dipindahkan: {inactive_count}",
+              f"- Dipulihkan: {restored_count}",
+              f"- Ditambahkan dari sumber: {imported_count}",
+              f"- Hasil belum pasti: {uncertain_count}",
+              "",
+              "## Detail",
+              *(report or ["- Tidak ada perubahan atau anomali."]),
+          ]
+          with open("sync-report.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(audit) + "\n")
+          print("\n".join(audit))
           PY
 
-      - name: Upload audit report
+      - name: Upload sync report
         uses: actions/upload-artifact@v4
         with:
-          name: cloudstream-plugin-audit-report
-          path: audit-report.md
+          name: cloudstream-catalog-sync-report
+          path: sync-report.md
           if-no-files-found: error
 
-      - name: Commit verified inactive URL list
+      - name: Commit synchronized catalog and README
         shell: bash
         run: |
-          # Sinkronkan HEAD dengan main terbaru sebelum membuat commit.
-          # Output audit tetap berada di working tree dan akan di-stage sesudahnya.
-          git fetch origin main
-          git reset --soft origin/main
-
-          if ! git status --porcelain -- plugins.json hapus.txt | grep -q .; then
-            echo "Tidak ada perubahan pada katalog atau hapus.txt."
+          if ! git status --porcelain -- plugins.json hapus.txt README.md | grep -q .; then
+            echo "Tidak ada perubahan yang perlu di-commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json hapus.txt
-          git commit -m "chore: remove confirmed inactive plugin URLs"
+          git add plugins.json hapus.txt README.md
+          git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           git push
-
-# Workflow activated after initial installation.
