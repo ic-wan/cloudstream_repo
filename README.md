@@ -8,7 +8,9 @@ Katalog ekstensi Cloudstream yang mengumpulkan metadata dan tautan distribusi pl
 |---|---|
 | `plugins.json` | Daftar metadata plugin dan URL unduhan berkas ekstensi `.cs3`. |
 | `README.md` | Dokumentasi struktur, pemeliharaan, dan kebijakan audit repository. |
-| `hapus.txt` | Daftar URL/entri yang telah dikonfirmasi tidak aktif dan dikeluarkan dari katalog. Berkas ini dibuat saat hasil audit terverifikasi tersedia. |
+| `hapus.txt` | Arsip kumulatif metadata plugin yang URL unduhannya terkonfirmasi tidak aktif; plugin yang pulih akan dikembalikan ke katalog. |
+| `sumber.txt` | Daftar repository sumber (`repo.json`) yang dipindai untuk menemukan plugin baru. |
+| `.github/workflows/audit-plugin-urls.yml` | Otomatisasi audit, pemulihan, sinkronisasi sumber, dan pembaruan dokumentasi setiap hari pukul 03.00 WIB. |
 
 ## Struktur metadata plugin
 
@@ -61,3 +63,28 @@ Pada saat catatan ini dibuat, status HTTP seluruh URL unduhan `.cs3` belum terve
 ---
 
 Dokumentasi ini mengikuti kondisi repository yang telah diperiksa dan harus diperbarui setiap kali struktur atau kebijakan katalog berubah.
+
+
+## Sinkronisasi katalog otomatis
+
+GitHub Actions menjalankan sinkronisasi setiap hari pukul **03.00 WIB** (20.00 UTC). Workflow juga dapat dijalankan manual melalui tab Actions.
+
+Urutan kerja setiap eksekusi:
+
+1. Memeriksa seluruh URL pada `plugins.json`. Hanya HTTP 404/410 yang terkonfirmasi setelah percobaan ulang yang dipindahkan sebagai objek metadata lengkap ke `hapus.txt`.
+2. Memeriksa seluruh URL dalam `hapus.txt`. Paket yang kembali dapat diunduh dan ZIP-nya valid dipulihkan ke `plugins.json`, selama tidak menimbulkan duplikasi.
+3. Membaca setiap URL `repo.json` pada `sumber.txt`, mengikuti `pluginLists`, lalu menambahkan plugin baru yang berstatus aktif, lolos pemeriksaan ZIP, dan tidak tercatat di katalog maupun arsip.
+4. Memvalidasi keunikan URL dan `internalName`, memperbarui laporan status otomatis di README, lalu membuat commit jika ada perubahan.
+
+**Kebijakan aman:** HTTP 403, 429, timeout, kegagalan jaringan, respons tidak valid, dan hasil yang belum pasti tidak dianggap sebagai URL mati. Plugin yang belum dapat dipastikan dipertahankan atau tidak ditambahkan sampai lolos pemeriksaan. Duplikasi URL maupun `internalName` akan dicegah; jika katalog utama sudah mengandung duplikasi, workflow berhenti tanpa melakukan commit.
+
+<!-- AUTO-SYNC-STATUS:START -->
+## Sinkronisasi otomatis
+
+- Status: **menunggu eksekusi workflow pertama**.
+- Jadwal: setiap hari pukul **03.00 WIB**.
+- Katalog utama: `plugins.json`.
+- Arsip plugin tidak aktif: `hapus.txt`.
+- Daftar sumber: `sumber.txt`.
+
+<!-- AUTO-SYNC-STATUS:END -->
