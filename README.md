@@ -60,15 +60,15 @@ Alur kerja:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-26 12:27:19 WIB**
+- Terakhir dijalankan: **2026-12-27 06:32:56 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
-- Plugin aktif di katalog: **477**
-- Repo sumber baru ditemukan: **0**
+- Plugin aktif di katalog: **480**
+- Repo sumber baru ditemukan: **1**
 - Arsip plugin tidak aktif: **10**
 - Dipindahkan ke hapus.txt: **0**
 - Dipulihkan dari hapus.txt: **0**
-- Plugin baru dari sumber: **0**
-- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **2**
+- Plugin baru dari sumber: **3**
+- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **1**
 - Daftar sumber gagal dibaca: **12**
 
 Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL harus unik; plugin baru dengan internalName yang sudah ada dilewati. Konflik internalName lama dilaporkan, bukan dihapus otomatis.
@@ -79,24 +79,24 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2026-12-26 12:27:32 WIB**
+- Pemeriksaan terakhir: **2026-12-27 06:33:09 WIB**
 - Sinkronisasi katalog: **SUCCESS**
 - Quality gate: **SUCCESS — ADA TEMUAN**
 - Status keseluruhan: **PERLU PERHATIAN**
-- [Detail GitHub Actions run #51902755850](https://github.com/ic-wan/cloudstream_repo/actions/runs/51902755850)
+- [Detail GitHub Actions run #52025288560](https://github.com/ic-wan/cloudstream_repo/actions/runs/52025288560)
 - [Indeks kategori setiap URL](kategori.json)
 
 **Hasil pemeriksaan kualitas terakhir:**
-- Paket diperiksa: **477**
-- Lulus validasi statis: **475**
+- Paket diperiksa: **480**
+- Lulus validasi statis: **478**
 - Gagal validasi statis: **2**
-- Peringatan metadata: **100**
-- Perbaikan metadata: **0**
+- Peringatan metadata: **101**
+- Perbaikan metadata: **15**
 - Konflik provider: **5**
 - Duplikat identik dibersihkan: **0**
-- URL dikategorikan: **477**
+- URL dikategorikan: **480**
 - URL perlu tinjauan kategori: **3**
-- Distribusi kategori: **Movie=226; Series=227; Anime=237; Cartoon=24; Asian Drama=104; Livestream=30; Documentary=4; Torrent=6; Audio=6; Others=42**
+- Distribusi kategori: **Movie=227; Series=229; Anime=237; Cartoon=25; Asian Drama=105; Livestream=31; Documentary=4; Torrent=6; Audio=6; Others=42**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->

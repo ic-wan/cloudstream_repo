@@ -476,3 +476,6 @@
 490/NontonAnimeX/Anime/id
 491/CNCVerse/Movie,Series/id
 492/MappleProvider/Movie,Series/en
+493/Dutafilm/Movie,Series,Asian Drama/id
+494/ToonTales/Cartoon/en
+495/DaddyLive/Series,Livestream/en

@@ -363,3 +363,6 @@ https://raw.githubusercontent.com/yeliseyup/yeliseyup/master/repo.json
 
 GitHub discovery - youssefsouri90-art/animewitcher-cloudstream:
 https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/main/repo.json
+
+GitHub discovery - alkhan-de0s/lfcaze-tv:
+https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/master/repo.json

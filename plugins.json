@@ -2382,10 +2382,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
-    "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
+    "fileHash": "sha256-ffea6b3a3a56a9dec191ca070ebdcbe70733f2920a0e32bd97712581455dff8e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "fileSize": 39615,
+    "fileSize": 41481,
     "status": 1,
     "language": "id",
     "authors": [
@@ -4254,7 +4254,7 @@
       "Phisher98"
     ],
     "description": "Anime and Movies",
-    "fileSize": 232500,
+    "fileSize": 318409,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4264,7 +4264,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-2fccf33ecc36e1f4f8da3cc8e8e3fec494d3195cc01353cc165e45dde9a40f39"
+    "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
@@ -5522,7 +5522,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 745814,
+    "fileSize": 754167,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5531,7 +5531,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-4ce4bc64e233b57c67d8cbd7a5e3d6f341b45dccc4953101e5f2af88daf276e9"
+    "fileHash": "sha256-def5736050fe35afd1e568ceb0d5a001a7aa3f1e75e168b4f83bc431420883ee"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -5654,7 +5654,7 @@
       "raghav"
     ],
     "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
-    "fileSize": 102028,
+    "fileSize": 113647,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5666,7 +5666,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-97d38b409dad111f1afc2df805550e31a2292b406a0385a11201a11b6d621c2b"
+    "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
@@ -5678,7 +5678,7 @@
       "raghav"
     ],
     "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-    "fileSize": 157459,
+    "fileSize": 162834,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5688,7 +5688,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b489cdcfbd52a9fa0fcf440d3d44e3d3fdb38ccab9766f95b8118fb4e1b2e822"
+    "fileHash": "sha256-c79ef89d35aaf4bd27868d61969ddfffbceef90a2ef1040883baf2ba00483102"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NineAnime.cs3",
@@ -5743,7 +5743,7 @@
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 677993,
+    "fileSize": 681888,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5753,7 +5753,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324"
+    "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
@@ -5765,7 +5765,7 @@
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 666031,
+    "fileSize": 672921,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5775,7 +5775,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a"
+    "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TorrentsV1.cs3",
@@ -10188,5 +10188,68 @@
     "description": "Mapple (movies and series, all subtitle languages)",
     "url": "https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/builds/MappleProvider.cs3",
     "name": "MappleProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://vidhide.org&sz=%size%",
+    "fileHash": "sha256-af1759807000027ea2ce235f86a222325225428c75f1c68c985646d65627c6fb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 32749,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Dutafilm",
+    "description": "Film dan Series Subtitle Indonesia dari Dutafilm",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Dutafilm.cs3",
+    "name": "Dutafilm"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "ToonTales",
+    "internalName": "ToonTales",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "ToonTales",
+    "fileSize": 192134,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "iconUrl": "https://www.toontales.net/icon-512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86"
+  },
+  {
+    "iconUrl": "https://dlive.sx/assets/logos/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/alkhan-de0s/lfcaze-tv",
+    "fileSize": 26839,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Custom"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "DaddyLive",
+    "description": "DaddyLive (DLHD) 24/7 Live TV Channels & Sports",
+    "url": "https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/builds/DaddyLive.cs3",
+    "name": "DaddyLive",
+    "fileHash": "sha256-73de231a9d90f889aa9af9a338093d23def6228cb96907aab106a8a54563540d"
   }
 ]

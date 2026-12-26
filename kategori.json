@@ -4,11 +4,11 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 226
+      "urlCount": 227
     },
     {
       "name": "Series",
-      "urlCount": 227
+      "urlCount": 229
     },
     {
       "name": "Anime",
@@ -16,15 +16,15 @@
     },
     {
       "name": "Cartoon",
-      "urlCount": 24
+      "urlCount": 25
     },
     {
       "name": "Asian Drama",
-      "urlCount": 104
+      "urlCount": 105
     },
     {
       "name": "Livestream",
-      "urlCount": 30
+      "urlCount": 31
     },
     {
       "name": "Documentary",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 477,
+  "urlCount": 480,
   "needsReviewCount": 3,
   "items": [
     {
@@ -7348,6 +7348,51 @@
       ],
       "originalTvTypes": [
         "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "Dutafilm",
+      "name": "Dutafilm",
+      "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Dutafilm.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "AsianDrama"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "ToonTales",
+      "name": "ToonTales",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
+      "categories": [
+        "Cartoon"
+      ],
+      "originalTvTypes": [
+        "Cartoon"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "DaddyLive",
+      "name": "DaddyLive",
+      "url": "https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/builds/DaddyLive.cs3",
+      "categories": [
+        "Series",
+        "Livestream"
+      ],
+      "originalTvTypes": [
+        "Live",
         "TvSeries"
       ],
       "unknownTvTypes": [],
