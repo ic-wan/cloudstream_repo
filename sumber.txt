@@ -28,9 +28,6 @@ https://raw.githubusercontent.com/Cwemeh/cloudCX-V1/builds/repo.json
 GitHub discovery - etziv/zivstream-ext:
 https://raw.githubusercontent.com/etziv/zivstream-ext/master/repo.json
 
-GitHub discovery - ExtremeBoyGG/nonton-indo:
-https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/main/repo.json
-
 GitHub discovery - fiberhomex3/nonton-indo-mod:
 https://raw.githubusercontent.com/fiberhomex3/nonton-indo-mod/main/repo.json
 
