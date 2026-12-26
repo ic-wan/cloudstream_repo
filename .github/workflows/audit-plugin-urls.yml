@@ -916,6 +916,8 @@ jobs:
               categories, original, unknown, needs_review = normalize_tv_types(
                   plugin.get("tvTypes"), category_overrides.get(provider_url)
               )
+              for name in categories:
+                  counts[name] += 1
               review_count += int(needs_review)
               items.append({
                   "internalName": plugin.get("internalName"), "name": plugin.get("name"),
