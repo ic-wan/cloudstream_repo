@@ -129,8 +129,11 @@ jobs:
           plugins = load_json("plugins.json", list)
           archive = load_json("hapus.txt", list)
 
-          # Fail-safe: katalog harus punya URL dan internalName yang unik sebelum diproses.
+          # Fail-safe: setiap entri harus punya URL dan internalName.
+          # URL harus unik. Konflik internalName lama dilaporkan, bukan dihapus,
+          # karena bisa jadi provider berbeda dengan nama yang sama.
           seen_urls, seen_names = set(), set()
+          legacy_name_collisions = set()
           for item in plugins:
               if not isinstance(item, dict) or not item.get("url") or not item.get("internalName"):
                   raise SystemExit("plugins.json memuat objek tanpa url/internalName; hentikan sinkronisasi.")
@@ -139,7 +142,7 @@ jobs:
               if url in seen_urls:
                   raise SystemExit(f"Duplikasi URL ditemukan di plugins.json: {url}")
               if name in seen_names:
-                  raise SystemExit(f"Duplikasi internalName ditemukan di plugins.json: {item['internalName']}")
+                  legacy_name_collisions.add(name)
               seen_urls.add(url)
               seen_names.add(name)
 
