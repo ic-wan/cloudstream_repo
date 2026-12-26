@@ -84,15 +84,15 @@ jobs:
               if not isinstance(plugin, dict):
                   raise SystemExit("plugins.json berisi entri bukan objek")
               url = str(plugin.get("url", "")).strip()
-              language = str(plugin.get("language", "")).strip().lower()
-              if language not in ALLOWED_LANGUAGES:
-                  continue
               row = by_url.get(url)
               if row:
                   if plugin.get("name") != row["nama"]:
                       plugin["name"] = row["nama"]; updated += 1
                   if plugin.get("language") != row["language"]:
                       plugin["language"] = row["language"]; updated += 1
+              language = str(plugin.get("language", "")).strip().lower()
+              if language not in ALLOWED_LANGUAGES:
+                  continue
               retained.append(plugin)
           urls = [str(x.get("url", "")).strip() for x in retained]
           if len(urls) != len(set(urls)):
