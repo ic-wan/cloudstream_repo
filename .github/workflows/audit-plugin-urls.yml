@@ -755,6 +755,7 @@ jobs:
           PY
           
       - name: Upload sync report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: cloudstream-catalog-sync-report
@@ -764,6 +765,7 @@ jobs:
           if-no-files-found: warn
 
       - name: Commit synchronized catalog and README
+        if: always()
         shell: bash
         run: |
           if ! git status --porcelain -- plugins.json hapus.txt README.md sumber.txt | grep -q .; then
