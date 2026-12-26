@@ -55,6 +55,7 @@ jobs:
               "X-GitHub-Api-Version": "2022-11-28",
               "User-Agent": "cloudstream-indonesian-repo-discovery/1.0",
           }
+          RAW_HEADERS = {"User-Agent": "cloudstream-indonesian-repo-discovery/1.0"}
           KEYWORDS = ("indo", "indonesia")
           # Let GitHub's repository search filter README matches. Avoid serially
           # downloading multiple README filenames/branches for every candidate.
