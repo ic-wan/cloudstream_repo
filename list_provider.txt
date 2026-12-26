@@ -372,13 +372,7 @@
 371/Watch2Movies/Film & Serial/en
 372/Wcoflix/Anime & Donghua,Film & Serial/en
 373/YoTurkish/Film & Serial/en
-374/JavctNetProvider/Lainnya/en
-375/JAVCCMEProvider/Lainnya/en
-376/SEXTBNETProvider/Lainnya/en
 377/JustAMomentProvider/TV & Live,Lainnya/en
-378/JavsagaProvider/Lainnya/en
-379/JavGGProvider/Lainnya/en
-380/MissAVProvider/Lainnya/en
 381/TurkMS/Film & Serial/en
 382/Anime4i/Anime & Donghua/en
 383/AnimeCube/Anime & Donghua/en
@@ -447,20 +441,11 @@
 446/Nekokun/Anime & Donghua/id
 447/Subsplease/Anime & Donghua/en
 448/AnimeVerse/Anime & Donghua/en
-449/JavExtractors/Lainnya/en
 450/DonghuaLandProvider/Anime & Donghua,Film & Serial/en
-451/XHamsterTiktok/Film & Serial/en
 452/ShakzzVerse/Film & Serial/en
 453/Viu/Film & Serial/en
-454/DesiPorn/Film & Serial/en
-455/FullPorn/Film & Serial/en
-456/Jav/Film & Serial/en
-457/PornHD3x/Film & Serial/en
 458/Pvzija/Film & Serial/en
-459/ThePornBang/Film & Serial/en
-460/Watchporn/Film & Serial/en
 461/XmoviesForYou/Film & Serial/en
-462/xVideos/Film & Serial/en
 463/LightFlix/Film & Serial/en
 464/SevenReels/Film & Serial/en
 465/Velarium/Film & Serial/en

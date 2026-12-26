@@ -8,7 +8,7 @@
     },
     {
       "name": "Film & Serial",
-      "urlCount": 278
+      "urlCount": 270
     },
     {
       "name": "TV & Live",
@@ -24,10 +24,10 @@
     },
     {
       "name": "Lainnya",
-      "urlCount": 49
+      "urlCount": 42
     }
   ],
-  "urlCount": 492,
+  "urlCount": 477,
   "needsReviewCount": 3,
   "items": [
     {
@@ -5517,45 +5517,6 @@
       "needsReview": false
     },
     {
-      "internalName": "JavctNetProvider",
-      "name": "JavctNetProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavctNetProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JAVCCMEProvider",
-      "name": "JAVCCMEProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JAVCCMEProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SEXTBNETProvider",
-      "name": "SEXTBNETProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/SEXTBNETProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "JustAMomentProvider",
       "name": "JustAMomentProvider",
       "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JustAMomentProvider.cs3",
@@ -5566,45 +5527,6 @@
       "originalTvTypes": [
         "Others",
         "Live"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavsagaProvider",
-      "name": "JavsagaProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavsagaProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavGGProvider",
-      "name": "JavGGProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavGGProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "MissAVProvider",
-      "name": "MissAVProvider",
-      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/MissAVProvider.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -6581,19 +6503,6 @@
       "needsReview": false
     },
     {
-      "internalName": "JavExtractors",
-      "name": "JavExtractors",
-      "url": "https://raw.githubusercontent.com/NropVox/cloudstream-extensions-nropvox/builds/JavExtractors.cs3",
-      "categories": [
-        "Lainnya"
-      ],
-      "originalTvTypes": [
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "DonghuaLandProvider",
       "name": "DonghuaLandProvider",
       "url": "https://raw.githubusercontent.com/Pujan1306/AnilabRepo/builds/DonghuaLandProvider.cs3",
@@ -6604,19 +6513,6 @@
       "originalTvTypes": [
         "Anime",
         "AnimeMovie",
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XHamsterTiktok",
-      "name": "XHamsterTiktok",
-      "url": "https://raw.githubusercontent.com/punistek/PARS-CloudStream-Builds/builds/XHamsterTiktok.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
         "Movie"
       ],
       "unknownTvTypes": [],
@@ -6651,87 +6547,9 @@
       "needsReview": false
     },
     {
-      "internalName": "DesiPorn",
-      "name": "DesiPorn",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/DesiPorn.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FullPorn",
-      "name": "FullPorn",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/FullPorn.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Jav",
-      "name": "Jav",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Jav.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PornHD3x",
-      "name": "PornHD3x",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/PornHD3x.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Pvzija",
       "name": "Pvzija",
       "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Pvzija.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "ThePornBang",
-      "name": "ThePornBang",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/ThePornBang.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Watchporn",
-      "name": "Watchporn",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Watchporn.cs3",
       "categories": [
         "Film & Serial"
       ],
@@ -6750,19 +6568,6 @@
       ],
       "originalTvTypes": [
         "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "xVideos",
-      "name": "xVideos",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.cs3",
-      "categories": [
-        "Film & Serial"
-      ],
-      "originalTvTypes": [
-        "Movies"
       ],
       "unknownTvTypes": [],
       "needsReview": false
