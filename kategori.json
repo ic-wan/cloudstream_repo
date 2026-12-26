@@ -3,28 +3,44 @@
   "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.txt; tvTypes asli di plugins.json tetap dipertahankan.",
   "categories": [
     {
-      "name": "Anime & Donghua",
+      "name": "Movie",
+      "urlCount": 226
+    },
+    {
+      "name": "Series",
+      "urlCount": 227
+    },
+    {
+      "name": "Anime",
       "urlCount": 237
     },
     {
-      "name": "Film & Serial",
-      "urlCount": 270
+      "name": "Cartoon",
+      "urlCount": 24
     },
     {
-      "name": "TV & Live",
-      "urlCount": 30
+      "name": "Asian Drama",
+      "urlCount": 104
     },
     {
-      "name": "Dokumenter",
+      "name": "Livestream",
+      "urlCount": 29
+    },
+    {
+      "name": "Documentary",
       "urlCount": 4
     },
     {
-      "name": "Musik",
+      "name": "Torrent",
       "urlCount": 6
     },
     {
-      "name": "Lainnya",
-      "urlCount": 42
+      "name": "Audio",
+      "urlCount": 6
+    },
+    {
+      "name": "Others",
+      "urlCount": 43
     }
   ],
   "urlCount": 477,
@@ -35,8 +51,8 @@
       "name": "AnichinProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/AnichinProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Anime",
@@ -51,7 +67,7 @@
       "name": "AnimeSailProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/AnimeSailProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -66,8 +82,8 @@
       "name": "AnimexinProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/AnimexinProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -82,7 +98,7 @@
       "name": "DocumentaryArea",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/DocumentaryArea.cs3",
       "categories": [
-        "Dokumenter"
+        "Documentary"
       ],
       "originalTvTypes": [
         "Documentary"
@@ -95,8 +111,8 @@
       "name": "DonghubProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/DonghubProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Anime",
@@ -111,8 +127,10 @@
       "name": "DubbindoProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/DubbindoProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -128,7 +146,9 @@
       "name": "Filmlokal",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Filmlokal.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -143,7 +163,7 @@
       "name": "Footballia",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Footballia.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -156,7 +176,7 @@
       "name": "FullRaces",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/FullRaces.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -169,7 +189,7 @@
       "name": "IndoTV",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/IndoTV.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -182,8 +202,10 @@
       "name": "Indomax",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Indomax.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -199,7 +221,9 @@
       "name": "Kawanfilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Kawanfilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -214,7 +238,9 @@
       "name": "KlikXXi",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/KlikXXi.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -229,7 +255,9 @@
       "name": "LayarWarna",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarWarna.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -244,7 +272,9 @@
       "name": "MidasXXi",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/MidasXXi.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -259,7 +289,9 @@
       "name": "Ngefilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Ngefilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -274,7 +306,7 @@
       "name": "OtakudesuProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/OtakudesuProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -289,7 +321,7 @@
       "name": "SamehadakuProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/SamehadakuProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -304,7 +336,9 @@
       "name": "Sarangfilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Sarangfilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -319,7 +353,9 @@
       "name": "Savefilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Savefilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -334,7 +370,8 @@
       "name": "WGFilm21",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/WGFilm21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -348,7 +385,7 @@
       "name": "AnizoneProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnizoneProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -361,8 +398,8 @@
       "name": "AnimeIndo",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeIndo.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -378,8 +415,9 @@
       "name": "BilibiliProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/BilibiliProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -394,7 +432,7 @@
       "name": "KissKH",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KissKH.cs3",
       "categories": [
-        "Film & Serial"
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -407,7 +445,9 @@
       "name": "LayarAsiaProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarAsiaProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -422,7 +462,8 @@
       "name": "MovieBoxProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/MovieBoxProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -436,7 +477,7 @@
       "name": "YouTube",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/YouTube.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -449,7 +490,9 @@
       "name": "DrakoridProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DrakoridProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -464,7 +507,8 @@
       "name": "4KHDHub",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/4KHDHub.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -478,7 +522,7 @@
       "name": "Alqanime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Alqanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -493,8 +537,8 @@
       "name": "AnichinMoe",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnichinMoe.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -509,7 +553,7 @@
       "name": "Animasu",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animasu.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -524,8 +568,8 @@
       "name": "AnimeBagus",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeBagus.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -541,7 +585,7 @@
       "name": "AnimeChina",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeChina.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -556,7 +600,7 @@
       "name": "AnimeisMe",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeisMe.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -571,7 +615,7 @@
       "name": "Animekhor",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animekhor.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -585,7 +629,7 @@
       "name": "AnimeMovies",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimeMovies.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -600,7 +644,7 @@
       "name": "AnimePlay",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnimePlay.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -615,8 +659,8 @@
       "name": "Animesalt",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animesalt.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -631,7 +675,7 @@
       "name": "Anineko",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Anineko.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -646,7 +690,7 @@
       "name": "AnixCafeProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnixCafeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -661,7 +705,7 @@
       "name": "AnoboyProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnoboyProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -676,7 +720,7 @@
       "name": "Astronime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Astronime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -691,7 +735,8 @@
       "name": "AyoNonton",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AyoNonton.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -705,8 +750,9 @@
       "name": "Cinefreak",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Cinefreak.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -721,7 +767,9 @@
       "name": "Cinemax21Provider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Cinemax21Provider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -736,7 +784,7 @@
       "name": "DonghuaFilm",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DonghuaFilm.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -751,7 +799,7 @@
       "name": "DonghuaID",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DonghuaID.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -766,7 +814,7 @@
       "name": "Donghuastream",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Donghuastream.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -780,8 +828,8 @@
       "name": "Donghub",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Donghub.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -796,7 +844,9 @@
       "name": "DracinSI",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DracinSI.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -811,8 +861,10 @@
       "name": "Drakor",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Drakor.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -828,7 +880,9 @@
       "name": "DuniaFilm21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DuniaFilm21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -843,8 +897,10 @@
       "name": "Dutamovie",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Dutamovie.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -861,7 +917,7 @@
       "name": "Extractors",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Extractors.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -874,7 +930,9 @@
       "name": "Film21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Film21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -889,7 +947,7 @@
       "name": "FilmAnine",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FilmAnine.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -904,7 +962,9 @@
       "name": "Filmkita",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Filmkita.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -919,7 +979,8 @@
       "name": "FilmLokal",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FilmLokal.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -933,8 +994,9 @@
       "name": "FreeReels",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FreeReels.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -949,7 +1011,7 @@
       "name": "Gomunime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Gomunime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -964,7 +1026,8 @@
       "name": "Goojara",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Goojara.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -978,7 +1041,9 @@
       "name": "GudangFilm",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/GudangFilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -993,7 +1058,7 @@
       "name": "HidoriStreamProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/HidoriStreamProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1008,8 +1073,10 @@
       "name": "IdlixProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/IdlixProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1025,8 +1092,10 @@
       "name": "JuraganFilm",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/JuraganFilm.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1042,7 +1111,7 @@
       "name": "KazefuriProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KazefuriProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1057,7 +1126,7 @@
       "name": "KikoNime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KikoNime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1072,7 +1141,9 @@
       "name": "Kissasian",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Kissasian.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1087,7 +1158,8 @@
       "name": "Klikxxi",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Klikxxi.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1101,7 +1173,7 @@
       "name": "KuramanimeProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KuramanimeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1116,7 +1188,7 @@
       "name": "KuronimeProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KuronimeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1131,7 +1203,9 @@
       "name": "LayarKacaProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarKacaProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1146,7 +1220,7 @@
       "name": "LayarWarna21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarWarna21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -1159,7 +1233,7 @@
       "name": "Maonime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Maonime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1174,7 +1248,9 @@
       "name": "MovieOn21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/MovieOn21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1189,7 +1265,9 @@
       "name": "NgeFilm21Provider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NgeFilm21Provider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1204,7 +1282,7 @@
       "name": "NimeIndo",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NimeIndo.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1219,7 +1297,9 @@
       "name": "Nomat",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Nomat.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1234,7 +1314,8 @@
       "name": "Nonton01",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Nonton01.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1248,7 +1329,7 @@
       "name": "NontonAnimeIDProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NontonAnimeIDProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1263,7 +1344,9 @@
       "name": "NontonDrakor",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NontonDrakor.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1278,7 +1361,9 @@
       "name": "Oppadrama",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Oppadrama.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1293,7 +1378,8 @@
       "name": "PencuriMovieProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/PencuriMovieProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1307,7 +1393,8 @@
       "name": "Pmsm",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Pmsm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1321,7 +1408,7 @@
       "name": "ReynimeProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ReynimeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1336,7 +1423,7 @@
       "name": "SaikoNime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SaikoNime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1351,7 +1438,7 @@
       "name": "Samehadaku",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Samehadaku.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1366,7 +1453,8 @@
       "name": "SarangFilm21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SarangFilm21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1380,7 +1468,9 @@
       "name": "SaveFilm21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SaveFilm21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1395,8 +1485,10 @@
       "name": "SontolFilmProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SontolFilmProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1412,8 +1504,10 @@
       "name": "SoraStream",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SoraStream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1429,8 +1523,11 @@
       "name": "StreamPlay",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/StreamPlay.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1448,7 +1545,8 @@
       "name": "Terbit21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Terbit21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1462,8 +1560,8 @@
       "name": "ToonHub",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ToonHub.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1478,8 +1576,8 @@
       "name": "Toonstream",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Toonstream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1494,7 +1592,7 @@
       "name": "YLNime",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/YLNime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1509,7 +1607,7 @@
       "name": "ZoronimeProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ZoronimeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1524,8 +1622,10 @@
       "name": "Moviebox",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/master/Provider/Moviebox.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1541,7 +1641,7 @@
       "name": "Anichin",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Anichin.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1555,7 +1655,8 @@
       "name": "ArrowTV",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/ArrowTV.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1569,7 +1670,8 @@
       "name": "BlurayUFR",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/BlurayUFR.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1583,7 +1685,7 @@
       "name": "CA3D",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/CA3D.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1597,8 +1699,9 @@
       "name": "GfyMultimedx",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/GfyMultimedx.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1613,7 +1716,8 @@
       "name": "Idlix",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Idlix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1627,7 +1731,7 @@
       "name": "Kuramanime",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Kuramanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1642,7 +1746,7 @@
       "name": "Kuronime",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Kuronime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1657,7 +1761,9 @@
       "name": "LayarAsia",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LayarAsia.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1672,7 +1778,8 @@
       "name": "LK21",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LK21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1686,8 +1793,9 @@
       "name": "MovieBox",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1702,7 +1810,7 @@
       "name": "Nimegami",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Nimegami.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1717,7 +1825,7 @@
       "name": "Oploverz",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Oploverz.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1732,7 +1840,7 @@
       "name": "Otakudesu",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Otakudesu.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1747,7 +1855,8 @@
       "name": "Pahe",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Pahe.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1761,7 +1870,8 @@
       "name": "PusatFilm",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/PusatFilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1775,7 +1885,8 @@
       "name": "Rebahin",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Rebahin.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1789,7 +1900,7 @@
       "name": "Sokuja",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Sokuja.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1804,7 +1915,8 @@
       "name": "TokusatsuIndo",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/TokusatsuIndo.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1818,7 +1930,7 @@
       "name": "YunshanID",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/YunshanID.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1832,7 +1944,8 @@
       "name": "LayarKaca",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarKaca.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1846,7 +1959,8 @@
       "name": "Pencurimovie",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pencurimovie.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1860,7 +1974,8 @@
       "name": "Pusatmovie",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Pusatmovie.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1874,8 +1989,10 @@
       "name": "Dubbindo",
       "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/Dubbindo.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1891,7 +2008,8 @@
       "name": "Funmovieslix",
       "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/Funmovieslix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1905,7 +2023,7 @@
       "name": "Animexin",
       "url": "https://raw.githubusercontent.com/Mochizhouuu/MochiExt/builds/Animexin.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1919,8 +2037,9 @@
       "name": "TMDBIndo",
       "url": "https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/releases/download/v29/TMDBIndo.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1935,7 +2054,7 @@
       "name": "SokujaProvider",
       "url": "https://raw.githubusercontent.com/arranoust/MiraiExt-CloudStream/builds/SokujaProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -1948,8 +2067,8 @@
       "name": "ProviderAnichin",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnichin.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1964,7 +2083,7 @@
       "name": "ProviderAnimasu",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnimasu.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1979,8 +2098,8 @@
       "name": "ProviderAnimexin",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderAnimexin.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -1995,8 +2114,8 @@
       "name": "ProviderDonghive",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDonghive.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2011,7 +2130,7 @@
       "name": "ProviderDonghuastream",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDonghuastream.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -2024,8 +2143,10 @@
       "name": "ProviderDutamovie21",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDutamovie21.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2041,7 +2162,9 @@
       "name": "ProviderIndoDrama21",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderIndoDrama21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2056,7 +2179,9 @@
       "name": "ProviderLayarKaca21",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderLayarKaca21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2071,7 +2196,7 @@
       "name": "ProviderSamehadaku",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderSamehadaku.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2086,7 +2211,7 @@
       "name": "Dongziv",
       "url": "https://raw.githubusercontent.com/etziv/zivstream-ext/builds/Dongziv.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2101,7 +2226,7 @@
       "name": "AlqanimeProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AlqanimeProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2116,7 +2241,7 @@
       "name": "AnimasuProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimasuProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2131,7 +2256,7 @@
       "name": "AnimeinProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimeinProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2146,7 +2271,7 @@
       "name": "NimegamiProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/NimegamiProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2161,8 +2286,8 @@
       "name": "WinbuProvider",
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/WinbuProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2178,7 +2303,7 @@
       "name": "AnimeSail",
       "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/AnimeSail.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2193,7 +2318,7 @@
       "name": "OploverzProvider",
       "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/OploverzProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2208,7 +2333,7 @@
       "name": "Anoboy",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anoboy.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2223,7 +2348,7 @@
       "name": "Budi",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Budi.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -2236,7 +2361,8 @@
       "name": "DramaQu",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/DramaQu.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2250,7 +2376,7 @@
       "name": "Layaranime",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Layaranime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2265,7 +2391,7 @@
       "name": "NontonAnimeID",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2280,7 +2406,8 @@
       "name": "NontonDrama",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2294,7 +2421,7 @@
       "name": "AuraTail",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AuraTail.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2309,7 +2436,8 @@
       "name": "AutoEmbedProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AutoEmbedProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2323,7 +2451,7 @@
       "name": "Azmovies",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Azmovies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -2336,7 +2464,7 @@
       "name": "BstationProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/BstationProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2350,7 +2478,8 @@
       "name": "CinemacityProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/CinemacityProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2364,7 +2493,8 @@
       "name": "Dramabox",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Dramabox.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2378,7 +2508,9 @@
       "name": "DramaIdProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/DramaIdProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2393,7 +2525,9 @@
       "name": "FilmApik",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FilmApik.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2408,7 +2542,9 @@
       "name": "Fufafilm",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Fufafilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2423,7 +2559,7 @@
       "name": "GojodesuProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/GojodesuProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2438,7 +2574,7 @@
       "name": "Hidoristream",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Hidoristream.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2453,7 +2589,9 @@
       "name": "IndoDrama21",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/IndoDrama21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2468,8 +2606,10 @@
       "name": "KisskhProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KisskhProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2485,8 +2625,10 @@
       "name": "KitanontonProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KitanontonProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2502,7 +2644,8 @@
       "name": "Melolo",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melolo.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2516,7 +2659,9 @@
       "name": "Melongmovie",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melongmovie.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2531,7 +2676,7 @@
       "name": "NekokunProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/NekokunProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2546,7 +2691,8 @@
       "name": "OneTouchTV",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/OneTouchTV.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2560,7 +2706,9 @@
       "name": "Pusatfilm21Provider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pusatfilm21Provider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2575,8 +2723,10 @@
       "name": "Sflix",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Sflix.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2592,7 +2742,9 @@
       "name": "SobatKeren21",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/SobatKeren21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2607,7 +2759,7 @@
       "name": "TenseiProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TenseiProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2622,7 +2774,7 @@
       "name": "TVTokusatsuIndo",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TVTokusatsuIndo.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2636,7 +2788,7 @@
       "name": "WatchWrestling",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/WatchWrestling.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -2649,8 +2801,9 @@
       "name": "Winbu",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Winbu.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2665,7 +2818,9 @@
       "name": "XSMovies",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/XSMovies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2680,7 +2835,8 @@
       "name": "YflixProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/YflixProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2694,7 +2850,7 @@
       "name": "IndonesiaTv",
       "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/IndonesiaTV/IndonesiaTV.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -2707,7 +2863,9 @@
       "name": "Nontonfilm",
       "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2722,7 +2880,8 @@
       "name": "DrakorAsia",
       "url": "https://github.com/vvian1998/cs-indo/raw/builds/DrakorAsia.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2736,8 +2895,9 @@
       "name": "IndoProvider",
       "url": "https://raw.githubusercontent.com/ahmadbhaqi/IndoChannel/builds/IndoProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2752,7 +2912,8 @@
       "name": "NGEFILM21",
       "url": "https://raw.githubusercontent.com/asop-linu/csrepo/builds/NGEFILM21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2766,7 +2927,7 @@
       "name": "IndonesianIPTVProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/IPTV-extension/builds/IndonesianIPTVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -2779,7 +2940,7 @@
       "name": "AnimekuProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/AnimekuProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2794,7 +2955,9 @@
       "name": "DrachinProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/DrachinProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2809,7 +2972,8 @@
       "name": "KlikxxiProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/KlikxxiProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2823,7 +2987,9 @@
       "name": "MoviePedia21Provider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/MoviePedia21Provider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2838,7 +3004,9 @@
       "name": "OneTouchTVProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/OneTouchTVProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2853,8 +3021,11 @@
       "name": "TorraStreamProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/TorraStreamProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama",
+        "Torrent"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2871,7 +3042,7 @@
       "name": "AniHex",
       "url": "https://raw.githubusercontent.com/hadyandh/StreamId/builds/AniHex.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2886,7 +3057,7 @@
       "name": "MyNimeku",
       "url": "https://raw.githubusercontent.com/hadyandh/StreamId/builds/MyNimeku.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2901,7 +3072,7 @@
       "name": "MegaProvider",
       "url": "https://raw.githubusercontent.com/self-similarity/MegaRepo/builds/MegaProvider.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [],
       "unknownTvTypes": [],
@@ -2912,7 +3083,7 @@
       "name": "Anichi",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2927,7 +3098,7 @@
       "name": "Anikage",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2942,7 +3113,7 @@
       "name": "AniKoto",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniKoto.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -2956,7 +3127,7 @@
       "name": "Anilight",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2971,8 +3142,8 @@
       "name": "Animenosub",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -2987,7 +3158,7 @@
       "name": "AnimePahe",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -3002,8 +3173,9 @@
       "name": "AnimeSubs",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3020,7 +3192,7 @@
       "name": "AniPm",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3035,7 +3207,7 @@
       "name": "AniSnatch",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3050,7 +3222,7 @@
       "name": "Anizone",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -3063,7 +3235,8 @@
       "name": "Cinemacity",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3077,7 +3250,8 @@
       "name": "FourKHDHub",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3091,7 +3265,7 @@
       "name": "GoldenAudiobooks",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -3104,7 +3278,7 @@
       "name": "Gotaku",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3119,7 +3293,7 @@
       "name": "HiAnime",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3133,8 +3307,10 @@
       "name": "Jellyfin",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3150,7 +3326,7 @@
       "name": "Kickassanime",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -3165,8 +3341,10 @@
       "name": "Moviesmod",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3182,7 +3360,7 @@
       "name": "OnePace",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -3195,7 +3373,7 @@
       "name": "PublicSportsIPTV",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3208,7 +3386,7 @@
       "name": "QuickIPTV",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3221,7 +3399,7 @@
       "name": "Reanime",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -3236,8 +3414,10 @@
       "name": "ShowBox",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3253,7 +3433,9 @@
       "name": "StremioAddon",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Torrent"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3268,7 +3450,8 @@
       "name": "StremioX",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3282,8 +3465,11 @@
       "name": "SuperStream",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3301,8 +3487,11 @@
       "name": "TorraStream",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama",
+        "Torrent"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3319,7 +3508,8 @@
       "name": "UHDmoviesProvider",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3333,7 +3523,7 @@
       "name": "WatchParty",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "All"
@@ -3346,8 +3536,11 @@
       "name": "XDMovies",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3365,7 +3558,8 @@
       "name": "YTS",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Torrent"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3379,8 +3573,11 @@
       "name": "CineStream",
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama",
+        "Torrent"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3397,7 +3594,7 @@
       "name": "Arte",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/Arte.cs3",
       "categories": [
-        "Dokumenter"
+        "Documentary"
       ],
       "originalTvTypes": [
         "Documentary"
@@ -3410,7 +3607,7 @@
       "name": "Nebula",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/Nebula.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -3423,9 +3620,11 @@
       "name": "SimklProvider",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/SimklProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial",
-        "Dokumenter"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon",
+        "Documentary"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -3444,7 +3643,8 @@
       "name": "MoviPK",
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3458,7 +3658,7 @@
       "name": "AnimeSuge",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AnimeSuge.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3473,7 +3673,7 @@
       "name": "ClownIPTVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/ClownIPTVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3486,7 +3686,7 @@
       "name": "DaddyLiveProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DaddyLiveProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3499,7 +3699,7 @@
       "name": "EasyPlayProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EasyPlayProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3512,7 +3712,7 @@
       "name": "GoldenAudiobook",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GoldenAudiobook.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -3525,7 +3725,7 @@
       "name": "LibriVoxAudiobook",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/LibriVoxAudiobook.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -3538,7 +3738,7 @@
       "name": "M3UPlaylistPlayerProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/M3UPlaylistPlayerProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3551,7 +3751,7 @@
       "name": "NTVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/NTVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3564,7 +3764,7 @@
       "name": "PPVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PPVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3577,7 +3777,8 @@
       "name": "SonyLIVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SonyLIVProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3591,7 +3792,8 @@
       "name": "Watch32",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Watch32.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3605,7 +3807,7 @@
       "name": "SkillShareProvider",
       "url": "https://raw.githubusercontent.com/techtanic/SkillShare-Repo/builds/SkillShareProvider.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -3618,7 +3820,8 @@
       "name": "AreaDocumentalProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AreaDocumentalProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3632,7 +3835,7 @@
       "name": "SportsBiteProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SportsBiteProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3645,7 +3848,8 @@
       "name": "DiviCast",
       "url": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/builds/DiviCast.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3659,7 +3863,7 @@
       "name": "LibraryOfLadev",
       "url": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/builds/LibraryOfLadev.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -3672,7 +3876,7 @@
       "name": "AniChan",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3686,7 +3890,7 @@
       "name": "Anidap",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anidap.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3701,7 +3905,7 @@
       "name": "AniHosts",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3716,7 +3920,7 @@
       "name": "AniKotoAnime",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniKotoAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3731,8 +3935,8 @@
       "name": "AnimeInWeb",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeInWeb.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3748,7 +3952,7 @@
       "name": "AnimeStream",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeStream.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3762,7 +3966,7 @@
       "name": "AniSuge",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniSuge.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3777,7 +3981,7 @@
       "name": "AniWaves",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniWaves.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3792,7 +3996,7 @@
       "name": "Anv",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anv.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3807,8 +4011,9 @@
       "name": "Cno",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3824,7 +4029,7 @@
       "name": "DamiTVProvider",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3837,7 +4042,8 @@
       "name": "JustPlay",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3851,8 +4057,9 @@
       "name": "Kdesa",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3867,7 +4074,7 @@
       "name": "LIVETVProvider",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -3880,8 +4087,9 @@
       "name": "Movy",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3897,8 +4105,9 @@
       "name": "Multimovies",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Multimovies.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3913,8 +4122,10 @@
       "name": "Nepu",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Nepu.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3931,8 +4142,9 @@
       "name": "NetNaija",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3949,8 +4161,9 @@
       "name": "NetNaija-box",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
       "categories": [
-        "Film & Serial",
-        "TV & Live"
+        "Movie",
+        "Series",
+        "Livestream"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3965,7 +4178,7 @@
       "name": "NineAnime",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NineAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -3980,7 +4193,8 @@
       "name": "Play4u",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3994,7 +4208,7 @@
       "name": "RaghavAnime",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4009,7 +4223,7 @@
       "name": "RaghavAnimeKitsu",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4024,8 +4238,10 @@
       "name": "TorrentsV1",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TorrentsV1.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Torrent"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4043,7 +4259,7 @@
       "name": "TwoDHive",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TwoDHive.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4058,7 +4274,7 @@
       "name": "Xanime",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Xanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4073,7 +4289,7 @@
       "name": "All4U Rate",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Rate-v16.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -4086,7 +4302,8 @@
       "name": "NoirX",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4100,7 +4317,8 @@
       "name": "AllOtt",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4114,7 +4332,8 @@
       "name": "M3U Player",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/M3UPlayer-v35.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4128,8 +4347,8 @@
       "name": "Comix",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v15.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Lainnya"
+        "Anime",
+        "Others"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4143,8 +4362,8 @@
       "name": "SmartTube",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/SmartTube-v13.cs3",
       "categories": [
-        "Film & Serial",
-        "Lainnya"
+        "Movie",
+        "Others"
       ],
       "originalTvTypes": [
         "Others",
@@ -4158,7 +4377,7 @@
       "name": "SimpMusic",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/SimpMusic-v10.cs3",
       "categories": [
-        "Musik"
+        "Audio"
       ],
       "originalTvTypes": [
         "Music"
@@ -4171,7 +4390,8 @@
       "name": "1Waves",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OneWaves-v3.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4185,7 +4405,9 @@
       "name": "HindiDrama",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v10.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4200,7 +4422,8 @@
       "name": "NextGenTV",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NextGenTV-v12.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4214,8 +4437,9 @@
       "name": "AllTV4U",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
       "categories": [
-        "Film & Serial",
-        "TV & Live"
+        "Movie",
+        "Series",
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live",
@@ -4230,7 +4454,7 @@
       "name": "BB Live",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -4243,7 +4467,7 @@
       "name": "AnimeVillage",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v8.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4257,7 +4481,7 @@
       "name": "Animetsu",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v3.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4271,7 +4495,7 @@
       "name": "WatchAnimeWorld",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/WatchAnimeWorld-v7.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4285,7 +4509,7 @@
       "name": "QuickPlay",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/QuickPlay-v4.cs3",
       "categories": [
-        "Film & Serial"
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries"
@@ -4298,7 +4522,7 @@
       "name": "AriaOfSorrow",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AriaOfSorrow.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4311,7 +4535,7 @@
       "name": "AvatarAirbender",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AvatarAirbender.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4324,7 +4548,7 @@
       "name": "Castlevania",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Castlevania.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4337,7 +4561,7 @@
       "name": "Contra",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Contra.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4350,7 +4574,7 @@
       "name": "DesertStrike",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/DesertStrike.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4363,7 +4587,7 @@
       "name": "Doom",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Doom.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4376,7 +4600,7 @@
       "name": "FlappyBird",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/FlappyBird.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4389,7 +4613,7 @@
       "name": "Game2048",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Game2048.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4402,7 +4626,7 @@
       "name": "JackieChan",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/JackieChan.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4415,7 +4639,7 @@
       "name": "LittleMermaid",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/LittleMermaid.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4428,7 +4652,7 @@
       "name": "MedalOfHonor",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MedalOfHonor.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4441,7 +4665,7 @@
       "name": "MetalSlugAdvance",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MetalSlugAdvance.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4454,7 +4678,7 @@
       "name": "MinishCap",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MinishCap.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4467,7 +4691,7 @@
       "name": "OnePiece",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/OnePiece.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4480,7 +4704,7 @@
       "name": "Pokemon",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Pokemon.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4493,7 +4717,7 @@
       "name": "PrinceOfPersia",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/PrinceOfPersia.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4506,7 +4730,7 @@
       "name": "SeriousSam",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SeriousSam.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4519,7 +4743,7 @@
       "name": "SuperMario",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SuperMario.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4532,7 +4756,7 @@
       "name": "TekkenAdvance",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TekkenAdvance.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4545,7 +4769,7 @@
       "name": "TombRaider",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TombRaider.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4558,7 +4782,7 @@
       "name": "Zelda",
       "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Zelda.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -4571,8 +4795,9 @@
       "name": "BingeCloud",
       "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/BingeCloud.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movies",
@@ -4587,7 +4812,7 @@
       "name": "Otakutsu",
       "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/Otakutsu.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4601,7 +4826,7 @@
       "name": "AnimeGG",
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeGG.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4616,7 +4841,7 @@
       "name": "AniStream",
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AniStream.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4630,8 +4855,10 @@
       "name": "ReelFren",
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4647,8 +4874,9 @@
       "name": "WatchDrama",
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/WatchDrama.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4663,7 +4891,7 @@
       "name": "Kazefuri",
       "url": "https://ifanid.github.io/rout-watch-ext/Kazefuri.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -4677,7 +4905,8 @@
       "name": "Dramaid",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/Dramaid.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4691,7 +4920,7 @@
       "name": "DramaSerial",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/DramaSerial.cs3",
       "categories": [
-        "Film & Serial"
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -4704,8 +4933,8 @@
       "name": "Neonime",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/Neonime.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4721,7 +4950,9 @@
       "name": "Raveeflix",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/Raveeflix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4736,7 +4967,9 @@
       "name": "Nodrakorid",
       "url": "https://raw.githubusercontent.com/IntellQueue/mystuff/builds/Nodrakorid.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4751,7 +4984,9 @@
       "name": "Gomov",
       "url": "https://raw.githubusercontent.com/IntellQueue/testing/builds/Gomov.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4766,7 +5001,9 @@
       "name": "Asiaflix",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Asiaflix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4781,7 +5018,8 @@
       "name": "Chartdrama",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Chartdrama.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4795,7 +5033,8 @@
       "name": "Cinejoy",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Cinejoy.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4809,7 +5048,8 @@
       "name": "Crackle",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Crackle.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4823,7 +5063,8 @@
       "name": "Dramadunyam",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramadunyam.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4837,7 +5078,8 @@
       "name": "DramadunyamId",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamId.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4851,7 +5093,8 @@
       "name": "DramaExpress",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramaExpress.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4865,7 +5108,8 @@
       "name": "Dramafren",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramafren.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4879,7 +5123,9 @@
       "name": "Dramanice",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramanice.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4894,7 +5140,8 @@
       "name": "Dramatip",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramatip.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4908,7 +5155,8 @@
       "name": "Framextv",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Framextv.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4922,8 +5170,10 @@
       "name": "Movies321",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Movies321.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4939,7 +5189,9 @@
       "name": "Myasiantv",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Myasiantv.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4954,8 +5206,9 @@
       "name": "Rivestream",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Rivestream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4970,7 +5223,8 @@
       "name": "Rivo",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Rivo.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4984,8 +5238,8 @@
       "name": "Twitch",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Twitch.cs3",
       "categories": [
-        "Film & Serial",
-        "TV & Live"
+        "Series",
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live",
@@ -4999,8 +5253,9 @@
       "name": "Uhdmovies",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Uhdmovies.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5015,8 +5270,10 @@
       "name": "Zxcstream",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Zxcstream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5032,7 +5289,7 @@
       "name": "AnimeLoversProvider",
       "url": "https://raw.githubusercontent.com/lesmanae/cloudstream-plugins/builds/AnimeLoversProvider.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5045,7 +5302,7 @@
       "name": "MeloloProvider",
       "url": "https://raw.githubusercontent.com/lesmanae/cloudstream-plugins/builds/MeloloProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries"
@@ -5058,8 +5315,9 @@
       "name": "AnimeSail",
       "url": "https://raw.githubusercontent.com/Makairamei/Cloudstream-Bstation/builds/AnimeSail.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5074,8 +5332,9 @@
       "name": "Bstation",
       "url": "https://raw.githubusercontent.com/Makairamei/Cloudstream-Bstation/builds/Bstation.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5090,7 +5349,8 @@
       "name": "KlikFilm",
       "url": "https://raw.githubusercontent.com/Makairamei/DRACIN/builds/KlikFilm.cs3",
       "categories": [
-        "Film & Serial"
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5104,8 +5364,10 @@
       "name": "LayarKaca21",
       "url": "https://raw.githubusercontent.com/noritoshikamou/Inferno/builds/LayarKaca21.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5121,7 +5383,9 @@
       "name": "Adicinemax21",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adicinemax21.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5136,7 +5400,9 @@
       "name": "AdiDrakor",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/AdiDrakor.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5151,7 +5417,9 @@
       "name": "Adimoviebox",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adimoviebox.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5166,7 +5434,8 @@
       "name": "DrakorID",
       "url": "https://raw.githubusercontent.com/sky4302/cloudstream-extensions/builds/DrakorID.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5180,8 +5449,9 @@
       "name": "TMDBKids",
       "url": "https://github.com/streamcraftlabs/cloudstream-kids-plugin/releases/download/v21/TMDBKids.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5196,8 +5466,9 @@
       "name": "TMDBStream",
       "url": "https://github.com/streamcraftlabs/cloudstream-plugin/releases/download/v65/TMDBStream.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5212,8 +5483,10 @@
       "name": "FilmapikProvider",
       "url": "https://raw.githubusercontent.com/TheAlyss/cloudstream-AlyssRepo/builds/FilmapikProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5229,8 +5502,9 @@
       "name": "YlnimeProvider",
       "url": "https://raw.githubusercontent.com/TheAlyss/cloudstream-AlyssRepo/builds/YlnimeProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5245,8 +5519,8 @@
       "name": "AniPm",
       "url": "https://raw.githubusercontent.com/Uriolivei7/beta/builds/AniPmProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5261,8 +5535,10 @@
       "name": "Cgvindo",
       "url": "https://raw.githubusercontent.com/Young12-think/Cloudstream/builds/Cgvindo.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5278,7 +5554,8 @@
       "name": "TheMoviesFlix",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5292,7 +5569,8 @@
       "name": "VegaMovies",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/VegaMovies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5306,7 +5584,7 @@
       "name": "OHLI24",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OHLI24-v18.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5320,7 +5598,7 @@
       "name": "BonoboSubs",
       "url": "https://raw.githubusercontent.com/2Gbps/CloudStream-BonoboSubs/builds/BonoboSubs.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5334,7 +5612,8 @@
       "name": "Eclipsia",
       "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5348,7 +5627,7 @@
       "name": "Adfree",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Adfree.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [],
       "unknownTvTypes": [],
@@ -5359,8 +5638,9 @@
       "name": "Anim4i",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Anim4i.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5375,12 +5655,14 @@
       "name": "FootballReplays",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/FootballReplays.cs3",
       "categories": [
-        "TV & Live"
+        "Others"
       ],
       "originalTvTypes": [
         "Sports"
       ],
-      "unknownTvTypes": [],
+      "unknownTvTypes": [
+        "Sports"
+      ],
       "needsReview": false
     },
     {
@@ -5388,7 +5670,7 @@
       "name": "LiveSports",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LiveSports.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -5401,7 +5683,7 @@
       "name": "MyAnimeLive",
       "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/MyAnimeLive.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5414,7 +5696,7 @@
       "name": "OnShort",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/OnShort.cs3",
       "categories": [
-        "Film & Serial"
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries"
@@ -5427,7 +5709,7 @@
       "name": "RareFilmm",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/RareFilmm.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -5440,7 +5722,7 @@
       "name": "Streamed",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Streamed.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -5453,7 +5735,7 @@
       "name": "Supercartoons",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Supercartoons.cs3",
       "categories": [
-        "Film & Serial"
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Cartoon"
@@ -5466,7 +5748,7 @@
       "name": "TVGarden",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TVGarden.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -5479,7 +5761,8 @@
       "name": "Watch2Movies",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Watch2Movies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5493,8 +5776,8 @@
       "name": "Wcoflix",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Wcoflix.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5508,7 +5791,7 @@
       "name": "YoTurkish",
       "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/YoTurkish.cs3",
       "categories": [
-        "Film & Serial"
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries"
@@ -5521,8 +5804,8 @@
       "name": "JustAMomentProvider",
       "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JustAMomentProvider.cs3",
       "categories": [
-        "TV & Live",
-        "Lainnya"
+        "Livestream",
+        "Others"
       ],
       "originalTvTypes": [
         "Others",
@@ -5536,7 +5819,8 @@
       "name": "TurkMS",
       "url": "https://raw.githubusercontent.com/azharbal94/TurkMS/builds/TurkMS.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5550,7 +5834,7 @@
       "name": "Anime4i",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Anime4i.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5564,7 +5848,7 @@
       "name": "AnimeCube",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/AnimeCube.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5578,7 +5862,7 @@
       "name": "ChineseAnime",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5592,7 +5876,7 @@
       "name": "ChineseAnimeTV",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/ChineseAnimeTV.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5605,7 +5889,7 @@
       "name": "Donghive",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/Donghive.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5619,7 +5903,7 @@
       "name": "DonghuaFun",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaFun.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5633,7 +5917,7 @@
       "name": "DonghuaNation",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaNation.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5646,7 +5930,7 @@
       "name": "DonghuaWorld",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaWorld.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5659,7 +5943,7 @@
       "name": "DonghuaZone",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/DonghuaZone.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5673,7 +5957,7 @@
       "name": "LMAnime",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/LMAnime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5687,7 +5971,7 @@
       "name": "MisterDonghua",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MisterDonghua.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5700,7 +5984,7 @@
       "name": "MyDonghua",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/MyDonghua.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5713,7 +5997,7 @@
       "name": "NarulDonghua",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/NarulDonghua.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -5726,8 +6010,8 @@
       "name": "XiaoBhai",
       "url": "https://raw.githubusercontent.com/crazyslasher12/cloudstream-extensions-crazyslasher12/builds/XiaoBhai.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5742,8 +6026,10 @@
       "name": "MeowTV",
       "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/MeowTv.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5759,7 +6045,8 @@
       "name": "Arc018",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5773,7 +6060,8 @@
       "name": "Atlantic",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5787,7 +6075,7 @@
       "name": "Easterneuropeanmovies",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -5800,8 +6088,8 @@
       "name": "Kototv",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5815,7 +6103,8 @@
       "name": "Movie4",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5829,7 +6118,7 @@
       "name": "Retroflix",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -5842,7 +6131,7 @@
       "name": "AnimeFlix",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5856,7 +6145,7 @@
       "name": "AnimeX",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeX.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5871,7 +6160,7 @@
       "name": "AnimoTvSlash",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimoTvSlash.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5886,8 +6175,9 @@
       "name": "BikiniFlix",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/BikiniFlix.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5902,7 +6192,7 @@
       "name": "Fetcharr",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Fetcharr.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [],
       "unknownTvTypes": [],
@@ -5913,8 +6203,9 @@
       "name": "Flicx",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Flicx.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5930,7 +6221,9 @@
       "name": "GoPlay",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/GoPlay.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5945,7 +6238,8 @@
       "name": "KatDrama",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5959,7 +6253,7 @@
       "name": "Kayoanime",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Kayoanime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5973,7 +6267,7 @@
       "name": "KotoPlay",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5988,7 +6282,7 @@
       "name": "Miruro",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Miruro.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6003,7 +6297,8 @@
       "name": "NetMirror",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/NetMirror.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6017,7 +6312,8 @@
       "name": "SevenMovies",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6031,7 +6327,7 @@
       "name": "StreamCorner",
       "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/StreamCorner.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -6044,8 +6340,9 @@
       "name": "Almostott",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Almostott.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6060,8 +6357,8 @@
       "name": "Arcod",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Arcod.cs3",
       "categories": [
-        "Musik",
-        "Lainnya"
+        "Audio",
+        "Others"
       ],
       "originalTvTypes": [
         "Music",
@@ -6075,8 +6372,9 @@
       "name": "CineLite",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/CineLite.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6091,7 +6389,8 @@
       "name": "Cinesrc",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cinesrc.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6105,7 +6404,7 @@
       "name": "ClownIPTVPlus",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -6118,8 +6417,9 @@
       "name": "Cyneva",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cyneva.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6134,8 +6434,9 @@
       "name": "Flixoid",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Flixoid.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6150,7 +6451,8 @@
       "name": "FlixVision",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/FlixVision.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6164,7 +6466,7 @@
       "name": "HotPlot",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HotPlot.cs3",
       "categories": [
-        "Film & Serial"
+        "Series"
       ],
       "originalTvTypes": [
         "TvSeries"
@@ -6177,8 +6479,8 @@
       "name": "Jhoomo",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Jhoomo.cs3",
       "categories": [
-        "Musik",
-        "Lainnya"
+        "Audio",
+        "Others"
       ],
       "originalTvTypes": [
         "Music",
@@ -6192,7 +6494,7 @@
       "name": "KiligDrama",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/KiligDrama.cs3",
       "categories": [
-        "Film & Serial"
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -6205,7 +6507,7 @@
       "name": "Monochrome",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Monochrome.cs3",
       "categories": [
-        "Musik"
+        "Audio"
       ],
       "originalTvTypes": [
         "Music"
@@ -6218,8 +6520,9 @@
       "name": "MovieNerds",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieNerds.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6234,8 +6537,8 @@
       "name": "MusicBox",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MusicBox.cs3",
       "categories": [
-        "Musik",
-        "Lainnya"
+        "Audio",
+        "Others"
       ],
       "originalTvTypes": [
         "Music",
@@ -6249,8 +6552,10 @@
       "name": "NartoDrama",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/NartoDrama.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -6266,8 +6571,9 @@
       "name": "Netout",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Netout.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6282,7 +6588,7 @@
       "name": "Pahenime",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Pahenime.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -6295,7 +6601,7 @@
       "name": "PopupBlocker",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PopupBlocker.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -6308,8 +6614,9 @@
       "name": "RedFlix",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/RedFlix.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6324,8 +6631,9 @@
       "name": "Reezn",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Reezn.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6340,7 +6648,7 @@
       "name": "StoryReel",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/StoryReel.cs3",
       "categories": [
-        "Film & Serial"
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -6353,8 +6661,8 @@
       "name": "TgMusic",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TgMusic.cs3",
       "categories": [
-        "Musik",
-        "Lainnya"
+        "Audio",
+        "Others"
       ],
       "originalTvTypes": [
         "Music",
@@ -6368,7 +6676,7 @@
       "name": "TPlayLive",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TPlayLive.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -6381,8 +6689,10 @@
       "name": "Vedu",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vedu.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6399,8 +6709,9 @@
       "name": "Vivarium",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vivarium.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6415,7 +6726,7 @@
       "name": "BasketballReplays",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -6428,7 +6739,7 @@
       "name": "FootReplays",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/FootReplays.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "Others"
@@ -6441,7 +6752,7 @@
       "name": "Iwatchtheoffice",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Iwatchtheoffice.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -6454,7 +6765,7 @@
       "name": "JPFilms",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/JPFilms.cs3",
       "categories": [
-        "Film & Serial"
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -6467,7 +6778,7 @@
       "name": "Nekokun",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Nekokun.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -6480,7 +6791,7 @@
       "name": "Subsplease",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Subsplease.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime"
@@ -6493,7 +6804,7 @@
       "name": "AnimeVerse",
       "url": "https://raw.githubusercontent.com/mysdhj00-del/My-CloudStream-Repo/builds/AnimeVerse.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6507,8 +6818,8 @@
       "name": "DonghuaLandProvider",
       "url": "https://raw.githubusercontent.com/Pujan1306/AnilabRepo/builds/DonghuaLandProvider.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6523,7 +6834,8 @@
       "name": "ShakzzVerse",
       "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/ShakzzVerse.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6537,7 +6849,8 @@
       "name": "Viu",
       "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Viu.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6551,7 +6864,7 @@
       "name": "Pvzija",
       "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Pvzija.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -6564,7 +6877,7 @@
       "name": "XmoviesForYou",
       "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie"
       ],
       "originalTvTypes": [
         "Movie"
@@ -6577,7 +6890,8 @@
       "name": "LightFlix",
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6591,7 +6905,8 @@
       "name": "SevenReels",
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SevenReels.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6605,7 +6920,8 @@
       "name": "Velarium",
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Velarium.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6619,7 +6935,7 @@
       "name": "AnimekhorBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimekhorBackup.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -6633,8 +6949,8 @@
       "name": "AnimesaltBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimesaltBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -6649,8 +6965,9 @@
       "name": "CinefreakBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CinefreakBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6665,7 +6982,7 @@
       "name": "DonghuastreamBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/DonghuastreamBackup.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6679,7 +6996,8 @@
       "name": "GoojaraBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/GoojaraBackup.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6693,8 +7011,10 @@
       "name": "IdlixProviderBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/IdlixProviderBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6710,7 +7030,9 @@
       "name": "LayarKacaProviderBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/LayarKacaProviderBackup.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -6725,7 +7047,8 @@
       "name": "MovieBoxProviderBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/MovieBoxProviderBackup.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6739,7 +7062,8 @@
       "name": "PmsmBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/PmsmBackup.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6753,8 +7077,11 @@
       "name": "StreamPlayBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/StreamPlayBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime",
+        "Cartoon",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -6772,8 +7099,8 @@
       "name": "ToonHubBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonHubBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -6788,8 +7115,8 @@
       "name": "ToonstreamBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonstreamBackup.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Anime",
+        "Cartoon"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -6804,7 +7131,7 @@
       "name": "AllWish",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AllWish.cs3",
       "categories": [
-        "Lainnya"
+        "Others"
       ],
       "originalTvTypes": [
         "All"
@@ -6817,7 +7144,7 @@
       "name": "AninekoBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AninekoBackup.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6832,7 +7159,7 @@
       "name": "AniDb",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDb.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6847,7 +7174,7 @@
       "name": "CloudPlay",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CloudPlay.cs3",
       "categories": [
-        "TV & Live"
+        "Livestream"
       ],
       "originalTvTypes": [
         "Live"
@@ -6860,8 +7187,9 @@
       "name": "KayiFamilyTv",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/KayiFamilyTv.cs3",
       "categories": [
-        "Film & Serial",
-        "Dokumenter"
+        "Movie",
+        "Series",
+        "Documentary"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6876,8 +7204,9 @@
       "name": "TokusatsuUltimate",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokusatsuUltimate.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -6892,8 +7221,9 @@
       "name": "TokuZilla",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TokuZilla.cs3",
       "categories": [
-        "Anime & Donghua",
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -6908,7 +7238,7 @@
       "name": "AnineMovies",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnineMovies.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6923,7 +7253,7 @@
       "name": "AniDbBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AniDbBackup.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6938,7 +7268,8 @@
       "name": "FourKHDHubBackup",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/FourKHDHubBackup.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6952,7 +7283,7 @@
       "name": "NanimeIndo",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NanimeIndo.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6967,7 +7298,9 @@
       "name": "NoDrasia",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NoDrasia.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series",
+        "Asian Drama"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -6982,7 +7315,7 @@
       "name": "NontonAnimeX",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/NontonAnimeX.cs3",
       "categories": [
-        "Anime & Donghua"
+        "Anime"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6997,7 +7330,8 @@
       "name": "CNCVerse",
       "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/CNCVerse.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
@@ -7011,7 +7345,8 @@
       "name": "MappleProvider",
       "url": "https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/builds/MappleProvider.cs3",
       "categories": [
-        "Film & Serial"
+        "Movie",
+        "Series"
       ],
       "originalTvTypes": [
         "Movie",
