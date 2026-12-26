@@ -538,7 +538,7 @@ jobs:
                   if not isinstance(manifest.get("pluginClassName"), str) or "." not in manifest.get("pluginClassName", ""):
                       result["errors"].append("pluginClassName tidak valid")
                   dex_files = [n for n in zf.namelist()
-                               if re.fullmatch(r"classes(?:[0-9]+)?\\.dex", n.replace("\\\\", "/").split("/")[-1])]
+                               if re.fullmatch(r"classes(?:[0-9]+)?\.dex", n.replace("\\", "/").split("/")[-1])]
                   if not dex_files:
                       result["errors"].append("paket tidak memiliki classes.dex")
                   manifest_name = str(manifest.get("name", "")).strip()
