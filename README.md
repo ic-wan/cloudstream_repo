@@ -81,10 +81,17 @@ Urutan kerja setiap eksekusi:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Status: **menunggu eksekusi workflow pertama**.
+- Terakhir dijalankan: **2026-12-26 07:20:59 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
-- Katalog utama: `plugins.json`.
-- Arsip plugin tidak aktif: `hapus.txt`.
-- Daftar sumber: `sumber.txt`.
+- Plugin aktif di katalog: **128**
+- Arsip plugin tidak aktif: **10**
+- Dipindahkan ke hapus.txt: **0**
+- Dipulihkan dari hapus.txt: **0**
+- Plugin baru dari sumber: **0**
+- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **0**
+- Daftar sumber gagal dibaca: **0**
 
+Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL harus unik; plugin baru dengan internalName yang sudah ada dilewati. Konflik internalName lama dilaporkan, bukan dihapus otomatis.
+
+Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.txt), dan [workflow](.github/workflows/audit-plugin-urls.yml).
 <!-- AUTO-SYNC-STATUS:END -->
