@@ -12,6 +12,7 @@ on:
       - "hapus.txt"
       - "sumber.txt"
       - "blokir-dewasa.json"
+      - "blokir-kualitas.json"
   workflow_dispatch:
 
 permissions:
@@ -251,6 +252,15 @@ jobs:
           if not isinstance(blocked_data, dict) or not isinstance(blocked_data.get("urls"), list):
               raise SystemExit("blokir-dewasa.json rusak; hentikan agar entri terblokir tidak terimpor ulang.")
           blocked_urls = {str(url).strip() for url in blocked_data["urls"] if str(url).strip()}
+          with open("blokir-kualitas.json", "r", encoding="utf-8") as f:
+              quality_block_data = json.load(f)
+          if not isinstance(quality_block_data, dict) or not isinstance(quality_block_data.get("urls"), list):
+              raise SystemExit("blokir-kualitas.json rusak; hentikan agar paket yang ditolak tidak terimpor ulang.")
+          blocked_quality_urls = {
+              str(entry.get("url", "") if isinstance(entry, dict) else entry).strip()
+              for entry in quality_block_data["urls"]
+              if str(entry.get("url", "") if isinstance(entry, dict) else entry).strip()
+          }
 
           def is_nsfw(item):
               values = item.get("tvTypes", []) if isinstance(item, dict) else []
@@ -265,9 +275,9 @@ jobs:
               )
 
           before_filter_count = len(plugins)
-          plugins = [item for item in plugins if str(item.get("url", "")).strip() not in blocked_urls and not is_nsfw(item)]
+          plugins = [item for item in plugins if str(item.get("url", "")).strip() not in blocked_urls and str(item.get("url", "")).strip() not in blocked_quality_urls and not is_nsfw(item)]
           removed_existing_count = before_filter_count - len(plugins)
-          archive = [item for item in archive if str(item.get("url", "")).strip() not in blocked_urls and not is_nsfw(item)]
+          archive = [item for item in archive if str(item.get("url", "")).strip() not in blocked_urls and str(item.get("url", "")).strip() not in blocked_quality_urls and not is_nsfw(item)]
 
           # Fail-safe: setiap entri harus punya URL dan internalName.
           # URL harus unik. Konflik internalName lama dilaporkan, bukan dihapus,
@@ -294,6 +304,7 @@ jobs:
 
           report = []
           report.append(f"- FILTER DEWASA: {removed_existing_count} entri NSFW dikeluarkan dari katalog; {len(blocked_urls)} URL berada dalam daftar blokir permanen.")
+          report.append(f"- FILTER KUALITAS: {len(blocked_quality_urls)} URL ditolak permanen karena gagal validasi statis.")
           discovery = load_json("discovery-summary.json", dict)
           report.append(f"- DISCOVERY: {discovery.get('search_candidates', 0)} kandidat, {len(discovery.get('verified_repositories', []))} repo Cloudstream Indonesia terverifikasi, {len(discovery.get('new_sources_added', []))} sumber baru ditambahkan.")
           for source in discovery.get("new_sources_added", []):
@@ -389,6 +400,8 @@ jobs:
               if is_nsfw(item):
                   if url:
                       blocked_urls.add(url)
+                  continue
+              if url in blocked_quality_urls:
                   continue
               if url in blocked_urls or not url or not name or url in known_urls or url in seen_candidate_urls or name in known_names:
                   continue
@@ -703,18 +716,13 @@ jobs:
                   else:
                       unknown.append(value)
                       unknown_tv_types.add(value)
-              generic_types = {"others", "other", "all", "custommedia"}
-              if any(re.sub(r"[^a-z0-9]+", "", value.casefold()) in generic_types for value in original_types):
-                  unknown.extend(value for value in original_types
-                                 if re.sub(r"[^a-z0-9]+", "", value.casefold()) in generic_types
-                                 and value not in unknown)
               unclassified = not assigned
               if unknown or unclassified:
                   assigned.add("Lainnya")
               categories = [name for name in CATEGORY_ORDER if name in assigned]
               for name in categories:
                   category_counts[name] += 1
-              needs_review = not original_types or bool(unknown) or unclassified
+              needs_review = not original_types
               if needs_review:
                   category_review_count += 1
               category_index.append({
@@ -819,16 +827,13 @@ jobs:
                       continue
                   else:
                       unknown.append(value)
-              generic = {"others", "other", "all", "custommedia"}
-              unknown.extend(v for v in original
-                             if re.sub(r"[^a-z0-9]+", "", v.casefold()) in generic and v not in unknown)
               unclassified = not assigned
               if unknown or unclassified:
                   assigned.add("Lainnya")
               categories = [name for name in order if name in assigned]
               for name in categories:
                   counts[name] += 1
-              needs_review = not original or bool(unknown) or unclassified
+              needs_review = not original
               review_count += int(needs_review)
               items.append({
                   "internalName": plugin.get("internalName"), "name": plugin.get("name"),
@@ -981,7 +986,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json
+          git add plugins.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json blokir-kualitas.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           # Rebase generated output on any newer main commit before pushing.
           # This prevents a stale workflow checkout from losing a concurrent update.
