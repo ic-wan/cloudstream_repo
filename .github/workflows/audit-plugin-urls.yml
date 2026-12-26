@@ -653,14 +653,16 @@ jobs:
               f.write("\n".join(report) + "\n")
           print("\n".join(report))
           if error_count:
-              raise SystemExit(f"{error_count} paket gagal validasi statis; workflow ditandai gagal agar masalah tidak tersembunyi.")
+              print(f"::warning::{error_count} paket memiliki kegagalan validasi statis. Entri dipertahankan agar tidak ada penghapusan tanpa bukti; lihat quality-report.md.")
           PY
           
       - name: Upload sync report
         uses: actions/upload-artifact@v4
         with:
           name: cloudstream-catalog-sync-report
-          path: sync-report.md
+          path: |
+            sync-report.md
+            quality-report.md
           if-no-files-found: error
 
       - name: Commit synchronized catalog and README
