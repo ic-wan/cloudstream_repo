@@ -866,4 +866,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add plugins.json hapus.txt README.md sumber.txt kategori.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
-          git push
+          # Rebase generated output on any newer main commit before pushing.
+          # This prevents a stale workflow checkout from losing a concurrent update.
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
