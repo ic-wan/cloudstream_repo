@@ -9,7 +9,8 @@ on:
     paths:
       - ".github/workflows/audit-plugin-urls.yml"
       - "plugins.json"
-      - "list_provider.json"
+      - "list_provider.txt"
+      - "provider_map.json"
       - "hapus.txt"
       - "sumber.txt"
       - "blokir-dewasa.json"
@@ -45,35 +46,52 @@ jobs:
 
           ALLOWED_LANGUAGES = {"id", "en"}
           ALLOWED_CATEGORIES = {"Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"}
-          with open("list_provider.json", "r", encoding="utf-8") as f:
-              control = json.load(f)
-          if not isinstance(control, dict) or control.get("schemaVersion") != 1:
-              raise SystemExit("list_provider.json schemaVersion tidak valid")
-          rows = control.get("providers")
-          if not isinstance(rows, list) or not rows:
-              raise SystemExit("list_provider.json providers harus berupa array non-kosong")
-          seen_numbers, seen_urls, by_url = set(), set(), {}
-          for row in rows:
-              if not isinstance(row, dict):
-                  raise SystemExit("Setiap provider harus berupa objek JSON")
-              number = row.get("nomor")
-              name = str(row.get("nama", "")).strip()
-              url = str(row.get("url", "")).strip()
-              language = str(row.get("language", "")).strip().lower()
-              categories = row.get("kategori")
-              if not isinstance(number, int) or number < 1 or number in seen_numbers:
-                  raise SystemExit(f"nomor provider tidak valid/duplikat: {number}")
-              if not name or not url.startswith("https://"):
-                  raise SystemExit(f"nama/url provider tidak valid pada nomor {number}")
-              if language not in ALLOWED_LANGUAGES:
-                  raise SystemExit(f"language harus id/en: nomor {number} = {language!r}")
-              if not isinstance(categories, list) or not categories or any(x not in ALLOWED_CATEGORIES for x in categories):
-                  raise SystemExit(f"kategori tidak valid pada nomor {number}: {categories}")
-              if len(categories) != len(set(categories)):
-                  raise SystemExit(f"kategori duplikat pada nomor {number}")
-              if url in seen_urls:
-                  raise SystemExit(f"URL provider duplikat: {url}")
-              seen_numbers.add(number); seen_urls.add(url); by_url[url] = row
+          with open("provider_map.json", "r", encoding="utf-8") as f:
+              provider_map = json.load(f)
+          if not isinstance(provider_map, dict) or provider_map.get("schemaVersion") != 1:
+              raise SystemExit("provider_map.json schemaVersion tidak valid")
+          mapping = {int(x["nomor"]): x for x in provider_map.get("providers", [])}
+          rows, seen_numbers, seen_urls, by_url = [], set(), set(), {}
+          with open("list_provider.txt", "r", encoding="utf-8") as f:
+              for line_number, raw_line in enumerate(f, 1):
+                  line = raw_line.strip()
+                  if not line or line.startswith("#"):
+                      continue
+                  parts = line.split("/", 3)
+                  if len(parts) != 4:
+                      raise SystemExit(f"Format salah di list_provider.txt baris {line_number}; gunakan nomor/nama/kategori/language")
+                  number_text, name, category_text, language = [x.strip() for x in parts]
+                  try:
+                      number = int(number_text)
+                  except ValueError:
+                      raise SystemExit(f"Nomor bukan integer di baris {line_number}")
+                  categories = [x.strip() for x in category_text.split(",") if x.strip()]
+                  identity = mapping.get(number)
+                  if not identity:
+                      raise SystemExit(f"Nomor {number} tidak ditemukan di provider_map.json; ID tidak boleh dibuat manual")
+                  url = str(identity.get("url", "")).strip()
+                  row = {"nomor": number, "nama": name, "kategori": categories,
+                         "language": language.lower(), "url": url,
+                         "internalName": str(identity.get("internalName", ""))}
+                  if number < 1 or number in seen_numbers:
+                      raise SystemExit(f"nomor provider tidak valid/duplikat: {number}")
+                  if not name or "/" in name or not url.startswith("https://"):
+                      raise SystemExit(f"nama/url provider tidak valid pada nomor {number}")
+                  if row["language"] not in ALLOWED_LANGUAGES:
+                      raise SystemExit(f"language harus id/en: nomor {number} = {language!r}")
+                  if not categories or any(x not in ALLOWED_CATEGORIES for x in categories):
+                      raise SystemExit(f"kategori tidak valid pada nomor {number}: {categories}")
+                  if len(categories) != len(set(categories)):
+                      raise SystemExit(f"kategori duplikat pada nomor {number}")
+                  if url in seen_urls:
+                      raise SystemExit(f"URL provider duplikat: {url}")
+                  seen_numbers.add(number); seen_urls.add(url); by_url[url] = row; rows.append(row)
+          if not rows:
+              raise SystemExit("list_provider.txt tidak memiliki provider aktif")
+          control = {"schemaVersion": 1, "nextNomor": int(provider_map.get("nextNomor", 1)), "providers": rows}
+          with open("provider_control.json", "w", encoding="utf-8") as f:
+              json.dump(control, f, ensure_ascii=False, indent=2)
+              f.write("\n")
 
           with open("plugins.json", "r", encoding="utf-8") as f:
               plugins = json.load(f)
@@ -90,6 +108,8 @@ jobs:
                       plugin["name"] = row["nama"]; updated += 1
                   if plugin.get("language") != row["language"]:
                       plugin["language"] = row["language"]; updated += 1
+              if not row:
+                  continue
               language = str(plugin.get("language", "")).strip().lower()
               if language not in ALLOWED_LANGUAGES:
                   continue
@@ -788,7 +808,7 @@ jobs:
           CATEGORY_ORDER = [
               "Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"
           ]
-          with open("list_provider.json", "r", encoding="utf-8") as f:
+          with open("provider_control.json", "r", encoding="utf-8") as f:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
           category_counts = {name: 0 for name in CATEGORY_ORDER}
@@ -843,7 +863,7 @@ jobs:
               })
           category_document = {
               "schemaVersion": 1,
-              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli pada plugins.json tidak diubah.",
+              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.txt; tvTypes asli pada plugins.json tidak diubah.",
               "categories": [{"name": name, "urlCount": category_counts[name]} for name in CATEGORY_ORDER],
               "urlCount": len(category_index),
               "needsReviewCount": category_review_count,
@@ -899,7 +919,7 @@ jobs:
           if not isinstance(plugins, list):
               raise SystemExit("plugins.json bukan array; indeks kategori tidak diperbarui")
 
-          with open("list_provider.json", "r", encoding="utf-8") as f:
+          with open("provider_control.json", "r", encoding="utf-8") as f:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
           category_map = {
@@ -958,36 +978,49 @@ jobs:
                   "needsReview": needs_review,
               })
 
-          # Keep stable nomor values and append IDs for newly imported providers.
-          control_rows = provider_control.get("providers", [])
-          control_by_url = {str(row["url"]).strip(): row for row in control_rows}
-          next_number = max(int(provider_control.get("nextNomor", 1)),
-                            max((int(row.get("nomor", 0)) for row in control_rows), default=0) + 1)
+          # Keep stable IDs in provider_map.json; human edits only list_provider.txt.
+          with open("provider_map.json", "r", encoding="utf-8") as f:
+              provider_map = json.load(f)
+          map_rows = provider_map.get("providers", [])
+          map_by_url = {str(row["url"]).strip(): row for row in map_rows}
+          next_number = max(int(provider_map.get("nextNomor", 1)),
+                            max((int(row.get("nomor", 0)) for row in map_rows), default=0) + 1)
           final_rows = []
           item_by_url = {str(item.get("url", "")).strip(): item for item in items}
           for plugin in plugins:
               url = str(plugin.get("url", "")).strip()
-              if url in control_by_url:
-                  row = dict(control_by_url[url])
-                  row["internalName"] = str(plugin.get("internalName", ""))
+              identity = map_by_url.get(url)
+              if identity:
+                  number = int(identity["nomor"])
               else:
-                  index_item = item_by_url[url]
-                  row = {"nomor": next_number,
-                         "nama": str(plugin.get("name") or plugin.get("internalName") or url),
-                         "kategori": list(index_item["categories"]),
-                         "language": str(plugin.get("language", "")).strip().lower(),
-                         "url": url, "internalName": str(plugin.get("internalName", ""))}
+                  number = next_number
+                  identity = {"nomor": number, "url": url,
+                              "internalName": str(plugin.get("internalName", ""))}
+                  map_rows.append(identity); map_by_url[url] = identity
                   next_number += 1
-              final_rows.append(row)
-          provider_control["nextNomor"] = next_number
-          provider_control["providers"] = sorted(final_rows, key=lambda row: int(row["nomor"]))
-          with open("list_provider.json", "w", encoding="utf-8") as f:
-              json.dump(provider_control, f, ensure_ascii=False, indent=2); f.write("\n")
-          print(f"Daftar kontrol provider diperbarui: {len(final_rows)} provider; nomor berikutnya {next_number}.")
+              index_item = item_by_url[url]
+              final_rows.append({
+                  "nomor": number,
+                  "nama": str(plugin.get("name") or plugin.get("internalName") or url),
+                  "kategori": list(index_item["categories"]),
+                  "language": str(plugin.get("language", "")).strip().lower(),
+                  "url": url, "internalName": str(plugin.get("internalName", "")),
+              })
+          final_rows.sort(key=lambda row: int(row["nomor"]))
+          provider_map["nextNomor"] = next_number
+          provider_map["providers"] = sorted(map_rows, key=lambda row: int(row["nomor"]))
+          with open("provider_map.json", "w", encoding="utf-8") as f:
+              json.dump(provider_map, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          with open("list_provider.txt", "w", encoding="utf-8") as f:
+              f.write("# nomor/nama provider/kategori/language\n")
+              for row in final_rows:
+                  f.write(f"{row['nomor']}/{row['nama']}/{','.join(row['kategori'])}/{row['language']}\n")
+          print(f"Daftar provider diperbarui: {len(final_rows)} baris; nomor berikutnya {next_number}.")
 
           result = {
               "schemaVersion": 1,
-              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli di plugins.json tetap dipertahankan.",
+              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.txt; tvTypes asli di plugins.json tetap dipertahankan.",
               "categories": [{"name": name, "urlCount": counts[name]} for name in order],
               "urlCount": len(items), "needsReviewCount": review_count, "items": items,
           }
@@ -1123,13 +1156,13 @@ jobs:
         if: always() && steps.sync.outcome == 'success'
         shell: bash
         run: |
-          if ! git status --porcelain -- plugins.json list_provider.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
+          if ! git status --porcelain -- plugins.json list_provider.txt provider_map.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
             echo "Tidak ada perubahan yang perlu di-commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json list_provider.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json blokir-kualitas.json
+          git add plugins.json list_provider.txt provider_map.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json blokir-kualitas.json
           git commit -m "chore: synchronize Cloudstream catalog [skip ci]"
           # Rebase generated output on any newer main commit before pushing.
           # This prevents a stale workflow checkout from losing a concurrent update.
