@@ -113,7 +113,7 @@ jobs:
                       raise SystemExit(f"kategori tidak valid pada nomor {number}: {categories}")
                   if len(categories) != len(set(categories)):
                       raise SystemExit(f"kategori duplikat pada nomor {number}")
-                  if is_adult_name(name, row["internalName"]):
+                  if is_adult_name(name, row["internalName"], url.rsplit("/", 1)[-1]):
                       adult_block_urls.add(url)
                       adult_name_removed += 1
                       continue
@@ -142,7 +142,7 @@ jobs:
                   raise SystemExit("plugins.json berisi entri bukan objek")
               url = str(plugin.get("url", "")).strip()
               row = by_url.get(url)
-              if is_adult_name(plugin.get("name"), plugin.get("internalName")):
+              if is_adult_name(plugin.get("name"), plugin.get("internalName"), url.rsplit("/", 1)[-1]):
                   adult_block_urls.add(url)
                   adult_name_removed += 1
                   continue
@@ -451,7 +451,7 @@ jobs:
               return False
 
           def is_nsfw(item):
-              if is_adult_name(item.get("name"), item.get("internalName")):
+              if is_adult_name(item.get("name"), item.get("internalName"), str(item.get("url", "")).rsplit("/", 1)[-1]):
                   return True
               values = item.get("tvTypes", []) if isinstance(item, dict) else []
               if isinstance(values, str):
@@ -468,7 +468,7 @@ jobs:
           adult_name_detected_count = 0
           for item in plugins + archive:
               url = str(item.get("url", "")).strip()
-              if url and is_adult_name(item.get("name"), item.get("internalName")):
+              if url and is_adult_name(item.get("name"), item.get("internalName"), url.rsplit("/", 1)[-1]):
                   if url not in blocked_urls:
                       adult_name_detected_count += 1
                   blocked_urls.add(url)
@@ -937,7 +937,7 @@ jobs:
                   categories = ["Others"]
               for name in categories:
                   category_counts[name] += 1
-              needs_review = not original_types or bool(unknown)
+              needs_review = not original or bool(unknown)_types or bool(unknown)
               if needs_review:
                   category_review_count += 1
               category_index.append({
