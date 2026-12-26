@@ -270,20 +270,20 @@ jobs:
                   report.append(f"- SUMBER TIDAK AKTIF, tidak ditambahkan: {item.get('internalName')} (HTTP {result['http']})")
 
           # Pemeriksaan akhir katalog dan arsip: URL serta internalName tidak boleh ganda.
-          def assert_unique(items, label):
-              urls, names = set(), set()
+          def assert_unique_urls(items, label):
+              urls = set()
               for item in items:
                   url = str(item.get("url", "")).strip()
-                  name = str(item.get("internalName", "")).casefold()
-                  if not url or not name:
-                      raise SystemExit(f"{label}: ada objek tanpa url/internalName")
+                  if not url:
+                      raise SystemExit(f"{label}: ada objek tanpa URL")
                   if url in urls:
                       raise SystemExit(f"{label}: URL duplikat: {url}")
-                  if name in names:
-                      raise SystemExit(f"{label}: internalName duplikat: {name}")
-                  urls.add(url); names.add(name)
-          assert_unique(plugins, "plugins.json")
-          assert_unique(archive, "hapus.txt")
+                  urls.add(url)
+          assert_unique_urls(plugins, "plugins.json")
+          assert_unique_urls(archive, "hapus.txt")
+          if legacy_name_collisions:
+              report.append("- PERINGATAN: internalName lama yang bertabrakan (tidak dihapus otomatis): " +
+                             ", ".join(sorted(legacy_name_collisions)))
 
           save_json("plugins.json", plugins)
           save_json("hapus.txt", archive)
@@ -303,7 +303,7 @@ jobs:
               f"- Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **{uncertain_count}**",
               f"- Daftar sumber gagal dibaca: **{source_list_errors}**",
               "",
-              "Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL dan internalName harus unik.",
+              "Aturan: hanya HTTP 404/410 setelah percobaan ulang yang dipindahkan ke arsip. Timeout, 403, 429, gangguan jaringan, dan respons ZIP tidak valid diperlakukan sebagai belum pasti. Paket baru harus lolos pemeriksaan unduhan dan ZIP. URL harus unik; plugin baru dengan internalName yang sudah ada dilewati. Konflik internalName lama dilaporkan, bukan dihapus otomatis.",
               "",
               "Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.txt), dan [workflow](.github/workflows/audit-plugin-urls.yml).",
           ]
