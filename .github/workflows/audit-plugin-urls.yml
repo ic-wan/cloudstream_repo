@@ -60,6 +60,12 @@ jobs:
                       if term == "sex":
                           if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
                               return True
+                      elif term == "jav":
+                          # Match adult provider names such as JavHey/JavGuru,
+                          # but do not flag ordinary Java/JavaScript providers.
+                          if ((compact.startswith("jav") and not compact.startswith("java"))
+                                  or re.search(r"(^|[^a-z0-9])jav([^a-z0-9]|$)", raw)):
+                              return True
                       elif term in compact:
                           return True
               return False
@@ -433,6 +439,12 @@ jobs:
                   for term in ADULT_NAME_TERMS:
                       if term == "sex":
                           if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
+                              return True
+                      elif term == "jav":
+                          # Match adult provider names such as JavHey/JavGuru,
+                          # but do not flag ordinary Java/JavaScript providers.
+                          if ((compact.startswith("jav") and not compact.startswith("java"))
+                                  or re.search(r"(^|[^a-z0-9])jav([^a-z0-9]|$)", raw)):
                               return True
                       elif term in compact:
                           return True
@@ -915,17 +927,17 @@ jobs:
                       unknown_tv_types.add(value)
               unclassified = not assigned
               if unknown or unclassified:
-                  assigned.add("Lainnya")
+                  assigned.add("Others")
               categories = category_overrides.get(str(item.get("url", "")).strip())
               if categories is None:
                   categories = [name for name in CATEGORY_ORDER if name in assigned]
               else:
                   categories = [name for name in CATEGORY_ORDER if name in set(categories)]
               if not categories:
-                  categories = ["Lainnya"]
+                  categories = ["Others"]
               for name in categories:
                   category_counts[name] += 1
-              needs_review = not original_types
+              needs_review = not original_types or bool(unknown)
               if needs_review:
                   category_review_count += 1
               category_index.append({
@@ -1042,14 +1054,14 @@ jobs:
                       unknown.append(value)
               unclassified = not assigned
               if unknown or unclassified:
-                  assigned.add("Lainnya")
+                  assigned.add("Others")
               categories = category_overrides.get(str(plugin.get("url", "")).strip())
               if categories is None:
                   categories = [name for name in order if name in assigned]
               else:
                   categories = [name for name in order if name in set(categories)]
               if not categories:
-                  categories = ["Lainnya"]
+                  categories = ["Others"]
               for name in categories:
                   counts[name] += 1
               needs_review = not original
