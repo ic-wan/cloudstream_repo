@@ -671,14 +671,18 @@ jobs:
                   else:
                       unknown.append(value)
                       unknown_tv_types.add(value)
-              if unknown:
-                  assigned.add("Lainnya")
-              if not assigned:
+              generic_types = {"others", "other", "all", "custommedia"}
+              if any(re.sub(r"[^a-z0-9]+", "", value.casefold()) in generic_types for value in original_types):
+                  unknown.extend(value for value in original_types
+                                 if re.sub(r"[^a-z0-9]+", "", value.casefold()) in generic_types
+                                 and value not in unknown)
+              unclassified = not assigned
+              if unknown or unclassified:
                   assigned.add("Lainnya")
               categories = [name for name in CATEGORY_ORDER if name in assigned]
               for name in categories:
                   category_counts[name] += 1
-              needs_review = not original_types or bool(unknown)
+              needs_review = not original_types or bool(unknown) or unclassified
               if needs_review:
                   category_review_count += 1
               category_index.append({
@@ -786,7 +790,8 @@ jobs:
               provider_conflicts = int(metrics.get("provider_conflicts", "0"))
           except ValueError:
               static_fail = metadata_warnings = provider_conflicts = 1
-          has_findings = static_fail > 0 or metadata_warnings > 0 or provider_conflicts > 0
+          category_review = int(metrics.get("category_review", "0"))
+          has_findings = static_fail > 0 or metadata_warnings > 0 or provider_conflicts > 0 or category_review > 0
           outcome = "BERHASIL" if sync == "success" and quality == "success" and not has_findings else "PERLU PERHATIAN"
           quality_label = quality.upper() + (" — ADA TEMUAN" if has_findings else "")
           lines = [
@@ -800,6 +805,7 @@ jobs:
           ]
           if run_id and repo:
               lines.append(f"- [Detail GitHub Actions run #{run_id}]({server}/{repo}/actions/runs/{run_id})")
+          lines.append("- [Indeks kategori setiap URL](kategori.json)")
           if metrics:
               lines.append("")
               lines.append("**Hasil pemeriksaan kualitas terakhir:**")
