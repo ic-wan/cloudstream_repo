@@ -7,7 +7,7 @@ Katalog metadata dan tautan distribusi plugin Cloudstream. Daftar utama berada d
 | Berkas | Fungsi |
 |---|---|
 | `plugins.json` | Metadata plugin dan URL unduhan paket `.cs3`; provider dibatasi ke bahasa `id` dan `en`. |
-| `list_provider.json` | Daftar kontrol provider yang dapat diedit: nomor permanen, nama, kategori, bahasa, dan URL unik. Workflow menerapkannya sebelum proses sinkronisasi. |
+| `list_provider.txt` | Daftar kontrol sederhana, satu provider per baris: `nomor/nama/kategori/language`. Kategori ganda dipisahkan koma. |
 | `kategori.json` | Indeks kategori konten per URL; tidak mengubah metadata asli `tvTypes`. |
 | `sumber.txt` | Daftar URL `repo.json` sumber plugin. |
 | `hapus.txt` | Arsip plugin dengan URL unduhan terbukti mati (HTTP 404/410 setelah verifikasi). |
@@ -26,7 +26,7 @@ Katalog metadata dan tautan distribusi plugin Cloudstream. Daftar utama berada d
 5. **Musik** — konten musik.
 6. **Lainnya** — tipe konten tidak dikenal atau belum terklasifikasi.
 
-Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata sumber untuk Cloudstream. `list_provider.json` menjadi sumber kontrol nama, bahasa, dan kategori: nama/bahasa diterapkan ke `plugins.json`, sedangkan kategori diterapkan ke `kategori.json` tanpa menimpa `tvTypes`. Nomor provider adalah ID permanen; URL menjadi kunci pencocokan. Provider baru mendapat nomor berikutnya dan nomor yang sudah ada tidak digeser. Tipe yang tidak dikenal dan entri yang tidak memiliki klasifikasi dimasukkan ke **Lainnya**. Torrent adalah metode distribusi, bukan kategori konten.
+Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata sumber untuk Cloudstream. `list_provider.txt` adalah sumber kontrol yang diedit manusia dengan format satu baris `nomor/nama/kategori/language`; beberapa kategori dipisahkan koma. Nama dan bahasa diterapkan ke `plugins.json`, sedangkan kategori diterapkan ke `kategori.json` tanpa menimpa `tvTypes`. `provider_map.json` menyimpan pemetaan nomor permanen ke URL dan `internalName`; jangan edit file pemetaan ini secara manual. Nomor provider tidak digeser, dan provider baru mendapat nomor berikutnya. Baris yang dihapus dari `list_provider.txt` akan dikeluarkan dari katalog aktif. Tipe yang tidak dikenal dan entri yang tidak memiliki klasifikasi dimasukkan ke **Lainnya**. Torrent adalah metode distribusi, bukan kategori konten.
 
 ## Kebijakan kualitas dan penghapusan
 
@@ -44,7 +44,7 @@ Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata 
 GitHub Actions dijadwalkan setiap hari pukul **03.00 WIB** (20.00 UTC) dan dapat dijalankan manual melalui `workflow_dispatch`.
 
 Alur kerja:
-1. Membaca dan memvalidasi `list_provider.json`; menerapkan nama/bahasa ke `plugins.json` dan kategori ke indeks kategori.
+1. Membaca dan memvalidasi `list_provider.txt` bersama `provider_map.json`; menerapkan nama/bahasa ke `plugins.json` dan kategori ke indeks kategori.
 2. Menyaring provider agar hanya bahasa `id` dan `en` yang dipertahankan.
 3. Menemukan repository sumber dengan istilah pencarian Inggris/Indonesia; sumber baru hanya diterima bila metadata plugin memuat bahasa `id` atau `en`.
 4. Memfilter daftar blokir NSFW dan kualitas sebelum audit maupun impor.
@@ -52,7 +52,7 @@ Alur kerja:
 6. Memulihkan paket dari arsip jika kembali tersedia dan memenuhi aturan.
 7. Mengimpor plugin baru berbahasa `id`/`en` yang lolos pemeriksaan dan tidak masuk daftar blokir.
 8. Menjalankan quality gate ZIP, manifest, DEX, metadata, dan konflik provider.
-9. Memperbarui kategori dari kontrol, menambahkan provider baru ke `list_provider.json` dengan nomor permanen, lalu memperbarui README dan menyimpan perubahan ke `main`.
+9. Memperbarui kategori dari kontrol, menambahkan provider baru ke `list_provider.txt` dengan nomor permanen dan mencatat URL-nya di `provider_map.json`, lalu memperbarui README dan menyimpan perubahan ke `main`.
 
 ## Status otomatis
 
