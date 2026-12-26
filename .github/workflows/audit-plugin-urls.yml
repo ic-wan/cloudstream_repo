@@ -44,31 +44,7 @@ jobs:
           python3 <<'PY'
           import json
 
-          ALLOWED_LANGUAGES = {"id", "en"}
-          ALLOWED_CATEGORIES = {"Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"}
-          ADULT_NAME_TERMS = (
-              "porn", "porno", "bokep", "hentai", "xxx", "erotic", "adult", "nsfw",
-              "jav", "xhamster", "xvideos", "porhub", "pornhub", "missav", "redtube",
-              "sex", "sext", "nude", "nudity", "onlyfans", "rule34", "nekopoi",
-          )
-          def is_adult_name(*values):
-              import re
-              for value in values:
-                  raw = str(value or "").casefold()
-                  compact = re.sub(r"[^a-z0-9]+", "", raw)
-                  for term in ADULT_NAME_TERMS:
-                      if term == "sex":
-                          if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
-                              return True
-                      elif term == "jav":
-                          # Match adult provider names such as JavHey/JavGuru,
-                          # but do not flag ordinary Java/JavaScript providers.
-                          if ((compact.startswith("jav") and not compact.startswith("java"))
-                                  or re.search(r"(^|[^a-z0-9])jav([^a-z0-9]|$)", raw)):
-                              return True
-                      elif term in compact:
-                          return True
-              return False
+          from catalog_rules import ALLOWED_LANGUAGES, ALLOWED_CATEGORIES, is_adult_name
 
           with open("blokir-dewasa.json", "r", encoding="utf-8") as f:
               adult_block_data = json.load(f)
@@ -427,42 +403,7 @@ jobs:
               if str(entry.get("url", "") if isinstance(entry, dict) else entry).strip()
           }
 
-          ADULT_NAME_TERMS = (
-              "porn", "porno", "bokep", "hentai", "xxx", "erotic", "adult", "nsfw",
-              "jav", "xhamster", "xvideos", "pornhub", "missav", "redtube",
-              "sex", "sext", "nude", "nudity", "onlyfans", "rule34", "nekopoi",
-          )
-          def is_adult_name(*values):
-              for value in values:
-                  raw = str(value or "").casefold()
-                  compact = re.sub(r"[^a-z0-9]+", "", raw)
-                  for term in ADULT_NAME_TERMS:
-                      if term == "sex":
-                          if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
-                              return True
-                      elif term == "jav":
-                          # Match adult provider names such as JavHey/JavGuru,
-                          # but do not flag ordinary Java/JavaScript providers.
-                          if ((compact.startswith("jav") and not compact.startswith("java"))
-                                  or re.search(r"(^|[^a-z0-9])jav([^a-z0-9]|$)", raw)):
-                              return True
-                      elif term in compact:
-                          return True
-              return False
-
-          def is_nsfw(item):
-              if is_adult_name(item.get("name"), item.get("internalName"), str(item.get("url", "")).rsplit("/", 1)[-1]):
-                  return True
-              values = item.get("tvTypes", []) if isinstance(item, dict) else []
-              if isinstance(values, str):
-                  values = [values]
-              if not isinstance(values, list):
-                  return False
-              return any(
-                  part.strip().casefold() == "nsfw"
-                  for value in values
-                  for part in re.split(r"[,;|]", str(value))
-              )
+          from catalog_rules import is_adult_name, is_nsfw
 
           before_filter_count = len(plugins)
           adult_name_detected_count = 0
@@ -878,27 +819,7 @@ jobs:
           
           # Build a separate normalized category index for every catalog URL.
           # Keep plugins.json tvTypes untouched: CloudStream consumes that schema.
-          CATEGORY_MAP = {
-              "movie": "Movie", "movies": "Movie",
-              "series": "Series", "tvseries": "Series", "tv series": "Series",
-              "anime": "Anime", "animemovie": "Anime", "ova": "Anime",
-              "cartoon": "Cartoon", "cartoons": "Cartoon",
-              "asiandrama": "Asian Drama", "asian drama": "Asian Drama",
-              "live": "Livestream", "tvlive": "Livestream", "live tv": "Livestream",
-              "livetv": "Livestream", "livestream": "Livestream", "live stream": "Livestream",
-              "sport": "Livestream", "sports": "Livestream", "sports tv": "Livestream",
-              "sportstv": "Livestream", "sports channel": "Livestream", "sports channels": "Livestream",
-              "tv": "Livestream", "channel": "Livestream", "channels": "Livestream",
-              "tv channel": "Livestream", "tv channels": "Livestream",
-              "tvchannel": "Livestream", "tvchannels": "Livestream",
-              "television": "Livestream", "television channel": "Livestream",
-              "television channels": "Livestream",
-              "documentary": "Documentary", "documentaries": "Documentary",
-              "torrent": "Torrent",
-              "audio": "Audio", "music": "Audio",
-              "others": "Others", "other": "Others", "all": "Others", "custommedia": "Others",
-          }
-          CATEGORY_ORDER = ["Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"]
+          from catalog_rules import CATEGORY_ORDER, normalize_tv_types
           with open("provider_control.json", "r", encoding="utf-8") as f:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
@@ -907,37 +828,12 @@ jobs:
           category_review_count = 0
           unknown_tv_types = set()
           for item in plugins:
-              raw_types = item.get("tvTypes")
-              raw_values = raw_types if isinstance(raw_types, list) else ([raw_types] if isinstance(raw_types, str) else [])
-              original_types = []
-              for raw_value in raw_values:
-                  original_types.extend(
-                      part.strip() for part in re.split(r"[,;|]", str(raw_value)) if part.strip()
-                  )
-              assigned = set()
-              unknown = []
-              for value in original_types:
-                  key = re.sub(r"\s+", " ", value.casefold()).strip()
-                  compact = re.sub(r"[^a-z0-9]+", "", key)
-                  category = CATEGORY_MAP.get(key) or CATEGORY_MAP.get(compact)
-                  if category:
-                      assigned.add(category)
-                  else:
-                      unknown.append(value)
-                      unknown_tv_types.add(value)
-              unclassified = not assigned
-              if unknown or unclassified:
-                  assigned.add("Others")
-              categories = category_overrides.get(str(item.get("url", "")).strip())
-              if categories is None:
-                  categories = [name for name in CATEGORY_ORDER if name in assigned]
-              else:
-                  categories = [name for name in CATEGORY_ORDER if name in set(categories)]
-              if not categories:
-                  categories = ["Others"]
+              provider_url = str(item.get("url", "")).strip()
+              categories, original_types, unknown, needs_review = normalize_tv_types(
+                  item.get("tvTypes"), category_overrides.get(provider_url)
+              )
               for name in categories:
                   category_counts[name] += 1
-              needs_review = not original or bool(unknown)_types or bool(unknown)
               if needs_review:
                   category_review_count += 1
               category_index.append({
@@ -1010,61 +906,16 @@ jobs:
           with open("provider_control.json", "r", encoding="utf-8") as f:
               provider_control = json.load(f)
           category_overrides = {str(row["url"]).strip(): list(row["kategori"]) for row in provider_control.get("providers", [])}
-          category_map = {
-              "movie": "Movie", "movies": "Movie",
-              "series": "Series", "tvseries": "Series", "tv series": "Series",
-              "anime": "Anime", "animemovie": "Anime", "ova": "Anime",
-              "cartoon": "Cartoon", "cartoons": "Cartoon",
-              "asiandrama": "Asian Drama", "asian drama": "Asian Drama",
-              "live": "Livestream", "tvlive": "Livestream", "live tv": "Livestream",
-              "livetv": "Livestream", "livestream": "Livestream", "live stream": "Livestream",
-              "sport": "Livestream", "sports": "Livestream", "sports tv": "Livestream",
-              "sportstv": "Livestream", "sports channel": "Livestream", "sports channels": "Livestream",
-              "tv": "Livestream", "channel": "Livestream", "channels": "Livestream",
-              "tv channel": "Livestream", "tv channels": "Livestream",
-              "tvchannel": "Livestream", "tvchannels": "Livestream",
-              "television": "Livestream", "television channel": "Livestream",
-              "television channels": "Livestream",
-              "documentary": "Documentary", "documentaries": "Documentary",
-              "torrent": "Torrent",
-              "audio": "Audio", "music": "Audio",
-              "others": "Others", "other": "Others", "all": "Others", "custommedia": "Others",
-          }
-          order = ["Movie", "Series", "Anime", "Cartoon", "Asian Drama", "Livestream", "Documentary", "Torrent", "Audio", "Others"]
+          from catalog_rules import CATEGORY_ORDER, normalize_tv_types
+          order = CATEGORY_ORDER
           counts = Counter()
           items = []
           review_count = 0
           for plugin in plugins:
-              raw = plugin.get("tvTypes", [])
-              if isinstance(raw, str):
-                  raw = [raw]
-              if not isinstance(raw, list):
-                  raw = []
-              original = []
-              for value in raw:
-                  original.extend(x.strip() for x in re.split(r"[,;|]", str(value)) if x.strip())
-              assigned, unknown = set(), []
-              for value in original:
-                  key = re.sub(r"\s+", " ", value.casefold()).strip()
-                  compact = re.sub(r"[^a-z0-9]+", "", key)
-                  category = category_map.get(key) or category_map.get(compact)
-                  if category:
-                      assigned.add(category)
-                  else:
-                      unknown.append(value)
-              unclassified = not assigned
-              if unknown or unclassified:
-                  assigned.add("Others")
-              categories = category_overrides.get(str(plugin.get("url", "")).strip())
-              if categories is None:
-                  categories = [name for name in order if name in assigned]
-              else:
-                  categories = [name for name in order if name in set(categories)]
-              if not categories:
-                  categories = ["Others"]
-              for name in categories:
-                  counts[name] += 1
-              needs_review = not original
+              provider_url = str(plugin.get("url", "")).strip()
+              categories, original, unknown, needs_review = normalize_tv_types(
+                  plugin.get("tvTypes"), category_overrides.get(provider_url)
+              )
               review_count += int(needs_review)
               items.append({
                   "internalName": plugin.get("internalName"), "name": plugin.get("name"),
