@@ -76,7 +76,7 @@ Urutan kerja setiap eksekusi:
 3. Membaca setiap URL `repo.json` pada `sumber.txt`, mengikuti `pluginLists`, lalu menambahkan plugin baru yang berstatus aktif, lolos pemeriksaan ZIP, dan tidak tercatat di katalog maupun arsip.
 4. Memvalidasi keunikan URL dan `internalName`, memperbarui laporan status otomatis di README, lalu membuat commit jika ada perubahan.
 
-**Kebijakan aman:** HTTP 403, 429, timeout, kegagalan jaringan, respons tidak valid, dan hasil yang belum pasti tidak dianggap sebagai URL mati. Plugin yang belum dapat dipastikan dipertahankan atau tidak ditambahkan sampai lolos pemeriksaan. Duplikasi URL maupun `internalName` akan dicegah; jika katalog utama sudah mengandung duplikasi, workflow berhenti tanpa melakukan commit.
+**Kebijakan aman:** HTTP 403, 429, timeout, kegagalan jaringan, respons tidak valid, dan hasil yang belum pasti tidak dianggap sebagai URL mati. Plugin yang belum dapat dipastikan dipertahankan atau tidak ditambahkan sampai lolos pemeriksaan. Duplikasi URL akan mencegah commit. Plugin baru yang `internalName`-nya sudah ada akan dilewati; konflik nama lama hanya dilaporkan agar tidak menghapus provider yang mungkin memang berbeda.
 
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
