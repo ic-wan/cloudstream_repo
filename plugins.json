@@ -7977,66 +7977,6 @@
     "fileHash": "sha256-b9b3bcf59a3025434d512c34c63e1c1e468b5263d2f156c9a5ec52b742f7314d"
   },
   {
-    "iconUrl": "https://javct.net/images/icons/apple-icon-57x57.png",
-    "fileHash": "sha256-d0c5c3e565bb60ad23e5404482415071f18ad79b875f2a0dfcc4511cfd1a7a22",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 155801,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "JavctNetProvider",
-    "description": "Free JAV online, Download JAV, JAV DVD online, Stream JAV Online Full High Quality always updated daily.",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavctNetProvider.cs3",
-    "name": "JavctNetProvider"
-  },
-  {
-    "iconUrl": "https://javcc.me/wp-content/uploads/2026/02/javcc.png",
-    "fileHash": "sha256-5ca8980994182514463895854f31b62ab284e63287202adad05046f1f86aaa8d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 156799,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "JAVCCMEProvider",
-    "description": "Watch JAV Online Streaming NEW JAV Censored,เย็ดญี่ปุ่น, JAV Uncensored, JAV Idol, JAV Hentai, Jav Streaming, JAV Porn, Japanese Porn Star every day, JAV Japan XXx AV HD Japanese S",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JAVCCMEProvider.cs3",
-    "name": "JAVCCMEProvider"
-  },
-  {
-    "iconUrl": "https://sextb.net/images/icons/apple-icon-57x57.png",
-    "fileHash": "sha256-f1a83ad8d992b8db459860fdd7c8108df7fa6c9fe6db8a1a58060bc5dabf5b64",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 157002,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "SEXTBNETProvider",
-    "description": "The Best Free JAV online, JAV DVD online, Stream JAV Online High Quality always updated daily.",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/SEXTBNETProvider.cs3",
-    "name": "SEXTBNETProvider"
-  },
-  {
     "iconUrl": "https://javfc2.xyz/favicon.ico",
     "fileHash": "sha256-e60110d7c4a5af2e80bae0d61b4bd516997973af2d184ed6cc53c863e0e445b2",
     "apiVersion": 1,
@@ -8056,66 +7996,6 @@
     "description": "Just a moment... 自动提取影视源配置",
     "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JustAMomentProvider.cs3",
     "name": "JustAMomentProvider"
-  },
-  {
-    "iconUrl": "https://javsaga.ninja/img/favicon.ico",
-    "fileHash": "sha256-23e75899ee19df6dbf6014e42f608ef2e446bdf0568ac9e5b8abd0ce3eed6a17",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 156937,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "JavsagaProvider",
-    "description": "Watch Free HD JAV Streaming Online, The Best Japanese Porn Videos Tube. Uncensored JAV, Censored JAV, Decensored JAV, English Subtitles JAV, High Quality Exclusive JAV Full Movies.",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavsagaProvider.cs3",
-    "name": "JavsagaProvider"
-  },
-  {
-    "iconUrl": "https://javgg.net/wp-content/uploads/2020/07/140_Gg_logo_logos-512.png",
-    "fileHash": "sha256-11759b73d9d1b6f78d9db7ef981319e2a10386f8bc8239eee0eed18b8747a9e0",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 156849,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "JavGGProvider",
-    "description": "Watch the latest free JAV videos in HD. Uncensored Japanese porn, English subtitles, and new releases daily on JavGG.net. Fast streaming!",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/JavGGProvider.cs3",
-    "name": "JavGGProvider"
-  },
-  {
-    "iconUrl": "https://missav.ws/img/favicon.ico",
-    "fileHash": "sha256-2bf6434212a54c5e105cfa309bd24deb53645f21d97b228401a61864c4b6e8f8",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 156871,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "AYEmoon777"
-    ],
-    "tvTypes": [
-      "Others"
-    ],
-    "version": 3,
-    "internalName": "MissAVProvider",
-    "description": "One day, a friend asked me to go look for a couple making out on the train. The next day, I boarded the train, half-skeptical, but there really was a woman",
-    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/MissAVProvider.cs3",
-    "name": "MissAVProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/azharbal94/TurkMS/main/TurkMS/assets/turkms-logo.png",
@@ -9561,25 +9441,6 @@
     "name": "AnimeVerse"
   },
   {
-    "url": "https://raw.githubusercontent.com/NropVox/cloudstream-extensions-nropvox/builds/JavExtractors.cs3",
-    "status": 1,
-    "version": 30,
-    "name": "JavExtractors",
-    "internalName": "JavExtractors",
-    "authors": [
-      "NropVox"
-    ],
-    "description": "Host and JAV page extractors for the NSFW sources",
-    "fileSize": 96999,
-    "repositoryUrl": "https://github.com/NropVox/cloudstream-extensions-nropvox",
-    "language": "en",
-    "tvTypes": [
-      "Others"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-77b548cc14ee010ad0fa2048e1c93764d59928d616119827230671c037d360ea"
-  },
-  {
     "iconUrl": "https://donghualand.com/icons/Icon-192.png",
     "fileHash": "sha256-6474849ffc1662e960ae74dfb674ff516a8cefbfa622d3781d9699d628af7690",
     "apiVersion": 1,
@@ -9600,26 +9461,6 @@
     "description": "Donghua Land - full 3D donghua catalogue, Netflix-style rows, next-season picks, fast links & optional DubbingV3 AI dub track (install engine in settings)",
     "url": "https://raw.githubusercontent.com/Pujan1306/AnilabRepo/builds/DonghuaLandProvider.cs3",
     "name": "DonghuaLandProvider"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=xhamster.com&sz=%size%",
-    "fileHash": "sha256-f4054ca6813afde1db5079ba4e47842e867e2d7ab1caad7c4ceae1dda818250c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/punistek/PARS-CloudStream-Builds",
-    "fileSize": 25125,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "PARS"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 4,
-    "internalName": "XHamsterTiktok",
-    "description": "PARS +18 Shorts provider",
-    "url": "https://raw.githubusercontent.com/punistek/PARS-CloudStream-Builds/builds/XHamsterTiktok.cs3",
-    "name": "XHamsterTiktok"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/ShakzzVerse.png",
@@ -9662,82 +9503,6 @@
     "fileHash": "sha256-9a3840d38a4cf24634d245fa9de9244559e08cfb125796e7e271b529046eaf94"
   },
   {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/DesiPorn.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "DesiPorn",
-    "internalName": "DesiPorn",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "DesiPorn  -Watch Porn Movies with original high speed servers",
-    "fileSize": 16164,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-684a0a093037b4ee4e1e7467fe0e40de5fde583212ab5296296c3dc94af643e6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/FullPorn.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "FullPorn",
-    "internalName": "FullPorn",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "FullPorn - Watch Porn Movies with original high speed servers",
-    "fileSize": 16718,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-5fb4c4b5edb553b3c4428c2a41d33d2ecc1aa3fb2f80abf7877b960f1a3976cc"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Jav.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Jav",
-    "internalName": "Jav",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "Jav - Watch Porn Movies with original high speed servers",
-    "fileSize": 19834,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-de975aa3ace0dea567191ec8c9e981bd342d136c419d2f66817b8dbc673d7938"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/PornHD3x.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "PornHD3x",
-    "internalName": "PornHD3x",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "PornHD3x  -Watch Porn Movies with original high speed servers",
-    "fileSize": 56457,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-c350771f8bf90db1bcd1b4dab3c2df8a7c477c1c189a09689e293a993a52793f"
-  },
-  {
     "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Pvzija.cs3",
     "status": 1,
     "version": 2,
@@ -9758,45 +9523,6 @@
     "fileHash": "sha256-1d4336f8d7723ee6ac7b3af43989140bd50aa129154b7e8bc6141476b393cc32"
   },
   {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/ThePornBang.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "ThePornBang",
-    "internalName": "ThePornBang",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "ThePornBang - Watch Porn Movies with original high speed servers",
-    "fileSize": 29965,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-90d5cf532966f1f2f20ea274cdb8689dad86565201f724dd1f9f672e7b37a628"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/Watchporn.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Watchporn",
-    "internalName": "Watchporn",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "WatchPorn - Watch Porn Movies with original high speed servers",
-    "fileSize": 44286,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://watchporn.to/&size=32",
-    "apiVersion": 1,
-    "fileHash": "sha256-80dd7461130951302ebb0b67437fa5aadf16b7383465d8068da8b1c4bc8441a5"
-  },
-  {
     "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
     "status": 1,
     "version": 10,
@@ -9815,29 +9541,6 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://xmoviesforyou.com/&size=32",
     "apiVersion": 1,
     "fileHash": "sha256-4aa739c94975d466f9b0ac545f211de0099d8ab2d60ddf6b0e6e1f1435147479"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "xVideos",
-    "internalName": "xVideos",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "Multiple Languages is a free hosting service for porn videos.",
-    "fileSize": 15822,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movies"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.xvideos.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-ce3ee035e8c8a5bb859b47d9f5792a4e72948cb4ba6348b6abd9ca138c478706",
-    "jarFileSize": 52712,
-    "jarUrl": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/xVideos.jar",
-    "jarHash": "sha256-3c980a249f1a2081cad30a6e8cfaedf037036137ef4311c659e2d952a9b0f577"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
