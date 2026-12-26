@@ -11,7 +11,7 @@ Katalog metadata dan tautan distribusi plugin Cloudstream. Daftar utama berada d
 | `kategori.json` | Indeks kategori konten per URL; tidak mengubah metadata asli `tvTypes`. |
 | `sumber.txt` | Daftar URL `repo.json` sumber plugin. |
 | `hapus.txt` | Arsip plugin dengan URL unduhan terbukti mati (HTTP 404/410 setelah verifikasi). |
-| `blokir-dewasa.json` | Daftar URL yang dikecualikan permanen karena ditandai NSFW. |
+| `blokir-dewasa.json` | Daftar URL yang dikecualikan permanen karena metadata NSFW atau nama provider terindikasi konten dewasa. |
 | `blokir-kualitas.json` | Daftar URL paket yang dikeluarkan karena gagal validasi statis; bukan arsip URL mati dan tidak dipulihkan otomatis. |
 | `.github/workflows/audit-plugin-urls.yml` | Otomatisasi discovery, sinkronisasi, audit, dan pembaruan dokumentasi. |
 
@@ -36,7 +36,7 @@ Nilai `tvTypes` di `plugins.json` tetap dipertahankan karena merupakan metadata 
 - Paket yang gagal validasi kompatibilitas statis dikeluarkan dari katalog dan dicatat di `blokir-kualitas.json` agar tidak diimpor ulang. Ini tidak menyatakan URL-nya mati.
 - Peringatan metadata tidak otomatis menyebabkan penghapusan. Perbaikan metadata hanya dilakukan bila ada bukti dari paket atau sumber.
 - Konflik `internalName` tidak otomatis dihapus karena bisa mewakili provider berbeda. Binary identik hanya dideduplikasi setelah hash diverifikasi.
-- Konten NSFW dikeluarkan dari katalog dan dicatat terpisah di `blokir-dewasa.json`.
+- Konten NSFW dikeluarkan dari katalog dan dicatat terpisah di `blokir-dewasa.json`. Filter juga memeriksa nama provider (case-insensitive) terhadap keyword dewasa seperti porn/porno, bokep, hentai, xxx, erotic, adult, nsfw, jav, sex, nude, OnlyFans, dan situs dewasa terkait; URL yang terdeteksi diblokir permanen agar tidak masuk kembali dari sumber.
 - Audit workflow bersifat statis; lulus pemeriksaan ZIP/manifest bukan bukti pengujian runtime di aplikasi Android Cloudstream.
 
 ## Otomatisasi
@@ -47,7 +47,7 @@ Alur kerja:
 1. Membaca dan memvalidasi `list_provider.txt` bersama `provider_map.json`; menerapkan nama/bahasa ke `plugins.json` dan kategori ke indeks kategori.
 2. Menyaring provider agar hanya bahasa `id` dan `en` yang dipertahankan.
 3. Menemukan repository sumber dengan istilah pencarian Inggris/Indonesia; sumber baru hanya diterima bila metadata plugin memuat bahasa `id` atau `en`.
-4. Memfilter daftar blokir NSFW dan kualitas sebelum audit maupun impor.
+4. Memfilter daftar blokir NSFW/kualitas serta mendeteksi keyword dewasa pada nama dan internalName provider sebelum audit maupun impor.
 5. Memeriksa paket katalog; hanya 404/410 terkonfirmasi yang diarsipkan.
 6. Memulihkan paket dari arsip jika kembali tersedia dan memenuhi aturan.
 7. Mengimpor plugin baru berbahasa `id`/`en` yang lolos pemeriksaan dan tidak masuk daftar blokir.
