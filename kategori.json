@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli pada plugins.json tidak diubah.",
+  "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli di plugins.json tetap dipertahankan.",
   "categories": [
     {
       "name": "Anime & Donghua",
-      "urlCount": 176
+      "urlCount": 237
     },
     {
       "name": "Film & Serial",
-      "urlCount": 203
+      "urlCount": 278
     },
     {
       "name": "TV & Live",
-      "urlCount": 20
+      "urlCount": 30
     },
     {
       "name": "Dokumenter",
-      "urlCount": 3
+      "urlCount": 4
     },
     {
       "name": "Musik",
-      "urlCount": 1
+      "urlCount": 6
     },
     {
       "name": "Lainnya",
-      "urlCount": 32
+      "urlCount": 49
     }
   ],
-  "urlCount": 356,
-  "needsReviewCount": 1,
+  "urlCount": 492,
+  "needsReviewCount": 3,
   "items": [
     {
       "internalName": "AnichinProvider",
@@ -3517,9 +3517,7 @@
       "originalTvTypes": [
         "Others"
       ],
-      "unknownTvTypes": [
-        "Others"
-      ],
+      "unknownTvTypes": [],
       "needsReview": false
     },
     {
@@ -3532,9 +3530,7 @@
       "originalTvTypes": [
         "Others"
       ],
-      "unknownTvTypes": [
-        "Others"
-      ],
+      "unknownTvTypes": [],
       "needsReview": false
     },
     {
@@ -3614,9 +3610,7 @@
       "originalTvTypes": [
         "Others"
       ],
-      "unknownTvTypes": [
-        "Others"
-      ],
+      "unknownTvTypes": [],
       "needsReview": false
     },
     {
