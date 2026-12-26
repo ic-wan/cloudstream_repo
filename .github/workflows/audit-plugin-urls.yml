@@ -58,8 +58,10 @@ jobs:
           RAW_HEADERS = {"User-Agent": "cloudstream-indonesian-repo-discovery/1.0"}
           KEYWORDS = ("indo", "indonesia")
           queries = (
-              "cloudstream indo in:name,description,readme",
-              "cloudstream indonesia in:name,description,readme",
+              "cloudstream in:name,description,readme",
+              "cloudstream in:readme",
+              "cloudstream indo in:readme",
+              "cloudstream indonesia in:readme",
           )
 
           def request_json(url, headers):
@@ -88,22 +90,41 @@ jobs:
                       full_name = str(repo.get("full_name", ""))
                       description = str(repo.get("description") or "")
                       searchable_identity = (name + " " + full_name + " " + description).casefold()
-                      if not any(word in searchable_identity for word in KEYWORDS):
-                          continue
                       if repo.get("archived") or repo.get("disabled") or not full_name:
                           continue
+                      repo["_identity_keyword_match"] = any(word in searchable_identity for word in KEYWORDS)
                       found_repositories[full_name.casefold()] = repo
               except Exception as exc:
                   search_errors.append(f"{query}: {type(exc).__name__}: {exc}")
 
           added = []
           verified = []
+          readme_matches = 0
           for full_name, repo in sorted(found_repositories.items()):
               if full_name in existing_repo_ids:
                   continue
               branches = list(dict.fromkeys([
                   str(repo.get("default_branch") or "main"), "builds", "master", "main"
               ]))
+              keyword_match = bool(repo.get("_identity_keyword_match"))
+              if not keyword_match:
+                  for branch in branches:
+                      for readme_name in ("README.md", "readme.md", "README.MD"):
+                          readme_url = f"https://raw.githubusercontent.com/{repo['full_name']}/{branch}/{readme_name}"
+                          try:
+                              req = urllib.request.Request(readme_url, headers=RAW_HEADERS)
+                              with urllib.request.urlopen(req, timeout=15) as response:
+                                  readme_text = response.read(2 * 1024 * 1024).decode("utf-8", "ignore").casefold()
+                              if any(word in readme_text for word in KEYWORDS):
+                                  keyword_match = True
+                                  readme_matches += 1
+                                  break
+                          except Exception:
+                              continue
+                      if keyword_match:
+                          break
+              if not keyword_match:
+                  continue
               for branch in branches:
                   repo_url = f"https://raw.githubusercontent.com/{repo['full_name']}/{branch}/repo.json"
                   try:
@@ -116,19 +137,19 @@ jobs:
                           continue
                       verified.append({"repository": repo["full_name"], "repo_url": repo_url,
                                        "plugin_lists": len(valid_lists)})
-                      if repo_url not in existing_urls:
-                          label = repo["full_name"]
-                          with open("sumber.txt", "a", encoding="utf-8") as f:
-                              f.write(f"\nGitHub discovery - {label}:\n{repo_url}\n")
-                          existing_repo_ids.add(full_name)
-                          added.append({"repository": label, "repo_url": repo_url,
-                                        "plugin_lists": len(valid_lists)})
+                      label = repo["full_name"]
+                      with open("sumber.txt", "a", encoding="utf-8") as f:
+                          f.write(f"\nGitHub discovery - {label}:\n{repo_url}\n")
+                      existing_repo_ids.add(full_name)
+                      added.append({"repository": label, "repo_url": repo_url,
+                                    "plugin_lists": len(valid_lists)})
                       break
                   except Exception:
                       continue
 
           summary = {
               "search_candidates": len(found_repositories),
+              "readme_keyword_matches": readme_matches,
               "verified_repositories": verified,
               "new_sources_added": added,
               "search_errors": search_errors,
