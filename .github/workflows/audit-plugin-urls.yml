@@ -46,6 +46,30 @@ jobs:
 
           ALLOWED_LANGUAGES = {"id", "en"}
           ALLOWED_CATEGORIES = {"Anime & Donghua", "Film & Serial", "TV & Live", "Dokumenter", "Musik", "Lainnya"}
+          ADULT_NAME_TERMS = (
+              "porn", "porno", "bokep", "hentai", "xxx", "erotic", "adult", "nsfw",
+              "jav", "xhamster", "xvideos", "porhub", "pornhub", "missav", "redtube",
+              "sex", "sext", "nude", "nudity", "onlyfans", "rule34", "nekopoi",
+          )
+          def is_adult_name(*values):
+              import re
+              for value in values:
+                  raw = str(value or "").casefold()
+                  compact = re.sub(r"[^a-z0-9]+", "", raw)
+                  for term in ADULT_NAME_TERMS:
+                      if term == "sex":
+                          if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
+                              return True
+                      elif term in compact:
+                          return True
+              return False
+
+          with open("blokir-dewasa.json", "r", encoding="utf-8") as f:
+              adult_block_data = json.load(f)
+          if not isinstance(adult_block_data, dict) or not isinstance(adult_block_data.get("urls"), list):
+              raise SystemExit("blokir-dewasa.json rusak; filter nama dewasa dibatalkan.")
+          adult_block_urls = {str(x).strip() for x in adult_block_data["urls"] if str(x).strip()}
+          adult_name_removed = 0
           with open("provider_map.json", "r", encoding="utf-8") as f:
               provider_map = json.load(f)
           if not isinstance(provider_map, dict) or provider_map.get("schemaVersion") != 1:
@@ -83,9 +107,18 @@ jobs:
                       raise SystemExit(f"kategori tidak valid pada nomor {number}: {categories}")
                   if len(categories) != len(set(categories)):
                       raise SystemExit(f"kategori duplikat pada nomor {number}")
+                  if is_adult_name(name, row["internalName"]):
+                      adult_block_urls.add(url)
+                      adult_name_removed += 1
+                      continue
                   if url in seen_urls:
                       raise SystemExit(f"URL provider duplikat: {url}")
                   seen_numbers.add(number); seen_urls.add(url); by_url[url] = row; rows.append(row)
+          adult_block_data["urls"] = sorted(adult_block_urls)
+          adult_block_data["reason"] = "Pengecualian permanen plugin NSFW atau nama provider terindikasi konten dewasa; entri tidak dimasukkan kembali dari sumber."
+          with open("blokir-dewasa.json", "w", encoding="utf-8") as f:
+              json.dump(adult_block_data, f, ensure_ascii=False, indent=2)
+              f.write("\n")
           if not rows:
               raise SystemExit("list_provider.txt tidak memiliki provider aktif")
           control = {"schemaVersion": 1, "nextNomor": int(provider_map.get("nextNomor", 1)), "providers": rows}
@@ -103,6 +136,12 @@ jobs:
                   raise SystemExit("plugins.json berisi entri bukan objek")
               url = str(plugin.get("url", "")).strip()
               row = by_url.get(url)
+              if is_adult_name(plugin.get("name"), plugin.get("internalName")):
+                  adult_block_urls.add(url)
+                  adult_name_removed += 1
+                  continue
+              if url in adult_block_urls:
+                  continue
               if row:
                   if plugin.get("name") != row["nama"]:
                       plugin["name"] = row["nama"]; updated += 1
@@ -119,10 +158,16 @@ jobs:
               raise SystemExit("Duplikasi URL di plugins.json; perubahan dibatalkan")
           with open("plugins.json", "w", encoding="utf-8") as f:
               json.dump(retained, f, ensure_ascii=False, indent=2); f.write("\n")
+          adult_block_data["urls"] = sorted(adult_block_urls)
+          with open("blokir-dewasa.json", "w", encoding="utf-8") as f:
+              json.dump(adult_block_data, f, ensure_ascii=False, indent=2)
+              f.write("\n")
           matched = sum(1 for url in by_url if any(str(x.get("url", "")).strip() == url for x in retained))
           print(f"Provider sebelum filter: {before}")
           print(f"Provider setelah filter id/en: {len(retained)}")
           print(f"Perubahan nama/bahasa diterapkan: {updated}")
+          print(f"Provider diblokir berdasarkan nama dewasa: {adult_name_removed}")
+          print(f"URL dalam blokir-dewasa.json: {len(adult_block_urls)}")
           print(f"Baris kontrol cocok dengan katalog: {matched}/{len(rows)}")
           print("Kategori dioverride di kategori.json; tvTypes CloudStream tidak ditimpa.")
           PY
@@ -376,7 +421,26 @@ jobs:
               if str(entry.get("url", "") if isinstance(entry, dict) else entry).strip()
           }
 
+          ADULT_NAME_TERMS = (
+              "porn", "porno", "bokep", "hentai", "xxx", "erotic", "adult", "nsfw",
+              "jav", "xhamster", "xvideos", "pornhub", "missav", "redtube",
+              "sex", "sext", "nude", "nudity", "onlyfans", "rule34", "nekopoi",
+          )
+          def is_adult_name(*values):
+              for value in values:
+                  raw = str(value or "").casefold()
+                  compact = re.sub(r"[^a-z0-9]+", "", raw)
+                  for term in ADULT_NAME_TERMS:
+                      if term == "sex":
+                          if compact.startswith("sex") or re.search(r"(^|[^a-z0-9])sex([^a-z0-9]|$)", raw):
+                              return True
+                      elif term in compact:
+                          return True
+              return False
+
           def is_nsfw(item):
+              if is_adult_name(item.get("name"), item.get("internalName")):
+                  return True
               values = item.get("tvTypes", []) if isinstance(item, dict) else []
               if isinstance(values, str):
                   values = [values]
@@ -389,6 +453,13 @@ jobs:
               )
 
           before_filter_count = len(plugins)
+          adult_name_detected_count = 0
+          for item in plugins + archive:
+              url = str(item.get("url", "")).strip()
+              if url and is_adult_name(item.get("name"), item.get("internalName")):
+                  if url not in blocked_urls:
+                      adult_name_detected_count += 1
+                  blocked_urls.add(url)
           plugins = [item for item in plugins if str(item.get("url", "")).strip() not in blocked_urls and str(item.get("url", "")).strip() not in blocked_quality_urls and not is_nsfw(item)]
           removed_existing_count = before_filter_count - len(plugins)
           archive = [item for item in archive if str(item.get("url", "")).strip() not in blocked_urls and str(item.get("url", "")).strip() not in blocked_quality_urls and not is_nsfw(item)]
@@ -418,7 +489,7 @@ jobs:
 
           report = []
           report.append(f"- FILTER BAHASA: {report_language_removed} entri non-id/en atau tanpa bahasa dikeluarkan; hanya id/en diterima.")
-          report.append(f"- FILTER DEWASA: {removed_existing_count} entri NSFW dikeluarkan dari katalog; {len(blocked_urls)} URL berada dalam daftar blokir permanen.")
+          report.append(f"- FILTER DEWASA: {removed_existing_count} entri dikeluarkan dari katalog (metadata NSFW/nama provider); {adult_name_detected_count} URL baru terdeteksi dari nama; total {len(blocked_urls)} URL dalam daftar blokir permanen.")
           report.append(f"- FILTER KUALITAS: {len(blocked_quality_urls)} URL ditolak permanen karena gagal validasi statis.")
           discovery = load_json("discovery-summary.json", dict)
           report.append(f"- DISCOVERY: {discovery.get('search_candidates', 0)} kandidat, {len(discovery.get('verified_repositories', []))} repo Cloudstream Indonesia terverifikasi, {len(discovery.get('new_sources_added', []))} sumber baru ditambahkan.")
@@ -571,7 +642,7 @@ jobs:
                              ", ".join(sorted(legacy_name_collisions)))
 
           blocked_data["urls"] = sorted(blocked_urls)
-          blocked_data["reason"] = "Pengecualian permanen plugin NSFW; entri tidak dimasukkan kembali dari sumber."
+          blocked_data["reason"] = "Pengecualian permanen plugin NSFW atau nama provider terindikasi konten dewasa; entri tidak dimasukkan kembali dari sumber."
           save_json("blokir-dewasa.json", blocked_data)
           save_json("plugins.json", plugins)
           save_json("hapus.txt", archive)
