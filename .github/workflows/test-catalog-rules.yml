@@ -1,0 +1,29 @@
+name: Test Cloudstream Catalog Rules
+
+on:
+  pull_request:
+    paths:
+      - "catalog_rules.py"
+      - "tests/test_catalog_rules.py"
+      - ".github/workflows/audit-plugin-urls.yml"
+      - "list_provider.txt"
+  push:
+    branches: [main]
+    paths:
+      - "catalog_rules.py"
+      - "tests/test_catalog_rules.py"
+      - ".github/workflows/audit-plugin-urls.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test catalog normalization and adult filtering
+        run: python -m unittest discover -s tests -p "test_catalog_rules.py" -v
