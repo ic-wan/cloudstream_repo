@@ -59,14 +59,14 @@ Alur kerja:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-26 09:56:36 WIB**
+- Terakhir dijalankan: **2026-12-26 10:07:39 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
 - Plugin aktif di katalog: **492**
-- Repo sumber baru ditemukan: **44**
+- Repo sumber baru ditemukan: **0**
 - Arsip plugin tidak aktif: **10**
 - Dipindahkan ke hapus.txt: **0**
 - Dipulihkan dari hapus.txt: **0**
-- Plugin baru dari sumber: **136**
+- Plugin baru dari sumber: **0**
 - Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **2**
 - Daftar sumber gagal dibaca: **12**
 
@@ -78,11 +78,11 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2026-12-26 09:56:41 WIB**
+- Pemeriksaan terakhir: **2026-12-26 10:07:45 WIB**
 - Sinkronisasi katalog: **SUCCESS**
 - Quality gate: **SUCCESS — ADA TEMUAN**
 - Status keseluruhan: **PERLU PERHATIAN**
-- [Detail GitHub Actions run #51886810042](https://github.com/ic-wan/cloudstream_repo/actions/runs/51886810042)
+- [Detail GitHub Actions run #51888016601](https://github.com/ic-wan/cloudstream_repo/actions/runs/51888016601)
 - [Indeks kategori setiap URL](kategori.json)
 
 **Hasil pemeriksaan kualitas terakhir:**
@@ -90,7 +90,7 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 - Lulus validasi statis: **490**
 - Gagal validasi statis: **2**
 - Peringatan metadata: **106**
-- Perbaikan metadata: **3**
+- Perbaikan metadata: **0**
 - Konflik provider: **5**
 - Duplikat identik dibersihkan: **0**
 - URL dikategorikan: **492**
