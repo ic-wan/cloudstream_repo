@@ -651,12 +651,12 @@ jobs:
           unknown_tv_types = set()
           for item in plugins:
               raw_types = item.get("tvTypes")
-              if isinstance(raw_types, list):
-                  original_types = [str(value).strip() for value in raw_types if str(value).strip()]
-              elif isinstance(raw_types, str):
-                  original_types = [value.strip() for value in re.split(r"[,;|]", raw_types) if value.strip()]
-              else:
-                  original_types = []
+              raw_values = raw_types if isinstance(raw_types, list) else ([raw_types] if isinstance(raw_types, str) else [])
+              original_types = []
+              for raw_value in raw_values:
+                  original_types.extend(
+                      part.strip() for part in re.split(r"[,;|]", str(raw_value)) if part.strip()
+                  )
               assigned = set()
               unknown = []
               for value in original_types:
