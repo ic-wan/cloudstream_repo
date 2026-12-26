@@ -98,7 +98,7 @@ jobs:
           if len(urls) != len(set(urls)):
               raise SystemExit("Duplikasi URL di plugins.json; perubahan dibatalkan")
           with open("plugins.json", "w", encoding="utf-8") as f:
-              json.dump(retained, f, ensure_ascii=False, indent=2); f.write("\\n")
+              json.dump(retained, f, ensure_ascii=False, indent=2); f.write("\n")
           matched = sum(1 for url in by_url if any(str(x.get("url", "")).strip() == url for x in retained))
           print(f"Provider sebelum filter: {before}")
           print(f"Provider setelah filter id/en: {len(retained)}")
@@ -839,7 +839,7 @@ jobs:
               })
           category_document = {
               "schemaVersion": 1,
-              "description": "Indeks kategori konten terstandardisasi per URL. Sumber klasifikasi: tvTypes pada plugins.json; metadata asli tidak diubah.",
+              "description": "Indeks kategori konten terstandardisasi per URL. Kategori dapat dioverride melalui list_provider.json; tvTypes asli pada plugins.json tidak diubah.",
               "categories": [{"name": name, "urlCount": category_counts[name]} for name in CATEGORY_ORDER],
               "urlCount": len(category_index),
               "needsReviewCount": category_review_count,
@@ -978,7 +978,7 @@ jobs:
           provider_control["nextNomor"] = next_number
           provider_control["providers"] = sorted(final_rows, key=lambda row: int(row["nomor"]))
           with open("list_provider.json", "w", encoding="utf-8") as f:
-              json.dump(provider_control, f, ensure_ascii=False, indent=2); f.write("\\n")
+              json.dump(provider_control, f, ensure_ascii=False, indent=2); f.write("\n")
           print(f"Daftar kontrol provider diperbarui: {len(final_rows)} provider; nomor berikutnya {next_number}.")
 
           result = {
