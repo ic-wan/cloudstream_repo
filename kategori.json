@@ -4,27 +4,15 @@
   "categories": [
     {
       "name": "Anime & Donghua",
-      "urlCount": 331
+      "urlCount": 328
     },
     {
       "name": "Film & Serial",
-      "urlCount": 413
+      "urlCount": 432
     },
     {
-      "name": "Drama Asia",
-      "urlCount": 153
-    },
-    {
-      "name": "Kartun & Animasi",
-      "urlCount": 50
-    },
-    {
-      "name": "TV Live",
+      "name": "TV & Live",
       "urlCount": 52
-    },
-    {
-      "name": "Live & Olahraga",
-      "urlCount": 0
     },
     {
       "name": "Dokumenter",
@@ -35,15 +23,11 @@
       "urlCount": 2
     },
     {
-      "name": "Dewasa",
-      "urlCount": 189
-    },
-    {
       "name": "Lainnya",
       "urlCount": 46
     }
   ],
-  "urlCount": 848,
+  "urlCount": 660,
   "needsReviewCount": 46,
   "items": [
     {
@@ -52,7 +36,7 @@
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/AnichinProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -83,7 +67,7 @@
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/AnimexinProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -112,7 +96,7 @@
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/DonghubProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -128,8 +112,7 @@
       "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/cloudstream-extensions-uwu/builds/DubbindoProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -145,8 +128,7 @@
       "name": "Filmlokal",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Filmlokal.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -161,7 +143,7 @@
       "name": "Footballia",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Footballia.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -187,7 +169,7 @@
       "name": "IndoTV",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/IndoTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -201,8 +183,7 @@
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Indomax.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -218,8 +199,7 @@
       "name": "Kawanfilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Kawanfilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -234,8 +214,7 @@
       "name": "KlikXXi",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/KlikXXi.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -250,8 +229,7 @@
       "name": "LayarWarna",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarWarna.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -266,8 +244,7 @@
       "name": "MidasXXi",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/MidasXXi.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -282,8 +259,7 @@
       "name": "Ngefilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Ngefilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -328,8 +304,7 @@
       "name": "Sarangfilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Sarangfilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -344,8 +319,7 @@
       "name": "Savefilm",
       "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Savefilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -420,7 +394,7 @@
       "name": "KissKH",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/KissKH.cs3",
       "categories": [
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -433,8 +407,7 @@
       "name": "LayarAsiaProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarAsiaProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -478,8 +451,7 @@
       "name": "DrakoridProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DrakoridProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -524,7 +496,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/AnichinMoe.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -646,7 +618,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Animesalt.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -751,8 +723,7 @@
       "name": "Cinemax21Provider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Cinemax21Provider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -769,8 +740,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi",
         "Lainnya"
       ],
       "originalTvTypes": [
@@ -837,7 +806,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Donghub.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -852,8 +821,7 @@
       "name": "DracinSI",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DracinSI.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -869,8 +837,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Drakor.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -886,8 +853,7 @@
       "name": "DuniaFilm21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/DuniaFilm21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -903,8 +869,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Dutamovie.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -936,8 +901,7 @@
       "name": "Film21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Film21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -967,8 +931,7 @@
       "name": "Filmkita",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Filmkita.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -998,8 +961,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/FreeReels.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1043,8 +1005,7 @@
       "name": "GudangFilm",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/GudangFilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1075,8 +1036,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/IdlixProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1113,8 +1073,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/JuraganFilm.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1160,8 +1119,7 @@
       "name": "Kissasian",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Kissasian.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1220,8 +1178,7 @@
       "name": "LayarKacaProvider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/LayarKacaProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1264,8 +1221,7 @@
       "name": "MovieOn21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/MovieOn21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1280,8 +1236,7 @@
       "name": "NgeFilm21Provider",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NgeFilm21Provider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1311,8 +1266,7 @@
       "name": "Nomat",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Nomat.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1356,8 +1310,7 @@
       "name": "NontonDrakor",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/NontonDrakor.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1372,8 +1325,7 @@
       "name": "Oppadrama",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Oppadrama.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1475,8 +1427,7 @@
       "name": "SaveFilm21",
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SaveFilm21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1492,8 +1443,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SontolFilmProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1510,8 +1460,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/SoraStream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1528,9 +1477,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/StreamPlay.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -1563,7 +1510,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/ToonHub.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1579,7 +1526,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Toonstream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -1625,8 +1572,7 @@
       "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/master/Provider/Moviebox.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -1710,19 +1656,6 @@
       "needsReview": false
     },
     {
-      "internalName": "Hanime",
-      "name": "Hanime",
-      "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Hanime.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Idlix",
       "name": "Idlix",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Idlix.cs3",
@@ -1771,8 +1704,7 @@
       "name": "LayarAsia",
       "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LayarAsia.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -1808,19 +1740,6 @@
         "Anime",
         "Movie",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Nekopoi",
-      "name": "Nekopoi",
-      "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Nekopoi.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -1908,19 +1827,6 @@
       "originalTvTypes": [
         "Movie",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SemiRebahin",
-      "name": "SemiRebahin",
-      "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/SemiRebahin.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -2016,8 +1922,7 @@
       "url": "https://raw.githubusercontent.com/kagemdhamel/CSIndo/builds/Dubbindo.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2081,19 +1986,6 @@
       ],
       "originalTvTypes": [
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "IndoAV",
-      "name": "IndoAV",
-      "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/cloudstream-indoav/main/IndoAV12.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -2180,8 +2072,7 @@
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderDutamovie21.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2197,8 +2088,7 @@
       "name": "ProviderIndoDrama21",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderIndoDrama21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2213,8 +2103,7 @@
       "name": "ProviderLayarKaca21",
       "url": "https://github.com/byimam2nd/oce/releases/download/v5.1.0/ProviderLayarKaca21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2295,19 +2184,6 @@
         "AnimeMovie",
         "OVA",
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "NekopoiProvider",
-      "name": "NekopoiProvider",
-      "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/NekopoiProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -2407,8 +2283,7 @@
       "name": "DramaQu",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/DramaQu.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2433,19 +2308,6 @@
       "needsReview": false
     },
     {
-      "internalName": "Minioppai",
-      "name": "Minioppai",
-      "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "NontonAnimeID",
       "name": "NontonAnimeID",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
@@ -2465,25 +2327,11 @@
       "name": "NontonDrama",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Allpornstream",
-      "name": "Allpornstream",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Allpornstream.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -2531,19 +2379,6 @@
       "needsReview": false
     },
     {
-      "internalName": "AZNude",
-      "name": "AZNude",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/AZNude.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "BstationProvider",
       "name": "BstationProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/BstationProvider.cs3",
@@ -2576,8 +2411,7 @@
       "name": "Dramabox",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Dramabox.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -2591,8 +2425,7 @@
       "name": "DramaIdProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/DramaIdProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2607,8 +2440,7 @@
       "name": "FilmApik",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FilmApik.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2619,51 +2451,11 @@
       "needsReview": false
     },
     {
-      "internalName": "FitNakedGirls",
-      "name": "FitNakedGirls",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FitNakedGirls.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FreePornVideos",
-      "name": "FreePornVideos",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FreePornVideos.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FreeUsePorn",
-      "name": "FreeUsePorn",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/FreeUsePorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Fufafilm",
       "name": "Fufafilm",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Fufafilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2689,84 +2481,6 @@
       "needsReview": false
     },
     {
-      "internalName": "Hahomoe",
-      "name": "Hahomoe",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Hahomoe.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Happy2hub",
-      "name": "Happy2hub",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Happy2hub.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HeavyR",
-      "name": "HeavyR",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HeavyR.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HentaiCity",
-      "name": "HentaiCity",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiCity.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HentaiCop",
-      "name": "HentaiCop",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiCop.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HentaiWorld",
-      "name": "HentaiWorld",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/HentaiWorld.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Hidoristream",
       "name": "Hidoristream",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Hidoristream.cs3",
@@ -2782,25 +2496,11 @@
       "needsReview": false
     },
     {
-      "internalName": "Indo18",
-      "name": "Indo18",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Indo18.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "IndoDrama21",
       "name": "IndoDrama21",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/IndoDrama21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2811,143 +2511,12 @@
       "needsReview": false
     },
     {
-      "internalName": "IndoMax21Provider",
-      "name": "IndoMax21Provider",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/IndoMax21Provider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "InternetChicks",
-      "name": "InternetChicks",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/InternetChicks.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavFC",
-      "name": "JavFC",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavFC.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavGuru",
-      "name": "JavGuru",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavGuru.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JAVHd",
-      "name": "JAVHd",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JAVHd.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavHey",
-      "name": "JavHey",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavHey.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JavHeyProvider",
-      "name": "JavHeyProvider",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/JavHeyProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Javtiful",
-      "name": "Javtiful",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Javtiful.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Javx",
-      "name": "Javx",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Javx.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "KingBokep",
-      "name": "KingBokep",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KingBokep.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "KisskhProvider",
       "name": "KisskhProvider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KisskhProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -2964,8 +2533,7 @@
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KitanontonProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -2977,38 +2545,11 @@
       "needsReview": false
     },
     {
-      "internalName": "KRX18",
-      "name": "KRX18",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/KRX18.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Mangoporn",
-      "name": "Mangoporn",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Mangoporn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Melolo",
       "name": "Melolo",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melolo.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3022,26 +2563,12 @@
       "name": "Melongmovie",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Melongmovie.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
         "TvSeries",
         "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "MissAv",
-      "name": "MissAv",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/MissAv.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -3062,25 +2589,11 @@
       "needsReview": false
     },
     {
-      "internalName": "NoodleMagazineProvider",
-      "name": "NoodleMagazineProvider",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/NoodleMagazineProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "OneTouchTV",
       "name": "OneTouchTV",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/OneTouchTV.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3090,168 +2603,11 @@
       "needsReview": false
     },
     {
-      "internalName": "Perverzija",
-      "name": "Perverzija",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Perverzija.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pimpbunny",
-      "name": "Pimpbunny",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pimpbunny.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PODJAV",
-      "name": "PODJAV",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PODJAV.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Porn00",
-      "name": "Porn00",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porn00.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Porn36",
-      "name": "Porn36",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porn36.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PornHat",
-      "name": "PornHat",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornHat.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pornhoarder",
-      "name": "Pornhoarder",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornhoarder.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pornhub",
-      "name": "Pornhub",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornhub.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PornOne",
-      "name": "PornOne",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornOne.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pornslash",
-      "name": "Pornslash",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pornslash.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Porntrex",
-      "name": "Porntrex",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Porntrex.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PornWatch",
-      "name": "PornWatch",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/PornWatch.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Pusatfilm21Provider",
       "name": "Pusatfilm21Provider",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Pusatfilm21Provider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3267,8 +2623,7 @@
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Sflix.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3284,8 +2639,7 @@
       "name": "SobatKeren21",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/SobatKeren21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3311,19 +2665,6 @@
       "needsReview": false
     },
     {
-      "internalName": "TrendyPorn",
-      "name": "TrendyPorn",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TrendyPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "TVTokusatsuIndo",
       "name": "TVTokusatsuIndo",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/TVTokusatsuIndo.cs3",
@@ -3342,7 +2683,7 @@
       "name": "WatchWrestling",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/WatchWrestling.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -3367,38 +2708,11 @@
       "needsReview": false
     },
     {
-      "internalName": "Xhamster",
-      "name": "Xhamster",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/Xhamster.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XNXX",
-      "name": "XNXX",
-      "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/XNXX.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "XSMovies",
       "name": "XSMovies",
       "url": "https://raw.githubusercontent.com/verozadi1/CloudXPro/builds/XSMovies.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3427,7 +2741,7 @@
       "name": "IndonesiaTv",
       "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/IndonesiaTV/IndonesiaTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -3440,8 +2754,7 @@
       "name": "Nontonfilm",
       "url": "https://raw.githubusercontent.com/vsckky/vsc/main/extension/Nontonfilm/Nontonfilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -3496,401 +2809,11 @@
       "needsReview": false
     },
     {
-      "internalName": "BadTv",
-      "name": "BadTv",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/BadTv.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Beeg",
-      "name": "Beeg",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Beeg.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Coomer",
-      "name": "Coomer",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Coomer.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Cumlouder",
-      "name": "Cumlouder",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Cumlouder.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "DirtyShip",
-      "name": "DirtyShip",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/DirtyShip.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "ePawg",
-      "name": "ePawg",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/ePawg.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "EPorner",
-      "name": "EPorner",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/EPorner.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Girlsswallowed",
-      "name": "Girlsswallowed",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Girlsswallowed.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Horny69",
-      "name": "Horny69",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Horny69.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HQPorner",
-      "name": "HQPorner",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/HQPorner.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Kopeda",
-      "name": "Kopeda",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Kopeda.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Koreaye",
-      "name": "Koreaye",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Koreaye.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "LatestPornVideo",
-      "name": "LatestPornVideo",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/LatestPornVideo.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Maheir",
-      "name": "Maheir",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Maheir.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "MilfNut",
-      "name": "MilfNut",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/MilfNut.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Notmik",
-      "name": "Notmik",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Notmik.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "RouVideo",
-      "name": "RouVideo",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/RouVideo.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Rusporn",
-      "name": "Rusporn",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Rusporn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SimpCity",
-      "name": "SimpCity",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/SimpCity.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TurkHub",
-      "name": "TurkHub",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/TurkHub.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TurkifsaBlog",
-      "name": "TurkifsaBlog",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/TurkifsaBlog.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TurkPorno",
-      "name": "TurkPorno",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/TurkPorno.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "UnusualPornX",
-      "name": "UnusualPornX",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/UnusualPornX.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XChina",
-      "name": "XChina",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/XChina.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XMoviesForYou",
-      "name": "XMoviesForYou",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/XMoviesForYou.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XXXTime",
-      "name": "XXXTime",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/XXXTime.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "YouJizz",
-      "name": "YouJizz",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/YouJizz.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Youperv",
-      "name": "Youperv",
-      "url": "https://raw.githubusercontent.com/dhamarar/cloudrepo/builds/Youperv.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FilmSemi",
-      "name": "FilmSemi",
-      "url": "https://raw.githubusercontent.com/diioradhitya/CS3xHermesAdult/main/builds/FilmSemi.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PodJavProvider",
-      "name": "PodJavProvider",
-      "url": "https://raw.githubusercontent.com/diioradhitya/CS3xHermesAdult/main/builds/PodJavProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "IndonesianIPTVProvider",
       "name": "IndonesianIPTVProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/IPTV-extension/builds/IndonesianIPTVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -3918,8 +2841,7 @@
       "name": "DrachinProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/DrachinProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3948,8 +2870,7 @@
       "name": "MoviePedia21Provider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/MoviePedia21Provider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3964,8 +2885,7 @@
       "name": "OneTouchTVProvider",
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/OneTouchTVProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -3981,8 +2901,7 @@
       "url": "https://raw.githubusercontent.com/Gintama4141/MWK-extension/builds/TorraStreamProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -3990,84 +2909,6 @@
         "AsianDrama",
         "TvSeries",
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Bokep31Provider",
-      "name": "Bokep31Provider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/Bokep31Provider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "BokepIndohProvider",
-      "name": "BokepIndohProvider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/BokepIndohProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "KimcilOnlyProvider",
-      "name": "KimcilOnlyProvider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/KimcilOnlyProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "KingBokepProvider",
-      "name": "KingBokepProvider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/KingBokepProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Kura21Provider",
-      "name": "Kura21Provider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/Kura21Provider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "OnlyBokepProvider",
-      "name": "OnlyBokepProvider",
-      "url": "https://raw.githubusercontent.com/Gintama4141/NFSW-extension/builds/OnlyBokepProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -4122,7 +2963,7 @@
       "name": "TwitchProvider",
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -4136,7 +2977,7 @@
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3",
       "categories": [
         "Film & Serial",
-        "TV Live",
+        "TV & Live",
         "Lainnya"
       ],
       "originalTvTypes": [
@@ -4165,8 +3006,7 @@
       "name": "AllMovieLandProvider",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4270,7 +3110,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4286,7 +3126,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4302,7 +3142,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4473,8 +3313,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Bollyflix.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4562,7 +3401,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4735,7 +3574,7 @@
       "name": "IPTVPlayer",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -4749,9 +3588,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -4770,8 +3607,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4788,7 +3624,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kartoons.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -4819,8 +3655,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4868,8 +3703,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -4957,8 +3791,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MoviesDrive.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -4975,8 +3808,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -5036,8 +3868,7 @@
       "name": "OHLI24",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5096,7 +3927,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -5111,7 +3942,7 @@
       "name": "PublicSportsIPTV",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5124,7 +3955,7 @@
       "name": "QuickIPTV",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5153,7 +3984,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AnimeMovie",
@@ -5183,8 +4014,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5245,9 +4075,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5278,7 +4106,7 @@
       "name": "ToonTales",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
       "categories": [
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon"
@@ -5291,7 +4119,7 @@
       "name": "Topcartoons",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
       "categories": [
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon"
@@ -5319,8 +4147,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -5352,8 +4179,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -5369,7 +4195,7 @@
       "name": "Vistaar",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5398,9 +4224,7 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5478,8 +4302,7 @@
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -5539,7 +4362,7 @@
       "name": "CalcioStreaming",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/CalcioStreaming.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5569,7 +4392,7 @@
       "name": "IPTV",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/IPTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5599,7 +4422,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Kartun & Animasi",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -5621,8 +4443,7 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
-        "TV Live",
+        "TV & Live",
         "Lainnya"
       ],
       "originalTvTypes": [
@@ -5647,7 +4468,6 @@
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamingCommunity.cs3",
       "categories": [
         "Film & Serial",
-        "Kartun & Animasi",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -5664,7 +4484,7 @@
       "name": "TV",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/TV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5677,7 +4497,7 @@
       "name": "Vavoo",
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/Vavoo.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -5721,7 +4541,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/BambooUAProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5735,8 +4555,7 @@
       "name": "CikavaIdeyaProvider",
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/CikavaIdeyaProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon",
@@ -5764,8 +4583,7 @@
       "name": "DoramyWorldProvider",
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/DoramyWorldProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -5780,8 +4598,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinostrainProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -5798,8 +4615,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinoTronProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon",
@@ -5815,8 +4631,7 @@
       "name": "KinoVezhaProvider",
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinoVezhaProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon",
@@ -5832,8 +4647,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KlonTVProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5849,8 +4663,7 @@
       "name": "SerialnoProvider",
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SerialnoProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon",
@@ -5880,8 +4693,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UAFlixProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5898,8 +4710,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UaKinoCXProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5916,8 +4727,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UakinoProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5934,8 +4744,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UASerialsProProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -5952,9 +4761,7 @@
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UFDubProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -6026,7 +4833,7 @@
       "name": "BdixBdipTV",
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixBdipTV.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6041,8 +4848,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi",
         "Dokumenter",
         "Lainnya"
       ],
@@ -6069,8 +4874,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
-        "Kartun & Animasi",
         "Dokumenter",
         "Lainnya"
       ],
@@ -6090,67 +4893,6 @@
       "needsReview": true
     },
     {
-      "internalName": "CineDoze",
-      "name": "CineDoze",
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/CineDoze.cs3",
-      "categories": [
-        "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW",
-        "Movie",
-        "TvSeries",
-        "Anime",
-        "AnimeMovie",
-        "AsianDrama"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "EmwBD",
-      "name": "EmwBD",
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/EmwBD.cs3",
-      "categories": [
-        "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "AnimeMovie",
-        "AsianDrama",
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Mlsbd",
-      "name": "Mlsbd",
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/Mlsbd.cs3",
-      "categories": [
-        "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW",
-        "Movie",
-        "TvSeries",
-        "AnimeMovie",
-        "AsianDrama"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "MoviPK",
       "name": "MoviPK",
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
@@ -6165,43 +4907,11 @@
       "needsReview": false
     },
     {
-      "internalName": "Mp4Moviez",
-      "name": "Mp4Moviez",
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/Mp4Moviez.cs3",
-      "categories": [
-        "Film & Serial",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TheMoviesFlix",
-      "name": "TheMoviesFlix",
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
-      "categories": [
-        "Film & Serial",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Streamed",
       "name": "Streamed",
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6214,7 +4924,7 @@
       "name": "AK47SportsProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6298,7 +5008,7 @@
       "name": "ClownIPTVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/ClownIPTVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6311,7 +5021,7 @@
       "name": "CrexiFyProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6324,7 +5034,7 @@
       "name": "CricifyProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6337,7 +5047,7 @@
       "name": "DaddyLiveProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DaddyLiveProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6377,7 +5087,7 @@
       "name": "EasyPlayProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EasyPlayProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6403,7 +5113,7 @@
       "name": "GeeSportsProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6432,8 +5142,7 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/HDrezkaProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -6449,7 +5158,7 @@
       "name": "JioTVPlusProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/JioTVPlusProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6477,7 +5186,7 @@
       "name": "LivXowProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/LivXowProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6490,7 +5199,7 @@
       "name": "M3UPlaylistPlayerProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/M3UPlaylistPlayerProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6504,8 +5213,7 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6536,8 +5244,7 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6580,7 +5287,7 @@
       "name": "NTVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/NTVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6607,7 +5314,7 @@
       "name": "PlayFyProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayFyProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6620,7 +5327,7 @@
       "name": "PlayZTVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6633,7 +5340,7 @@
       "name": "PPVProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PPVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6646,7 +5353,7 @@
       "name": "RadioIndiaProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/RadioIndiaProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6660,8 +5367,7 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -6678,7 +5384,7 @@
       "name": "SKTechProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SKTechProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6705,7 +5411,7 @@
       "name": "SportzxProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6774,7 +5480,7 @@
       "name": "TamilUltraProvider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/TamilUltraProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -6788,8 +5494,7 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -6923,7 +5628,7 @@
       "name": "Doramas",
       "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/Doramas.cs3",
       "categories": [
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -7010,7 +5715,6 @@
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/GuardaPlay.cs3",
       "categories": [
         "Film & Serial",
-        "Kartun & Animasi",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -7027,8 +5731,7 @@
       "name": "GuardaSerie",
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/GuardaSerie.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -7042,7 +5745,7 @@
       "name": "Huhu",
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/Huhu.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -7070,7 +5773,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Kartun & Animasi",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -7179,7 +5881,7 @@
       "name": "AngulismoTvProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AngulismoTvProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -7233,7 +5935,7 @@
       "name": "CablevisionHdProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CablevisionHdProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -7345,7 +6047,7 @@
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DisneyPlusProvider.cs3",
       "categories": [
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Movie",
@@ -7375,7 +6077,7 @@
       "name": "DoramasFlixProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
       "categories": [
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -7388,7 +6090,7 @@
       "name": "DoramasYTProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasYTProvider.cs3",
       "categories": [
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -7443,8 +6145,7 @@
       "name": "LACartoonsProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LACartoonsProvider.cs3",
       "categories": [
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoons",
@@ -7588,8 +6289,7 @@
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SoloLatinoProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -7605,7 +6305,7 @@
       "name": "SportsBiteProvider",
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SportsBiteProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -7650,22 +6350,6 @@
       "originalTvTypes": [
         "Movie",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SkymoviesHD",
-      "name": "SkymoviesHD",
-      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/SkymoviesHD.cs3",
-      "categories": [
-        "Film & Serial",
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -7755,7 +6439,7 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Movie",
@@ -7788,8 +6472,7 @@
       "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX-v38.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -8015,7 +6698,7 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeWorldIndia.cs3",
       "categories": [
         "Anime & Donghua",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -8092,7 +6775,7 @@
       "name": "DamiTVProvider",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -8105,7 +6788,7 @@
       "name": "EliteStreams",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/EliteStreams.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -8165,7 +6848,7 @@
       "name": "LIVETVProvider",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -8212,8 +6895,7 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Nepu.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -8249,7 +6931,7 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
       "categories": [
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Movie",
@@ -8324,8 +7006,7 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RareAnimesIndia.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Anime",
@@ -8342,8 +7023,7 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Toonix.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Kartun & Animasi"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Cartoon",
@@ -8761,8 +7441,7 @@
       "name": "HindiDrama",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v10.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -8793,7 +7472,7 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Movie",
@@ -8811,7 +7490,7 @@
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
       "categories": [
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live",
@@ -8826,7 +7505,7 @@
       "name": "BB Live",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -9436,8 +8115,7 @@
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -9454,8 +8132,7 @@
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SDmovies.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -9473,8 +8150,7 @@
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -9492,8 +8168,7 @@
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -9612,19 +8287,6 @@
       "needsReview": false
     },
     {
-      "internalName": "C51CGProvider",
-      "name": "C51CGProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/C51CGProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "ChikiAni2dProvider",
       "name": "ChikiAni2dProvider",
       "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/ChikiAni2dProvider.cs3",
@@ -9663,19 +8325,6 @@
         "AnimeMovie",
         "Movie",
         "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "CoomerVideo",
-      "name": "CoomerVideo",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/CoomerVideo.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -9724,32 +8373,6 @@
       "needsReview": false
     },
     {
-      "internalName": "KanAVProvider",
-      "name": "KanAVProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/KanAVProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "LeakPornerProvider",
-      "name": "LeakPornerProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/LeakPornerProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "LuciferDonghuaProvider",
       "name": "LuciferDonghuaProvider",
       "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/LuciferDonghuaProvider.cs3",
@@ -9758,19 +8381,6 @@
       ],
       "originalTvTypes": [
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "MadouVideo",
-      "name": "MadouVideo",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/MadouVideo.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -9803,19 +8413,6 @@
       "needsReview": false
     },
     {
-      "internalName": "MrdsProvider",
-      "name": "MrdsProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/MrdsProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "NarulDonghua",
       "name": "NarulDonghua",
       "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/NarulDonghua.cs3",
@@ -9826,45 +8423,6 @@
       "originalTvTypes": [
         "Anime",
         "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PimpBunnyProvider",
-      "name": "PimpBunnyProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/PimpBunnyProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Porna91Provider",
-      "name": "Porna91Provider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/Porna91Provider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PppPornProvider",
-      "name": "PppPornProvider",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/PppPornProvider.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -9892,19 +8450,6 @@
       ],
       "originalTvTypes": [
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TaiAV",
-      "name": "TaiAV",
-      "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/TaiAV.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -9952,1033 +8497,6 @@
       "needsReview": false
     },
     {
-      "internalName": "18EU",
-      "name": "18EU",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/18EU.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "3XChina",
-      "name": "3XChina",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/3XChina.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "AdultDeepFakes",
-      "name": "AdultDeepFakes",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/AdultDeepFakes.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "AdultTvChannels",
-      "name": "AdultTvChannels",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/AdultTvChannels.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Aki",
-      "name": "Aki",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Aki.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "AllClassicPorn",
-      "name": "AllClassicPorn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/AllClassicPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "BrazzPW",
-      "name": "BrazzPW",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/BrazzPW.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "CamWh",
-      "name": "CamWh",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/CamWh.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Chatrubate",
-      "name": "Chatrubate",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Chatrubate.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Cloudbate",
-      "name": "Cloudbate",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Cloudbate.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "CosXPlay",
-      "name": "CosXPlay",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/CosXPlay.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Doeda",
-      "name": "Doeda",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Doeda.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "EffedUpMovies",
-      "name": "EffedUpMovies",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/EffedUpMovies.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "EFukt",
-      "name": "EFukt",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/EFukt.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Erome",
-      "name": "Erome",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Erome.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "EroThots",
-      "name": "EroThots",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/EroThots.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Evooli",
-      "name": "Evooli",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Evooli.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FamilyPorn",
-      "name": "FamilyPorn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/FamilyPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FapGoat",
-      "name": "FapGoat",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/FapGoat.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Fapix",
-      "name": "Fapix",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Fapix.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Film1K",
-      "name": "Film1K",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Film1K.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FullPorner",
-      "name": "FullPorner",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/FullPorner.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Fyptt",
-      "name": "Fyptt",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Fyptt.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HanimeTV",
-      "name": "HanimeTV",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/HanimeTV.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Hentaila",
-      "name": "Hentaila",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Hentaila.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "HotLeak",
-      "name": "HotLeak",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/HotLeak.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Javseen",
-      "name": "Javseen",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Javseen.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Kalite18",
-      "name": "Kalite18",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Kalite18.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Koreanpornmovie",
-      "name": "Koreanpornmovie",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Koreanpornmovie.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "LiveCamRips",
-      "name": "LiveCamRips",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/LiveCamRips.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Max",
-      "name": "Max",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Max.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "NetFapX",
-      "name": "NetFapX",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/NetFapX.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "NoodleMagazine",
-      "name": "NoodleMagazine",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/NoodleMagazine.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "OnScreens",
-      "name": "OnScreens",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/OnScreens.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "OppaiStream",
-      "name": "OppaiStream",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/OppaiStream.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PerfectGirls",
-      "name": "PerfectGirls",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/PerfectGirls.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pinkueiga",
-      "name": "Pinkueiga",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Pinkueiga.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PMVHaven",
-      "name": "PMVHaven",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/PMVHaven.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pornocarioca",
-      "name": "Pornocarioca",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Pornocarioca.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Pvip",
-      "name": "Pvip",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Pvip.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Redgifs",
-      "name": "Redgifs",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Redgifs.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "RoshyTv",
-      "name": "RoshyTv",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/RoshyTv.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Rule34video",
-      "name": "Rule34video",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Rule34video.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Sexfilm",
-      "name": "Sexfilm",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Sexfilm.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SexTB",
-      "name": "SexTB",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/SexTB.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "SpankBang",
-      "name": "SpankBang",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/SpankBang.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Sxyprn",
-      "name": "Sxyprn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Sxyprn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "ThaiPorn",
-      "name": "ThaiPorn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/ThaiPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Tubepornclassic",
-      "name": "Tubepornclassic",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Tubepornclassic.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "TurkIfsalar",
-      "name": "TurkIfsalar",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/TurkIfsalar.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "VideoCelebs",
-      "name": "VideoCelebs",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/VideoCelebs.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Vsex",
-      "name": "Vsex",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Vsex.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "WatchHentai",
-      "name": "WatchHentai",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/WatchHentai.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "WatchPorn",
-      "name": "WatchPorn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/WatchPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Whoreshub",
-      "name": "Whoreshub",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Whoreshub.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Wumaobi",
-      "name": "Wumaobi",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Wumaobi.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XNalgas",
-      "name": "XNalgas",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/XNalgas.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Xpaja",
-      "name": "Xpaja",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Xpaja.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XRares",
-      "name": "XRares",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/XRares.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "xVideos",
-      "name": "xVideos",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/xVideos.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Yesporn",
-      "name": "Yesporn",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/builds/Yesporn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "BestHDgayporn",
-      "name": "BestHDgayporn",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/BestHDgayporn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "BoyfriendTV",
-      "name": "BoyfriendTV",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/BoyfriendTV.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Fullboys",
-      "name": "Fullboys",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Fullboys.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Fxggxt",
-      "name": "Fxggxt",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Fxggxt.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Gaycock4U",
-      "name": "Gaycock4U",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gaycock4U.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "GayKinkyPorn",
-      "name": "GayKinkyPorn",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GayKinkyPorn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Gaypornvidsxxx",
-      "name": "Gaypornvidsxxx",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gaypornvidsxxx.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "GayStream",
-      "name": "GayStream",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GayStream.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Gayxx",
-      "name": "Gayxx",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Gayxx.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "GEPorner",
-      "name": "GEPorner",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GEPorner.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "GPornOne",
-      "name": "GPornOne",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GPornOne.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "GXtapes",
-      "name": "GXtapes",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/GXtapes.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "iGay69",
-      "name": "iGay69",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/iGay69.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Jayboys",
-      "name": "Jayboys",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Jayboys.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Justthegays",
-      "name": "Justthegays",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Justthegays.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Nurgay",
-      "name": "Nurgay",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/Nurgay.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "topHDgayporn",
-      "name": "topHDgayporn",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/topHDgayporn.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "XvideosGay",
-      "name": "XvideosGay",
-      "url": "https://raw.githubusercontent.com/toxicwind/optimized-cr3-repo/main/builds/XvideosGay.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Kazefuri",
       "name": "Kazefuri",
       "url": "https://ifanid.github.io/rout-watch-ext/Kazefuri.cs3",
@@ -10997,8 +8515,7 @@
       "name": "Dramaid",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/Dramaid.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11012,7 +8529,7 @@
       "name": "DramaSerial",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/DramaSerial.cs3",
       "categories": [
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama"
@@ -11042,8 +8559,7 @@
       "name": "Raveeflix",
       "url": "https://raw.githubusercontent.com/IntellQueue/MyIndonStreamTest/builds/Raveeflix.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11058,8 +8574,7 @@
       "name": "Nodrakorid",
       "url": "https://raw.githubusercontent.com/IntellQueue/mystuff/builds/Nodrakorid.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11074,143 +8589,12 @@
       "name": "Gomov",
       "url": "https://raw.githubusercontent.com/IntellQueue/testing/builds/Gomov.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
         "TvSeries",
         "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Archivebate",
-      "name": "Archivebate",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Archivebate.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "BondageValley",
-      "name": "BondageValley",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/BondageValley.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Cam4",
-      "name": "Cam4",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Cam4.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Desisins",
-      "name": "Desisins",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Desisins.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "DGS",
-      "name": "DGS",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/DGS.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "JagoanHentai",
-      "name": "JagoanHentai",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/JagoanHentai.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Onlyjerk",
-      "name": "Onlyjerk",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Onlyjerk.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PasarBokep",
-      "name": "PasarBokep",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/PasarBokep.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Sulasok",
-      "name": "Sulasok",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/Sulasok.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "YMaal",
-      "name": "YMaal",
-      "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/release/YMaal.cs3",
-      "categories": [
-        "Dewasa"
-      ],
-      "originalTvTypes": [
-        "NSFW"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -11235,8 +8619,7 @@
       "name": "CatalogoDoramas",
       "url": "https://raw.githubusercontent.com/kikebotello93/catalogos/builds/CatalogoDoramas.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11296,7 +8679,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -11314,8 +8696,7 @@
       "name": "Asiaflix",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Asiaflix.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11332,8 +8713,7 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Movie",
@@ -11350,8 +8730,7 @@
       "name": "Chartdrama",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Chartdrama.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11408,8 +8787,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Csxyy.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -11426,8 +8804,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Darkvod.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -11473,8 +8850,7 @@
       "name": "Dramadunyam",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramadunyam.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11488,8 +8864,7 @@
       "name": "DramadunyamAr",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamAr.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11503,8 +8878,7 @@
       "name": "DramadunyamDe",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamDe.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11518,8 +8892,7 @@
       "name": "DramadunyamEs",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamEs.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11533,8 +8906,7 @@
       "name": "DramadunyamFil",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamFil.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11548,8 +8920,7 @@
       "name": "DramadunyamFr",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamFr.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11563,8 +8934,7 @@
       "name": "DramadunyamHi",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamHi.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11578,8 +8948,7 @@
       "name": "DramadunyamId",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamId.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11593,8 +8962,7 @@
       "name": "DramadunyamJa",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamJa.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11608,8 +8976,7 @@
       "name": "DramadunyamKo",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamKo.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11623,8 +8990,7 @@
       "name": "DramadunyamMs",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamMs.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11638,8 +9004,7 @@
       "name": "DramadunyamPt",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamPt.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11653,8 +9018,7 @@
       "name": "DramadunyamRu",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamRu.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11668,8 +9032,7 @@
       "name": "DramadunyamTh",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamTh.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11683,8 +9046,7 @@
       "name": "DramadunyamVi",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramadunyamVi.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11698,8 +9060,7 @@
       "name": "DramaExpress",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/DramaExpress.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11713,8 +9074,7 @@
       "name": "Dramafren",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramafren.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11728,8 +9088,7 @@
       "name": "Dramanice",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramanice.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11744,8 +9103,7 @@
       "name": "Dramatip",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Dramatip.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "TvSeries",
@@ -11809,7 +9167,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -11829,7 +9186,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -11849,7 +9205,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -11903,8 +9258,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Kkys.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -11920,8 +9274,7 @@
       "name": "Kokotv",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Kokotv.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -11937,8 +9290,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Kpkuang.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -11989,7 +9341,7 @@
       "name": "LiveTv",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/LiveTv.cs3",
       "categories": [
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live"
@@ -12003,8 +9355,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Movies321.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12021,8 +9372,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Mujizy.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12056,8 +9406,7 @@
       "name": "Myasiantv",
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Myasiantv.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12074,7 +9423,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -12093,8 +9441,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Nbyy.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12111,8 +9458,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Ncat.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12163,8 +9509,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Qwfilm.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12211,8 +9556,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Suikan.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12229,7 +9573,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Twitch.cs3",
       "categories": [
         "Film & Serial",
-        "TV Live"
+        "TV & Live"
       ],
       "originalTvTypes": [
         "Live",
@@ -12261,7 +9605,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -12295,7 +9638,6 @@
       "categories": [
         "Anime & Donghua",
         "Film & Serial",
-        "Drama Asia",
         "Dokumenter"
       ],
       "originalTvTypes": [
@@ -12314,8 +9656,7 @@
       "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/9f0ae221d9e33f3b69032dc701c0c5c6022e4023/Zxcstream.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12389,8 +9730,7 @@
       "name": "KlikFilm",
       "url": "https://raw.githubusercontent.com/Makairamei/DRACIN/builds/KlikFilm.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12405,8 +9745,7 @@
       "url": "https://raw.githubusercontent.com/noritoshikamou/Inferno/builds/LayarKaca21.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12422,8 +9761,7 @@
       "name": "Adicinemax21",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adicinemax21.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12438,8 +9776,7 @@
       "name": "AdiDrakor",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/AdiDrakor.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12454,8 +9791,7 @@
       "name": "Adimoviebox",
       "url": "https://raw.githubusercontent.com/michat88/AdiManuLateri3/builds/Adimoviebox.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12470,8 +9806,7 @@
       "name": "DrakorID",
       "url": "https://raw.githubusercontent.com/sky4302/cloudstream-extensions/builds/DrakorID.cs3",
       "categories": [
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "AsianDrama",
@@ -12532,8 +9867,7 @@
       "url": "https://raw.githubusercontent.com/TheAlyss/cloudstream-AlyssRepo/builds/FilmapikProvider.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12582,8 +9916,7 @@
       "url": "https://raw.githubusercontent.com/Young12-think/Cloudstream/builds/Cgvindo.cs3",
       "categories": [
         "Anime & Donghua",
-        "Film & Serial",
-        "Drama Asia"
+        "Film & Serial"
       ],
       "originalTvTypes": [
         "Movie",
@@ -12595,14 +9928,15 @@
       "needsReview": false
     },
     {
-      "internalName": "Hentaihaven",
-      "name": "Hentaihaven",
-      "url": "https://cloudstream.zvlz.my.id/builds/Hentaihaven.cs3",
+      "internalName": "TheMoviesFlix",
+      "name": "TheMoviesFlix",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
       "categories": [
-        "Dewasa"
+        "Film & Serial"
       ],
       "originalTvTypes": [
-        "NSFW"
+        "Movie",
+        "TvSeries"
       ],
       "unknownTvTypes": [],
       "needsReview": false
