@@ -728,6 +728,7 @@ jobs:
           def inspect(item):
               url = str(item.get("url", "")).strip()
               result = {"url": url, "ok": False, "errors": [], "warnings": [], "manifest": None}
+              body = None
               if not url.startswith("https://"):
                   result["errors"].append("URL bukan HTTPS")
                   return item, result, None
