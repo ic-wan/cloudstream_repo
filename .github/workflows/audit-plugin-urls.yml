@@ -637,13 +637,15 @@ jobs:
               "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
               "tv series": "Film & Serial", "asiandrama": "Drama Asia",
               "cartoon": "Kartun & Animasi", "cartoons": "Kartun & Animasi",
-              "live": "Live & Olahraga", "documentary": "Dokumenter", "music": "Musik",
+              "live": "TV Live", "tvlive": "TV Live", "live tv": "TV Live", "livetv": "TV Live",
+              "sport": "Live & Olahraga", "sports": "Live & Olahraga", "olahraga": "Live & Olahraga",
+              "documentary": "Dokumenter", "music": "Musik",
               "nsfw": "Dewasa", "others": "Lainnya", "other": "Lainnya",
               "all": "Lainnya", "custommedia": "Lainnya",
           }
           CATEGORY_ORDER = [
               "Anime & Donghua", "Film & Serial", "Drama Asia", "Kartun & Animasi",
-              "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"
+              "TV Live", "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"
           ]
           category_counts = {name: 0 for name in CATEGORY_ORDER}
           category_index = []
@@ -738,6 +740,91 @@ jobs:
               print(f"::warning::{error_count} paket memiliki kegagalan validasi statis. Entri dipertahankan agar tidak ada penghapusan tanpa bukti; lihat quality-report.md.")
           PY
           
+      - name: Final category audit and index refresh
+        if: always() && steps.sync.outcome == 'success' && steps.quality.outcome == 'success'
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json
+          import re
+          from collections import Counter
+
+          with open("plugins.json", "r", encoding="utf-8") as f:
+              plugins = json.load(f)
+          if not isinstance(plugins, list):
+              raise SystemExit("plugins.json bukan array; indeks kategori tidak diperbarui")
+
+          category_map = {
+              "anime": "Anime & Donghua", "animemovie": "Anime & Donghua", "ova": "Anime & Donghua",
+              "movie": "Film & Serial", "movies": "Film & Serial", "tvseries": "Film & Serial",
+              "tv series": "Film & Serial", "asiandrama": "Drama Asia",
+              "cartoon": "Kartun & Animasi", "cartoons": "Kartun & Animasi",
+              "live": "TV Live", "tvlive": "TV Live", "live tv": "TV Live", "livetv": "TV Live",
+              "sport": "Live & Olahraga", "sports": "Live & Olahraga", "olahraga": "Live & Olahraga",
+              "documentary": "Dokumenter", "music": "Musik", "nsfw": "Dewasa",
+              "others": "Lainnya", "other": "Lainnya", "all": "Lainnya", "custommedia": "Lainnya",
+          }
+          order = ["Anime & Donghua", "Film & Serial", "Drama Asia", "Kartun & Animasi",
+                   "TV Live", "Live & Olahraga", "Dokumenter", "Musik", "Dewasa", "Lainnya"]
+          counts = Counter()
+          items = []
+          review_count = 0
+          for plugin in plugins:
+              raw = plugin.get("tvTypes", [])
+              if isinstance(raw, str):
+                  raw = [raw]
+              if not isinstance(raw, list):
+                  raw = []
+              original = []
+              for value in raw:
+                  original.extend(x.strip() for x in re.split(r"[,;|]", str(value)) if x.strip())
+              assigned, unknown = set(), []
+              for value in original:
+                  key = re.sub(r"\\s+", " ", value.casefold()).strip()
+                  compact = re.sub(r"[^a-z0-9]+", "", key)
+                  category = category_map.get(key) or category_map.get(compact)
+                  if category:
+                      assigned.add(category)
+                  elif compact == "torrent":
+                      continue
+                  else:
+                      unknown.append(value)
+              generic = {"others", "other", "all", "custommedia"}
+              unknown.extend(v for v in original
+                             if re.sub(r"[^a-z0-9]+", "", v.casefold()) in generic and v not in unknown)
+              unclassified = not assigned
+              if unknown or unclassified:
+                  assigned.add("Lainnya")
+              categories = [name for name in order if name in assigned]
+              for name in categories:
+                  counts[name] += 1
+              needs_review = not original or bool(unknown) or unclassified
+              review_count += int(needs_review)
+              items.append({
+                  "internalName": plugin.get("internalName"), "name": plugin.get("name"),
+                  "url": plugin.get("url"), "categories": categories,
+                  "originalTvTypes": original, "unknownTvTypes": unknown,
+                  "needsReview": needs_review,
+              })
+
+          result = {
+              "schemaVersion": 1,
+              "description": "Indeks kategori konten terstandardisasi per URL. Sumber klasifikasi: tvTypes pada plugins.json; metadata asli tidak diubah.",
+              "categories": [{"name": name, "urlCount": counts[name]} for name in order],
+              "urlCount": len(items), "needsReviewCount": review_count, "items": items,
+          }
+          urls = [item.get("url") for item in items]
+          if len(urls) != len(set(urls)):
+              raise SystemExit("URL duplikat ditemukan; kategori.json tidak dipublikasikan")
+          if any(not item["categories"] for item in items):
+              raise SystemExit("Ada URL tanpa kategori; kategori.json tidak dipublikasikan")
+          with open("kategori.json", "w", encoding="utf-8") as f:
+              json.dump(result, f, ensure_ascii=False, indent=2)
+              f.write("\\n")
+          print(f"Final category refresh: {len(items)} URL; {review_count} perlu tinjauan.")
+          print("Distribusi: " + "; ".join(f"{x}={counts[x]}" for x in order if counts[x]))
+          PY
+
       - name: Final README workflow status
         if: always()
         env:
