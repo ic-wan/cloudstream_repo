@@ -69,7 +69,11 @@ jobs:
 
           with open("sumber.txt", "r", encoding="utf-8") as f:
               source_text = f.read()
-          existing_urls = {line.strip() for line in source_text.splitlines() if line.strip().startswith("https://raw.githubusercontent.com/") and line.strip().endswith("repo.json")}
+          existing_repo_ids = set()
+          for existing_url in source_text.splitlines():
+                parts = existing_url.strip().split("/")
+                if len(parts) >= 7 and parts[2].lower() == "raw.githubusercontent.com" and parts[-1] == "repo.json":
+                    existing_repo_ids.add((parts[3] + "/" + parts[4]).casefold())
           found_repositories = {}
           search_errors = []
 
@@ -95,6 +99,8 @@ jobs:
           added = []
           verified = []
           for full_name, repo in sorted(found_repositories.items()):
+          if full_name in existing_repo_ids:
+              continue
               branches = list(dict.fromkeys([
                   str(repo.get("default_branch") or "main"), "builds", "master", "main"
               ]))
@@ -114,7 +120,7 @@ jobs:
                           label = repo["full_name"]
                           with open("sumber.txt", "a", encoding="utf-8") as f:
                               f.write(f"\nGitHub discovery - {label}:\n{repo_url}\n")
-                          existing_urls.add(repo_url)
+                          existing_repo_ids.add(full_name)
                           added.append({"repository": label, "repo_url": repo_url,
                                         "plugin_lists": len(valid_lists)})
                       break
@@ -224,7 +230,7 @@ jobs:
           def parallel_check(items):
               def one(item):
                   return item, check_package(str(item.get("url", "")))
-              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                   return list(pool.map(one, items))
 
           plugins = load_json("plugins.json", list)
@@ -406,6 +412,7 @@ jobs:
               f"- Terakhir dijalankan: **{now_wib:%Y-%m-%d %H:%M:%S WIB}**",
               "- Jadwal: setiap hari pukul **03.00 WIB**.",
               f"- Plugin aktif di katalog: **{len(plugins)}**",
+              f"- Repo sumber baru ditemukan: **{len(discovery.get('new_sources_added', []))}**",
               f"- Arsip plugin tidak aktif: **{len(archive)}**",
               f"- Dipindahkan ke hapus.txt: **{inactive_count}**",
               f"- Dipulihkan dari hapus.txt: **{restored_count}**",
