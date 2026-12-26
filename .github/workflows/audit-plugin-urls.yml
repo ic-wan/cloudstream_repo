@@ -256,7 +256,13 @@ jobs:
               values = item.get("tvTypes", []) if isinstance(item, dict) else []
               if isinstance(values, str):
                   values = [values]
-              return isinstance(values, list) and any(str(value).strip().casefold() == "nsfw" for value in values)
+              if not isinstance(values, list):
+                  return False
+              return any(
+                  part.strip().casefold() == "nsfw"
+                  for value in values
+                  for part in re.split(r"[,;|]", str(value))
+              )
 
           before_filter_count = len(plugins)
           plugins = [item for item in plugins if str(item.get("url", "")).strip() not in blocked_urls and not is_nsfw(item)]
