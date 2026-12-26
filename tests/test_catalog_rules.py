@@ -75,3 +75,27 @@ class CatalogRuleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WorkflowSyntaxTests(unittest.TestCase):
+    def test_all_embedded_python_heredocs_compile(self):
+        from pathlib import Path
+        import textwrap
+
+        workflow = Path(".github/workflows/audit-plugin-urls.yml").read_text(encoding="utf-8")
+        lines = workflow.splitlines()
+        checked = 0
+        index = 0
+        while index < len(lines):
+            if lines[index].strip() in {"python3 <<'PY'", "python <<'PY'"}:
+                index += 1
+                block = []
+                while index < len(lines) and lines[index].strip() != "PY":
+                    block.append(lines[index])
+                    index += 1
+                self.assertLess(index, len(lines), "Python heredoc tidak ditutup")
+                source = textwrap.dedent("\\n".join(block))
+                compile(source, f"audit-plugin-urls.yml:block-{checked + 1}", "exec")
+                checked += 1
+            index += 1
+        self.assertGreater(checked, 0, "Tidak ada blok Python yang diperiksa")
