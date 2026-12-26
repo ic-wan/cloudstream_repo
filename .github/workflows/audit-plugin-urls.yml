@@ -1116,7 +1116,7 @@ jobs:
           if-no-files-found: warn
 
       - name: Commit synchronized catalog and README
-        if: always()
+        if: always() && steps.sync.outcome == 'success'
         shell: bash
         run: |
           if ! git status --porcelain -- plugins.json list_provider.json hapus.txt README.md sumber.txt kategori.json blokir-dewasa.json | grep -q .; then
