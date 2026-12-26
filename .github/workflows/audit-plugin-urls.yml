@@ -243,6 +243,11 @@ jobs:
 
           candidate_results = parallel_check(new_candidates)
           for item, result in candidate_results:
+              candidate_url = str(item.get("url", "")).strip()
+              candidate_name = str(item.get("internalName", "")).casefold()
+              if candidate_url in known_urls or candidate_name in known_names:
+                  report.append(f"- DILEWATI karena duplikasi URL/internalName: {item.get('internalName')}")
+                  continue
               if result["state"] == "active":
                   manifest = result.get("manifest")
                   if isinstance(manifest, dict):
