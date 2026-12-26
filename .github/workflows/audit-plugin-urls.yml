@@ -664,6 +664,96 @@ jobs:
               print(f"::warning::{error_count} paket memiliki kegagalan validasi statis. Entri dipertahankan agar tidak ada penghapusan tanpa bukti; lihat quality-report.md.")
           PY
           
+      - name: Final README workflow status
+        if: always()
+        env:
+          SYNC_OUTCOME: ${{ steps.sync.outcome }}
+          QUALITY_OUTCOME: ${{ steps.quality.outcome }}
+          RUN_ID: ${{ github.run_id }}
+          SERVER_URL: ${{ github.server_url }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import os
+          import re
+          from datetime import datetime, timezone, timedelta
+          
+          path = "README.md"
+          with open(path, "r", encoding="utf-8") as f:
+              readme = f.read()
+          sync = os.environ.get("SYNC_OUTCOME", "unknown")
+          quality = os.environ.get("QUALITY_OUTCOME", "unknown")
+          run_id = os.environ.get("RUN_ID", "")
+          repo = os.environ.get("REPOSITORY", "")
+          server = os.environ.get("SERVER_URL", "https://github.com")
+          now = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=7)))
+          
+          metrics = {}
+          report_path = "quality-report.md"
+          if os.path.exists(report_path):
+              with open(report_path, "r", encoding="utf-8") as f:
+                  report = f.read()
+              for label, key in (
+                  ("Paket diperiksa", "packages_checked"),
+                  ("Lolos pemeriksaan struktur/manifest", "static_pass"),
+                  ("Gagal pemeriksaan kompatibilitas statis", "static_fail"),
+                  ("Peringatan metadata", "metadata_warnings"),
+                  ("Perbaikan metadata/fakta paket", "metadata_repairs"),
+                  ("Konflik provider yang perlu verifikasi", "provider_conflicts"),
+                  ("Duplikat binary identik dihapus", "identical_duplicates_removed"),
+              ):
+                  match = re.search(r"^- " + re.escape(label) + r": \\*\\*(.*?)\\*\\*", report, re.M)
+                  if match:
+                      metrics[key] = match.group(1)
+          
+          outcome = "BERHASIL" if sync == "success" and quality == "success" else "PERLU PERHATIAN"
+          lines = [
+              "<!-- AUTO-WORKFLOW-FINAL:START -->",
+              "## Status akhir workflow harian",
+              "",
+              f"- Pemeriksaan terakhir: **{now:%Y-%m-%d %H:%M:%S WIB}**",
+              f"- Sinkronisasi katalog: **{sync.upper()}**",
+              f"- Quality gate: **{quality.upper()}**",
+              f"- Status keseluruhan: **{outcome}**",
+          ]
+          if run_id and repo:
+              lines.append(f"- [Detail GitHub Actions run #{run_id}]({server}/{repo}/actions/runs/{run_id})")
+          if metrics:
+              lines.append("")
+              lines.append("**Hasil pemeriksaan kualitas terakhir:**")
+              for key, label in (
+                  ("packages_checked", "Paket diperiksa"),
+                  ("static_pass", "Lulus validasi statis"),
+                  ("static_fail", "Gagal validasi statis"),
+                  ("metadata_warnings", "Peringatan metadata"),
+                  ("metadata_repairs", "Perbaikan metadata"),
+                  ("provider_conflicts", "Konflik provider"),
+                  ("identical_duplicates_removed", "Duplikat identik dibersihkan"),
+              ):
+                  if key in metrics:
+                      lines.append(f"- {label}: **{metrics[key]}**")
+          else:
+              lines.append("- Laporan kualitas belum tersedia pada eksekusi ini.")
+          lines.extend([
+              "",
+              "Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.",
+              "<!-- AUTO-WORKFLOW-FINAL:END -->",
+          ])
+          block = "\\n".join(lines)
+          start = "<!-- AUTO-WORKFLOW-FINAL:START -->"
+          end = "<!-- AUTO-WORKFLOW-FINAL:END -->"
+          if start in readme and end in readme:
+              before, rest = readme.split(start, 1)
+              _, after = rest.split(end, 1)
+              readme = before + block + after
+          else:
+              readme = readme.rstrip() + "\\n\\n" + block + "\\n"
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(readme)
+          print("README diperbarui dengan hasil akhir workflow.")
+          PY
+          
       - name: Upload sync report
         uses: actions/upload-artifact@v4
         with:
@@ -671,7 +761,7 @@ jobs:
           path: |
             sync-report.md
             quality-report.md
-          if-no-files-found: error
+          if-no-files-found: warn
 
       - name: Commit synchronized catalog and README
         shell: bash
