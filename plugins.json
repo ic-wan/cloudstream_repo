@@ -6967,25 +6967,6 @@
     "fileHash": "sha256-8c4e0f622e6b6a4739f0c2b7f7cfb631356b7e29d0e92ef37bdf43210e68347b"
   },
   {
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "fileSize": 31481,
-    "status": 1,
-    "language": "un",
-    "authors": [
-      "kraptor"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 6,
-    "internalName": "Streamed",
-    "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
-    "name": "Streamed"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/AK47SportsProvider/logo.png",
     "fileHash": "sha256-357009e4ae6d7d06cd43c7842ea9c10a9fc9e8ffd7cedb044babf7c2d6ccf42e",
     "apiVersion": 1,
@@ -11890,25 +11871,6 @@
     "name": "CinephileProvider"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=donghuaworld.com&sz=%size%",
-    "fileHash": "sha256-e0a16baa50ce8514427a601d59ef9ac889c6aab69d685f082fd2aa785a16860d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/codegeasse1/codegeasse-cloudstream-repos",
-    "fileSize": 17469,
-    "status": 1,
-    "authors": [
-      "Codegeasse"
-    ],
-    "tvTypes": [
-      "Anime"
-    ],
-    "version": -1,
-    "internalName": "DonghuaWorld",
-    "description": "Watch Chinese Anime / Donghua from Donghua World",
-    "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/DonghuaWorld.cs3",
-    "name": "DonghuaWorld"
-  },
-  {
     "iconUrl": "https://dongstream.com/favicon-32x32.png",
     "fileHash": "sha256-343d5f1844ae62b3a9b98829c45765f9cf3531a74ef06e8f7681ba6a0ed4cc3b",
     "apiVersion": 1,
@@ -11967,25 +11929,6 @@
     "description": "Watch Chinese Anime / Donghua from LuciferDonghua",
     "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/LuciferDonghuaProvider.cs3",
     "name": "LuciferDonghuaProvider"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=misterdonghua.com&sz=%size%",
-    "fileHash": "sha256-a89c5825978d330dfcf7568380b581f4ed7bc5da402ac2b1b486e05f197d4a6d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/codegeasse1/codegeasse-cloudstream-repos",
-    "fileSize": 17396,
-    "status": 1,
-    "authors": [
-      "Codegeasse"
-    ],
-    "tvTypes": [
-      "Anime"
-    ],
-    "version": -1,
-    "internalName": "MisterDonghua",
-    "description": "Watch Chinese Anime / Donghua from Mister Donghua",
-    "url": "https://raw.githubusercontent.com/codegeasse1/codegeasse-cloudstream-repos/builds/MisterDonghua.cs3",
-    "name": "MisterDonghua"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=moviesmod.zone&sz=%size%",
