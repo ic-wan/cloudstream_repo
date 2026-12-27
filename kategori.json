@@ -4,11 +4,11 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 227
+      "urlCount": 228
     },
     {
       "name": "Series",
-      "urlCount": 229
+      "urlCount": 230
     },
     {
       "name": "Anime",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Livestream",
-      "urlCount": 31
+      "urlCount": 32
     },
     {
       "name": "Documentary",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 480,
+  "urlCount": 481,
   "needsReviewCount": 3,
   "items": [
     {
@@ -7393,6 +7393,23 @@
       ],
       "originalTvTypes": [
         "Live",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "SportzxProvider",
+      "name": "SportzxProvider",
+      "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Livestream"
+      ],
+      "originalTvTypes": [
+        "Live",
+        "Movie",
         "TvSeries"
       ],
       "unknownTvTypes": [],

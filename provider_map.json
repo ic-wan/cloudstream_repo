@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNomor": 496,
+  "nextNomor": 497,
   "providers": [
     {
       "nomor": 1,
@@ -2476,6 +2476,11 @@
       "nomor": 495,
       "url": "https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/builds/DaddyLive.cs3",
       "internalName": "DaddyLive"
+    },
+    {
+      "nomor": 496,
+      "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
+      "internalName": "SportzxProvider"
     }
   ]
 }

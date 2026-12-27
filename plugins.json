@@ -4407,7 +4407,7 @@
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 272634,
+    "fileSize": 299112,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4416,7 +4416,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-029793e835c9298358ef035d5db02a48ddd63feaf30330ed49ab7e583da7ae26"
+    "fileHash": "sha256-fa7de19eeeecfacb4bcfb824d9b5837c4452945854d2854936910c349a17e7cd"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
@@ -4536,7 +4536,7 @@
       "Phisher98"
     ],
     "description": "Includes TopMovies",
-    "fileSize": 309999,
+    "fileSize": 315368,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4547,7 +4547,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Moviesmod.png",
     "apiVersion": 1,
-    "fileHash": "sha256-011224164cc3b1881d99a4eb320a393bc94790e19a9452f9e1331f4726ba2efa"
+    "fileHash": "sha256-2e19949228a668e77893f674ac9f9085149dc0cbe4a54bbc847eb7a6e2fdd610"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
@@ -4754,7 +4754,7 @@
       "Phisher98"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 292873,
+    "fileSize": 297026,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4763,7 +4763,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-50c52e1296676bc1187cbc7f63ddd6cdadec85eae3ae02157997cfc04235a8a6"
+    "fileHash": "sha256-bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
@@ -4795,7 +4795,7 @@
       "Phisher98"
     ],
     "description": "Watch Latest Movies",
-    "fileSize": 367443,
+    "fileSize": 371567,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4808,7 +4808,7 @@
     ],
     "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
     "apiVersion": 1,
-    "fileHash": "sha256-96161f864fe46667490b9d68801119d860cba5be20dc2f397fe871e58eb29c20"
+    "fileHash": "sha256-8f2415981f44a79f11817f849c77a4a9d68470efe6a0c17ba518e2dc78c44492"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
@@ -5522,7 +5522,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 754167,
+    "fileSize": 760235,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5531,7 +5531,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-def5736050fe35afd1e568ceb0d5a001a7aa3f1e75e168b4f83bc431420883ee"
+    "fileHash": "sha256-cb8a4001b848e953f3a017147db51915d8bddf6b81f62c65a9439632feda6c73"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -5678,7 +5678,7 @@
       "raghav"
     ],
     "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-    "fileSize": 162834,
+    "fileSize": 159297,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5688,7 +5688,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c79ef89d35aaf4bd27868d61969ddfffbceef90a2ef1040883baf2ba00483102"
+    "fileHash": "sha256-2fe1985526629f88bb7bc4132105d37e4c4737ca7ee2e195d304b34b29694c16"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NineAnime.cs3",
@@ -8326,10 +8326,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f4e948c9e6376d6be71f93d3a7fb61afe538c2ad5e37f98ee030fdc6c3f4bbf9",
+    "fileHash": "sha256-cd953e3ed8c633adcdb757fd0e1c8325d7427a89ec1e85a88983fb35080bbc02",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 232486,
+    "fileSize": 250016,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8347,10 +8347,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5139cd65a059dd9696415d067e159fe7d7382a0a0596802056822576454c70c2",
+    "fileHash": "sha256-0afef314e48f110bf8e774befe6484143a11e70cfa648e7a9298b918b6f6488b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 238171,
+    "fileSize": 256084,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8368,10 +8368,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-39ea5f7e6cd6472878cb24f4f7e60539b14069c838d9f44278bc2c3279f1e65f",
+    "fileHash": "sha256-5f1a2c9539eb36559cf42c35c893798b70ffa8e92691876e087f9c4e05698979",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 230885,
+    "fileSize": 248071,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8388,10 +8388,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-149428e90fac567cba6bf955be517609bef31f1f12130cdddb70ddad200aab9f",
+    "fileHash": "sha256-59aae48d384f7ded0429a8efd30d979e63317ae3649c2a95f5f913030f57f356",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 232085,
+    "fileSize": 249447,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8409,10 +8409,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-eb11a4978db4d6e0c673224763ef0391d4c62021b1e9dd2e022c3b3f138c9f12",
+    "fileHash": "sha256-f94abe2f43f57c23428684621844829ae147f7d8ddda94cb303e89536adcf615",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 239319,
+    "fileSize": 257453,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8430,10 +8430,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c57097ac560dca2d5f73311b510b4572de73d54fa1e85296beaf8d72f2c87885",
+    "fileHash": "sha256-d6567cfa72768869561134dd5c0201881c87da0a06c8cd65996bb49f6b34b905",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 229907,
+    "fileSize": 247071,
     "status": 1,
     "language": "en",
     "authors": [
@@ -9520,7 +9520,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-1d4336f8d7723ee6ac7b3af43989140bd50aa129154b7e8bc6141476b393cc32"
+    "fileHash": "sha256-41bdce0c26cf12891cc5f992daf426499270407ee1c1a018026f8a00c4ef71b3"
   },
   {
     "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
@@ -10251,5 +10251,27 @@
     "url": "https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/builds/DaddyLive.cs3",
     "name": "DaddyLive",
     "fileHash": "sha256-73de231a9d90f889aa9af9a338093d23def6228cb96907aab106a8a54563540d"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/sportzx.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 110479,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 38,
+    "internalName": "SportzxProvider",
+    "description": "SportzX live sports and match highlights.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
+    "name": "SportzxProvider",
+    "fileHash": "sha256-d9dda475738960164f5929dd49e135ad5a6b359a90ccb187433b5fa98323ef56"
   }
 ]

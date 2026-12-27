@@ -479,3 +479,4 @@
 493/Dutafilm/Movie,Series,Asian Drama/id
 494/ToonTales/Cartoon/en
 495/DaddyLive/Series,Livestream/en
+496/SportzxProvider/Movie,Series,Livestream/en
