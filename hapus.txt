@@ -213,5 +213,109 @@
     "internalName": "XStream",
     "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/XStream.cs3",
     "name": "XStream"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-cd953e3ed8c633adcdb757fd0e1c8325d7427a89ec1e85a88983fb35080bbc02",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 250016,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Arc018",
+    "description": "Yabancı film ve dizi arşivi (arc018).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+    "name": "Arc018"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-0afef314e48f110bf8e774befe6484143a11e70cfa648e7a9298b918b6f6488b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 256084,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Atlantic",
+    "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+    "name": "Atlantic"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-59aae48d384f7ded0429a8efd30d979e63317ae3649c2a95f5f913030f57f356",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 249447,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Kototv",
+    "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+    "name": "Kototv"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-f94abe2f43f57c23428684621844829ae147f7d8ddda94cb303e89536adcf615",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 257453,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Movie4",
+    "description": "4Movie İngilizce film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+    "name": "Movie4"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-d6567cfa72768869561134dd5c0201881c87da0a06c8cd65996bb49f6b34b905",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 247071,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Retroflix",
+    "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+    "name": "Retroflix"
   }
 ]

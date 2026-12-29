@@ -4298,7 +4298,7 @@
       "Phisher98"
     ],
     "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
-    "fileSize": 373960,
+    "fileSize": 378959,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4310,7 +4310,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2c0469130c2f4ee64f2122d7a2a3e4b4bedba79cb522feee3009b5676dd1387b"
+    "fileHash": "sha256-f6202b1413fddeb44fa389b7d1e7c0a4493c30fca1839369899e1eb57c2da4fe"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
@@ -8326,52 +8326,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-cd953e3ed8c633adcdb757fd0e1c8325d7427a89ec1e85a88983fb35080bbc02",
+    "fileHash": "sha256-164be725b4221f590ab147c33be3ce77e91344a77fe2137e03b73c3f0080db4a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 250016,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "Arc018",
-    "description": "Yabancı film ve dizi arşivi (arc018).",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
-    "name": "Arc018"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-0afef314e48f110bf8e774befe6484143a11e70cfa648e7a9298b918b6f6488b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 256084,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "Atlantic",
-    "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
-    "name": "Atlantic"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5f1a2c9539eb36559cf42c35c893798b70ffa8e92691876e087f9c4e05698979",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 248071,
+    "fileSize": 248060,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8385,68 +8343,6 @@
     "description": "Doğu Avrupa sineması film arşivi (İngilizce altyazılı).",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
     "name": "Easterneuropeanmovies"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-59aae48d384f7ded0429a8efd30d979e63317ae3649c2a95f5f913030f57f356",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 249447,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Anime",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "Kototv",
-    "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
-    "name": "Kototv"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f94abe2f43f57c23428684621844829ae147f7d8ddda94cb303e89536adcf615",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 257453,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "Movie4",
-    "description": "4Movie İngilizce film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
-    "name": "Movie4"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d6567cfa72768869561134dd5c0201881c87da0a06c8cd65996bb49f6b34b905",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 247071,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 4,
-    "internalName": "Retroflix",
-    "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
-    "name": "Retroflix"
   },
   {
     "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.cs3",
@@ -9289,7 +9185,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Movies and TV from Vivarium (vivarium.su) - TMDB catalog, streams caught behind Cloudflare in a hidden browser",
-    "fileSize": 121587,
+    "fileSize": 121832,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -9299,7 +9195,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=vivarium.su&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-e8771523928913d18c309359dde319f126397d3b35cf7a705b99b76c5f88e7d8"
+    "fileHash": "sha256-a891d5b531be2bfec798fb0f559f659a292d8c4d100212cff7f50646f9b4c516"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
@@ -9520,27 +9416,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-41bdce0c26cf12891cc5f992daf426499270407ee1c1a018026f8a00c4ef71b3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "XmoviesForYou",
-    "internalName": "XmoviesForYou",
-    "authors": [
-      "sturdyfishstick"
-    ],
-    "description": "XMoviesForYou - Watch Porn Movies with original high speed servers",
-    "fileSize": 17405,
-    "repositoryUrl": "https://github.com/techmind09/sturdyfishstick",
-    "language": "en",
-    "tvTypes": [
-      "Movie"
-    ],
-    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://xmoviesforyou.com/&size=32",
-    "apiVersion": 1,
-    "fileHash": "sha256-4aa739c94975d466f9b0ac545f211de0099d8ab2d60ddf6b0e6e1f1435147479"
+    "fileHash": "sha256-d00c6d34f9eb7c246f9625db332ba86697b14f448cd3a0a6f606195c01ac8056"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
@@ -10273,5 +10149,181 @@
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
     "name": "SportzxProvider",
     "fileHash": "sha256-d9dda475738960164f5929dd49e135ad5a6b359a90ccb187433b5fa98323ef56"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "SubMaster",
+    "internalName": "SubMaster",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
+    "fileSize": 435818,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-777d536bc543035e59d88b6c14533d6781b8dc0fd1310d4db14b24248361aa22"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/UnityStream.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "UnityStream",
+    "internalName": "UnityStream",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Unity Stream - browse TMDB movies and series, then watch through every other installed extension at once: it searches each extension, matches the title and episode, and brings all found streams together, best quality first",
+    "fileSize": 160938,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-605c37d68934f37d74006a72fcfc777f9c76c577124ca62df9dcda88361b9376"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/SubSL.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "SubSL",
+    "internalName": "SubSL",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from subSL (subsl.top) - direct 720p/1080p streams with Sinhala subtitles",
+    "fileSize": 63375,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=subsl.top&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-e5d4a9cf2d88974b727d7277f6fa202ead7ccac02f15b7625172ffb62e0f4717"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/M4uHD.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "M4uHD",
+    "internalName": "M4uHD",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV series from M4uHD (m4uhd.vip) - HD streams from the site's own player",
+    "fileSize": 66342,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=m4uhd.vip&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-281bf18a58a2fd52f1eca81a45d35f30c13916d65eaddbeded0a2884703420e7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PrimeWire.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "PrimeWire",
+    "internalName": "PrimeWire",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from PrimeWire (primewire.mov) - community links to Voe, Dood, Vidmoly, Streamwish, Filemoon and more. The first video may take longer while the site's Cloudflare check clears",
+    "fileSize": 65635,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=primewire.mov&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8b7702ebb2eeb3a2d070d3b08e933254f507afc326c4140913b70df515bb318b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieBoxWeb.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MovieBoxWeb",
+    "internalName": "MovieBoxWeb",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV shows, anime and short dramas from MovieBox (moviebox.ac) - direct 360p to 1080p streams with subtitles. Blocked by some internet providers, which then needs a VPN",
+    "fileSize": 67042,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=moviebox.ac&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-cea7242cc97ddf133651a421fa6e8c3355c97ff32d6a273f0c78ac47e2ce8746"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PressPlayZ.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "PressPlayZ",
+    "internalName": "PressPlayZ",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV shows from PressPlayZ (pressplayz.top) - TMDB catalogue played through the VidNext server, with VidFast as backup",
+    "fileSize": 65310,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=pressplayz.top&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-b3e484f744bc463c05deb80b486c42c978921320a73a4dfc9d07191f7a1323d5"
+  },
+  {
+    "iconUrl": "https://hitvweb.org/favicon.ico",
+    "fileHash": "sha256-173301e30af2ef0ddd23bb5726cd74572d0c584c4d1f3118f3e25f50903ca49d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/astamo1/hitv-cloudstream",
+    "fileSize": 28281,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "hitv-cloudstream"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "HiTV",
+    "description": "HiTV - K-Dramas, TV series, movies and anime (hitvweb.org)",
+    "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
+    "name": "HiTV"
   }
 ]

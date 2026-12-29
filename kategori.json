@@ -4,15 +4,15 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 228
+      "urlCount": 231
     },
     {
       "name": "Series",
-      "urlCount": 230
+      "urlCount": 234
     },
     {
       "name": "Anime",
-      "urlCount": 237
+      "urlCount": 238
     },
     {
       "name": "Cartoon",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Asian Drama",
-      "urlCount": 105
+      "urlCount": 108
     },
     {
       "name": "Livestream",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Documentary",
-      "urlCount": 4
+      "urlCount": 5
     },
     {
       "name": "Torrent",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 481,
+  "urlCount": 483,
   "needsReviewCount": 3,
   "items": [
     {
@@ -6039,82 +6039,9 @@
       "needsReview": false
     },
     {
-      "internalName": "Arc018",
-      "name": "Arc018",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Atlantic",
-      "name": "Atlantic",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Easterneuropeanmovies",
       "name": "Easterneuropeanmovies",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
-      "categories": [
-        "Movie"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Kototv",
-      "name": "Kototv",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
-      "categories": [
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Anime",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Movie4",
-      "name": "Movie4",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Retroflix",
-      "name": "Retroflix",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
       "categories": [
         "Movie"
       ],
@@ -6871,19 +6798,6 @@
       "needsReview": false
     },
     {
-      "internalName": "XmoviesForYou",
-      "name": "XmoviesForYou",
-      "url": "https://raw.githubusercontent.com/techmind09/sturdyfishstick/builds/XmoviesForYou.cs3",
-      "categories": [
-        "Movie"
-      ],
-      "originalTvTypes": [
-        "Movie"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "LightFlix",
       "name": "LightFlix",
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
@@ -7409,6 +7323,140 @@
       ],
       "originalTvTypes": [
         "Live",
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "SubMaster",
+      "name": "SubMaster",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama",
+        "Documentary"
+      ],
+      "originalTvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA",
+        "TvSeries",
+        "Movie",
+        "AsianDrama",
+        "Documentary"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "UnityStream",
+      "name": "UnityStream",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/UnityStream.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "SubSL",
+      "name": "SubSL",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/SubSL.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "AsianDrama"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "M4uHD",
+      "name": "M4uHD",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/M4uHD.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "PrimeWire",
+      "name": "PrimeWire",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PrimeWire.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "MovieBoxWeb",
+      "name": "MovieBoxWeb",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieBoxWeb.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AsianDrama"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "PressPlayZ",
+      "name": "PressPlayZ",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PressPlayZ.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "HiTV",
+      "name": "HiTV",
+      "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
         "Movie",
         "TvSeries"
       ],

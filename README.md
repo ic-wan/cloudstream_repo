@@ -60,14 +60,14 @@ Alur kerja:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2026-12-28 06:40:51 WIB**
+- Terakhir dijalankan: **2026-12-29 09:55:01 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
-- Plugin aktif di katalog: **481**
-- Repo sumber baru ditemukan: **0**
-- Arsip plugin tidak aktif: **10**
-- Dipindahkan ke hapus.txt: **0**
+- Plugin aktif di katalog: **483**
+- Repo sumber baru ditemukan: **2**
+- Arsip plugin tidak aktif: **15**
+- Dipindahkan ke hapus.txt: **5**
 - Dipulihkan dari hapus.txt: **0**
-- Plugin baru dari sumber: **1**
+- Plugin baru dari sumber: **8**
 - Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **1**
 - Daftar sumber gagal dibaca: **12**
 
@@ -79,24 +79,24 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2026-12-28 06:40:56 WIB**
+- Pemeriksaan terakhir: **2026-12-29 09:55:17 WIB**
 - Sinkronisasi katalog: **SUCCESS**
 - Quality gate: **SUCCESS — ADA TEMUAN**
 - Status keseluruhan: **PERLU PERHATIAN**
-- [Detail GitHub Actions run #52189415519](https://github.com/ic-wan/cloudstream_repo/actions/runs/52189415519)
+- [Detail GitHub Actions run #52436473784](https://github.com/ic-wan/cloudstream_repo/actions/runs/52436473784)
 - [Indeks kategori setiap URL](kategori.json)
 
 **Hasil pemeriksaan kualitas terakhir:**
-- Paket diperiksa: **481**
-- Lulus validasi statis: **478**
-- Gagal validasi statis: **3**
-- Peringatan metadata: **101**
-- Perbaikan metadata: **26**
+- Paket diperiksa: **483**
+- Lulus validasi statis: **481**
+- Gagal validasi statis: **2**
+- Peringatan metadata: **100**
+- Perbaikan metadata: **7**
 - Konflik provider: **5**
 - Duplikat identik dibersihkan: **0**
-- URL dikategorikan: **481**
+- URL dikategorikan: **483**
 - URL perlu tinjauan kategori: **3**
-- Distribusi kategori: **Movie=228; Series=230; Anime=237; Cartoon=25; Asian Drama=105; Livestream=32; Documentary=4; Torrent=6; Audio=6; Others=42**
+- Distribusi kategori: **Movie=231; Series=234; Anime=238; Cartoon=25; Asian Drama=108; Livestream=32; Documentary=5; Torrent=6; Audio=6; Others=42**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->

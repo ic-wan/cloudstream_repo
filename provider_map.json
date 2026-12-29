@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNomor": 497,
+  "nextNomor": 505,
   "providers": [
     {
       "nomor": 1,
@@ -2481,6 +2481,46 @@
       "nomor": 496,
       "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
       "internalName": "SportzxProvider"
+    },
+    {
+      "nomor": 497,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
+      "internalName": "SubMaster"
+    },
+    {
+      "nomor": 498,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/UnityStream.cs3",
+      "internalName": "UnityStream"
+    },
+    {
+      "nomor": 499,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/SubSL.cs3",
+      "internalName": "SubSL"
+    },
+    {
+      "nomor": 500,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/M4uHD.cs3",
+      "internalName": "M4uHD"
+    },
+    {
+      "nomor": 501,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PrimeWire.cs3",
+      "internalName": "PrimeWire"
+    },
+    {
+      "nomor": 502,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieBoxWeb.cs3",
+      "internalName": "MovieBoxWeb"
+    },
+    {
+      "nomor": 503,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PressPlayZ.cs3",
+      "internalName": "PressPlayZ"
+    },
+    {
+      "nomor": 504,
+      "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
+      "internalName": "HiTV"
     }
   ]
 }

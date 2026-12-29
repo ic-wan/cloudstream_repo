@@ -389,12 +389,7 @@
 394/NarulDonghua/Anime/en
 395/XiaoBhai/Movie,Anime/en
 396/MeowTV/Movie,Series,Anime,Cartoon/en
-397/Arc018/Movie,Series/en
-398/Atlantic/Movie,Series/en
 399/Easterneuropeanmovies/Movie/en
-400/Kototv/Series,Anime/en
-401/Movie4/Movie,Series/en
-402/Retroflix/Movie/en
 403/AnimeFlix/Anime/en
 404/AnimeX/Anime/en
 405/AnimoTvSlash/Anime/en
@@ -445,7 +440,6 @@
 452/ShakzzVerse/Movie,Series/en
 453/Viu/Movie,Series/en
 458/Pvzija/Movie/en
-461/XmoviesForYou/Movie/en
 463/LightFlix/Movie,Series/en
 464/SevenReels/Movie,Series/en
 465/Velarium/Movie,Series/en
@@ -480,3 +474,11 @@
 494/ToonTales/Cartoon/en
 495/DaddyLive/Series,Livestream/en
 496/SportzxProvider/Movie,Series,Livestream/en
+497/SubMaster/Movie,Series,Anime,Asian Drama,Documentary/en
+498/UnityStream/Movie,Series/en
+499/SubSL/Movie,Series,Asian Drama/en
+500/M4uHD/Movie,Series/en
+501/PrimeWire/Movie,Series/en
+502/MovieBoxWeb/Movie,Series,Anime,Asian Drama/en
+503/PressPlayZ/Movie,Series/en
+504/HiTV/Movie,Series/en

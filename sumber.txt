@@ -366,3 +366,9 @@ https://raw.githubusercontent.com/youssefsouri90-art/animewitcher-cloudstream/ma
 
 GitHub discovery - alkhan-de0s/lfcaze-tv:
 https://raw.githubusercontent.com/alkhan-de0s/lfcaze-tv/master/repo.json
+
+GitHub discovery - astamo1/hitv-cloudstream:
+https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/repo.json
+
+GitHub discovery - bebokurd/cloudstreamrepo:
+https://raw.githubusercontent.com/bebokurd/cloudstreamrepo/main/repo.json
