@@ -4,15 +4,15 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 231
+      "urlCount": 222
     },
     {
       "name": "Series",
-      "urlCount": 234
+      "urlCount": 225
     },
     {
       "name": "Anime",
-      "urlCount": 238
+      "urlCount": 235
     },
     {
       "name": "Cartoon",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Asian Drama",
-      "urlCount": 108
+      "urlCount": 107
     },
     {
       "name": "Livestream",
@@ -36,14 +36,14 @@
     },
     {
       "name": "Audio",
-      "urlCount": 6
+      "urlCount": 4
     },
     {
       "name": "Others",
       "urlCount": 42
     }
   ],
-  "urlCount": 483,
+  "urlCount": 474,
   "needsReviewCount": 3,
   "items": [
     {
@@ -6261,70 +6261,6 @@
       "needsReview": false
     },
     {
-      "internalName": "Almostott",
-      "name": "Almostott",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Almostott.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Arcod",
-      "name": "Arcod",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Arcod.cs3",
-      "categories": [
-        "Audio",
-        "Others"
-      ],
-      "originalTvTypes": [
-        "Music",
-        "Others"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "CineLite",
-      "name": "CineLite",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/CineLite.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Cinesrc",
-      "name": "Cinesrc",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cinesrc.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "ClownIPTVPlus",
       "name": "ClownIPTVPlus",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
@@ -6350,38 +6286,6 @@
         "Movie",
         "TvSeries",
         "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Flixoid",
-      "name": "Flixoid",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Flixoid.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "FlixVision",
-      "name": "FlixVision",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/FlixVision.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -6423,19 +6327,6 @@
       ],
       "originalTvTypes": [
         "AsianDrama"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Monochrome",
-      "name": "Monochrome",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Monochrome.cs3",
-      "categories": [
-        "Audio"
-      ],
-      "originalTvTypes": [
-        "Music"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -6492,23 +6383,6 @@
       "needsReview": false
     },
     {
-      "internalName": "Netout",
-      "name": "Netout",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Netout.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "Pahenime",
       "name": "Pahenime",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Pahenime.cs3",
@@ -6538,23 +6412,6 @@
       "internalName": "RedFlix",
       "name": "RedFlix",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/RedFlix.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Reezn",
-      "name": "Reezn",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Reezn.cs3",
       "categories": [
         "Movie",
         "Series",
@@ -6625,23 +6482,6 @@
         "Anime",
         "AnimeMovie",
         "AsianDrama"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "Vivarium",
-      "name": "Vivarium",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vivarium.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Anime"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
       ],
       "unknownTvTypes": [],
       "needsReview": false
@@ -7368,41 +7208,9 @@
       "needsReview": false
     },
     {
-      "internalName": "SubSL",
-      "name": "SubSL",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/SubSL.cs3",
-      "categories": [
-        "Movie",
-        "Series",
-        "Asian Drama"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries",
-        "AsianDrama"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
       "internalName": "M4uHD",
       "name": "M4uHD",
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/M4uHD.cs3",
-      "categories": [
-        "Movie",
-        "Series"
-      ],
-      "originalTvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "unknownTvTypes": [],
-      "needsReview": false
-    },
-    {
-      "internalName": "PrimeWire",
-      "name": "PrimeWire",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PrimeWire.cs3",
       "categories": [
         "Movie",
         "Series"
@@ -7434,9 +7242,9 @@
       "needsReview": false
     },
     {
-      "internalName": "PressPlayZ",
-      "name": "PressPlayZ",
-      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PressPlayZ.cs3",
+      "internalName": "HiTV",
+      "name": "HiTV",
+      "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
       "categories": [
         "Movie",
         "Series"
@@ -7449,16 +7257,63 @@
       "needsReview": false
     },
     {
-      "internalName": "HiTV",
-      "name": "HiTV",
-      "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
+      "internalName": "PikPakDriveProvider",
+      "name": "PikPakDriveProvider",
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/PikPakDriveProvider.cs3",
+      "categories": [
+        "Others"
+      ],
+      "originalTvTypes": [
+        "Others"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "HiStream",
+      "name": "HiStream",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HiStream.cs3",
       "categories": [
         "Movie",
-        "Series"
+        "Series",
+        "Anime"
       ],
       "originalTvTypes": [
         "Movie",
-        "TvSeries"
+        "TvSeries",
+        "Anime"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "VylaTube",
+      "name": "VylaTube",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/VylaTube.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "Omoiko",
+      "name": "Omoiko",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Omoiko.cs3",
+      "categories": [
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
       ],
       "unknownTvTypes": [],
       "needsReview": false

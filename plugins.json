@@ -4298,7 +4298,7 @@
       "Phisher98"
     ],
     "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
-    "fileSize": 378959,
+    "fileSize": 380774,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -4310,7 +4310,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f6202b1413fddeb44fa389b7d1e7c0a4493c30fca1839369899e1eb57c2da4fe"
+    "fileHash": "sha256-ef04a958865f9e9f1f9432d15a07c7e706c297aae8f8e4aa1935b6f4a1a338be"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
@@ -5195,7 +5195,7 @@
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 18228,
+    "fileSize": 23516,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "en",
     "tvTypes": [
@@ -5204,7 +5204,7 @@
     ],
     "iconUrl": "https://www.area-documental.com/Favicons/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0c31c535498641013a249c134238c98efe1d397ebfedc9806a65b2612c5e9bae"
+    "fileHash": "sha256-7f78d5da64eec98059b8c7fb2aa1a9ca42aa8514b18e43274b5c13c63d48ff0a"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SportsBiteProvider.cs3",
@@ -5216,7 +5216,7 @@
       "redblacker8"
     ],
     "description": "Live sports from SportsBite",
-    "fileSize": 60111,
+    "fileSize": 62016,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "en",
     "tvTypes": [
@@ -5224,7 +5224,7 @@
     ],
     "iconUrl": "https://sportsbite.org/og-image.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ea36bb395ca4a9ca1dbe577cc00c1f178f5f6e31d642b39b883fc749c8bdfc56"
+    "fileHash": "sha256-c88e80c34a700d0adf7c5e0677c847e3b14ac561e7a96758f7c4c03222b688bf"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=divicast.study&sz=64",
@@ -5522,7 +5522,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 760235,
+    "fileSize": 770604,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5531,7 +5531,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-cb8a4001b848e953f3a017147db51915d8bddf6b81f62c65a9439632feda6c73"
+    "fileHash": "sha256-8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -7978,10 +7978,10 @@
   },
   {
     "iconUrl": "https://javfc2.xyz/favicon.ico",
-    "fileHash": "sha256-e60110d7c4a5af2e80bae0d61b4bd516997973af2d184ed6cc53c863e0e445b2",
+    "fileHash": "sha256-0192de0667cb610c1b5c53423bd99b8285b07a0669e74d235157575d65f0f52f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
-    "fileSize": 156781,
+    "fileSize": 156876,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8668,92 +8668,6 @@
     "fileHash": "sha256-200526fed7d9a4790fae8bfca0faed220d59dc13adeb31c164cea304812bf986"
   },
   {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Almostott.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Almostott",
-    "internalName": "Almostott",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies, TV and anime from Almostott (almostott.aethoflix.world) - TMDB catalog, 13 embed servers incl. anime (MegaPlay, 4Animo, Vumeto)",
-    "fileSize": 96118,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=almostott.aethoflix.world&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-2d56427c475bb39a145616904644ef0c97ad39c6281ca188722f4ede8b371683"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Arcod.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "Arcod",
-    "internalName": "Arcod",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Arcod - lossless music from player.arcod.xyz. Search songs and albums and play them in FLAC. Signing in from settings is optional - the catalogue plays without it.",
-    "fileSize": 77007,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Music",
-      "Others"
-    ],
-    "iconUrl": "https://player.arcod.xyz/favicon.ico",
-    "apiVersion": 1,
-    "fileHash": "sha256-470bc6e6edcf89ecd71ecb81ea089b13deb5a5810318238c0dc2a261d17c4f80"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/CineLite.cs3",
-    "status": 1,
-    "version": 30,
-    "name": "CineLite",
-    "internalName": "CineLite",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from CineLite (cinelite.xyz) - TMDB catalog with HLS streams",
-    "fileSize": 150616,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://cinelite.xyz/cinelite-logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d58f381e28eda9d6c1e8dba22241dbd1e4d96829b2a0e583b1556246f877ffb2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Cinesrc.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "Cinesrc",
-    "internalName": "Cinesrc",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "CineSrc - search any movie or series by title and get every server it offers, resolved through the site's own player",
-    "fileSize": 67350,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cinesrc.st&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-8f9fd2bbcb12469cd7d9baac9de57fed913bb4642639616e13a109273a93a3ce"
-  },
-  {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
     "status": 1,
     "version": 6,
@@ -8794,49 +8708,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=cyneva.space&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-63367bc5a93eb9ca197ba3c437fd388edc334381c0550b4476eb36bdcb65e436"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Flixoid.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "Flixoid",
-    "internalName": "Flixoid",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from Flixoid (FlixTech) - TMDB catalogue with multiple stream servers (VidRock, VidLink, VidFast, Vidsrc and more), subtitles and a Cloudflare bypass",
-    "fileSize": 89306,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=flixoid.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-8a6eb2716f96bdb39ae847cd0fa2850b2164e0bbba5f7ea5d7811b41410d8e22"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/FlixVision.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "FlixVision",
-    "internalName": "FlixVision",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies & series from the Flix Vision app: TMDB catalogue with its FVStream sources (Dexter, AllMovieLand multi-audio incl. Hindi, VixSrc, Cloudnestra)",
-    "fileSize": 121950,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=flixvision.tv&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-c168efa270c4e862cbff97134068159aa2e0f748b573e4144d2747c624eccbb6"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HotPlot.cs3",
@@ -8900,26 +8771,6 @@
     "fileHash": "sha256-a66572b322e06d790af14936d5b258d291e6c7cc2d81725aa06de52ba310e6b1"
   },
   {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Monochrome.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "Monochrome",
-    "internalName": "Monochrome",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Lossless music from Monochrome (monochrome.st) - search songs, albums and artists; passes the site's playback check automatically",
-    "fileSize": 82106,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Music"
-    ],
-    "iconUrl": "https://monochrome.st/assets/appicon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-1ce835da937c69b20a7348ba6597130fc57d86a1e4f50113d010b57dead6d4a4"
-  },
-  {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieNerds.cs3",
     "status": 1,
     "version": 11,
@@ -8929,7 +8780,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Movies and TV shows from movienerds.site - TMDB catalogue with HLS streams and subtitles",
-    "fileSize": 73310,
+    "fileSize": 103030,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -8939,7 +8790,7 @@
     ],
     "iconUrl": "https://movienerds.site/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-e6221c3fd46a5f5438ac0504fbf8020a47a33acd6ce0b74e3503642f90bc374e"
+    "fileHash": "sha256-9f644ebc4fd7d5dc2c7e8baed025f97fea0cb2e47cb9db9ed67f3afa2ddf2003"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MusicBox.cs3",
@@ -8986,28 +8837,6 @@
     "fileHash": "sha256-0d385727a66e75d81c8e0c4ef2753fdcc710a14cf1585b95477cf8bb695ef1f6"
   },
   {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Netout.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "Netout",
-    "internalName": "Netout",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "NetOut (netout.pages.dev) - movies, series, anime and dramas with the site's own HLS streams, multiple servers, audio tracks and subtitles",
-    "fileSize": 79896,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=netout.pages.dev&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-9b7fb1b3842504896c37ad834f5654a3296034b98fbf57dff75d9aab1b891ef6"
-  },
-  {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Pahenime.cs3",
     "status": 1,
     "version": 8,
@@ -9017,7 +8846,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Anime from Pahenime - catalogue, search, series details and every episode/quality, with the site's image-wrapped HLS decoded through a localhost proxy",
-    "fileSize": 92160,
+    "fileSize": 120475,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -9025,7 +8854,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=pahenime.com&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-f09832e83030ad2cef51e8bdf10820b5b8f8473117601c602c7ba46aad36e2ab"
+    "fileHash": "sha256-2a43ca7ad0d7ea85c3ea8e60e52821f9261c5d9eb564ee2643feaa8a8270599c"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PopupBlocker.cs3",
@@ -9067,28 +8896,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=redflix.one&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-d911d3986f1b10e93c251df970f252b180c4b03cc9b97a416d508051a6bb30f8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Reezn.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "Reezn",
-    "internalName": "Reezn",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from Reezn (reezntvapp.com) - TMDB catalogue with multiple stream servers (VidRock, VidLink and embeds), subtitles and a Cloudflare bypass",
-    "fileSize": 98261,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=reezntvapp.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-d4a9d176271495b34867a64f4de7b4745648dd9e79bf07e9f5f75222fa401945"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/StoryReel.cs3",
@@ -9174,28 +8981,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=moviesbox.net.co&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-f312ba5a56165521d923175b0606cc2fb9eaba491417f0e44e4314132f3f1f98"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Vivarium.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "Vivarium",
-    "internalName": "Vivarium",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV from Vivarium (vivarium.su) - TMDB catalog, streams caught behind Cloudflare in a hidden browser",
-    "fileSize": 121832,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=vivarium.su&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-a891d5b531be2bfec798fb0f559f659a292d8c4d100212cff7f50646f9b4c516"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
@@ -9416,7 +9201,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d00c6d34f9eb7c246f9625db332ba86697b14f448cd3a0a6f606195c01ac8056"
+    "fileHash": "sha256-09a1eb6bf513819c1ab029c082631af317ea61e6b6a1e10e49ac34f0e8db3391"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
@@ -10160,7 +9945,7 @@
       "Phisher98"
     ],
     "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
-    "fileSize": 435818,
+    "fileSize": 443808,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -10174,7 +9959,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
     "apiVersion": 1,
-    "fileHash": "sha256-777d536bc543035e59d88b6c14533d6781b8dc0fd1310d4db14b24248361aa22"
+    "fileHash": "sha256-a55e0e002094a258a31b97ac49fdc614ba1616046a0b2001ddb30629e7a151b5"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/UnityStream.cs3",
@@ -10186,7 +9971,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Unity Stream - browse TMDB movies and series, then watch through every other installed extension at once: it searches each extension, matches the title and episode, and brings all found streams together, best quality first",
-    "fileSize": 160938,
+    "fileSize": 170983,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -10195,29 +9980,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-605c37d68934f37d74006a72fcfc777f9c76c577124ca62df9dcda88361b9376"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/SubSL.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "SubSL",
-    "internalName": "SubSL",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from subSL (subsl.top) - direct 720p/1080p streams with Sinhala subtitles",
-    "fileSize": 63375,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=subsl.top&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-e5d4a9cf2d88974b727d7277f6fa202ead7ccac02f15b7625172ffb62e0f4717"
+    "fileHash": "sha256-d204fe97b648a33b34eee44b5009ef765eefa0992a298689afd6316ce5f0256a"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/M4uHD.cs3",
@@ -10241,27 +10004,6 @@
     "fileHash": "sha256-281bf18a58a2fd52f1eca81a45d35f30c13916d65eaddbeded0a2884703420e7"
   },
   {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PrimeWire.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "PrimeWire",
-    "internalName": "PrimeWire",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from PrimeWire (primewire.mov) - community links to Voe, Dood, Vidmoly, Streamwish, Filemoon and more. The first video may take longer while the site's Cloudflare check clears",
-    "fileSize": 65635,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=primewire.mov&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-8b7702ebb2eeb3a2d070d3b08e933254f507afc326c4140913b70df515bb318b"
-  },
-  {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieBoxWeb.cs3",
     "status": 1,
     "version": 1,
@@ -10271,7 +10013,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Movies, TV shows, anime and short dramas from MovieBox (moviebox.ac) - direct 360p to 1080p streams with subtitles. Blocked by some internet providers, which then needs a VPN",
-    "fileSize": 67042,
+    "fileSize": 68075,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -10282,35 +10024,14 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=moviebox.ac&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-cea7242cc97ddf133651a421fa6e8c3355c97ff32d6a273f0c78ac47e2ce8746"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/PressPlayZ.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "PressPlayZ",
-    "internalName": "PressPlayZ",
-    "authors": [
-      "khalsatorrent-droid"
-    ],
-    "description": "Movies and TV shows from PressPlayZ (pressplayz.top) - TMDB catalogue played through the VidNext server, with VidFast as backup",
-    "fileSize": 65310,
-    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=pressplayz.top&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-b3e484f744bc463c05deb80b486c42c978921320a73a4dfc9d07191f7a1323d5"
+    "fileHash": "sha256-9370092f7e7d193106b74a3ef388d1aab325865049ef4e6c183ebe0945441261"
   },
   {
     "iconUrl": "https://hitvweb.org/favicon.ico",
-    "fileHash": "sha256-173301e30af2ef0ddd23bb5726cd74572d0c584c4d1f3118f3e25f50903ca49d",
+    "fileHash": "sha256-7644aa2fa609fc7c0c33ab77309f44ab06f17de87c122c27ecc5a7b68dea37b3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/astamo1/hitv-cloudstream",
-    "fileSize": 28281,
+    "fileSize": 35927,
     "status": 1,
     "language": "en",
     "authors": [
@@ -10325,5 +10046,91 @@
     "description": "HiTV - K-Dramas, TV series, movies and anime (hitvweb.org)",
     "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
     "name": "HiTV"
+  },
+  {
+    "iconUrl": "https://mypikpak.com/apple-touch-icon.png",
+    "fileHash": "sha256-b5571108c152b30f3204598000ff854570cd0aa55362589318388b68fbea56a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/AYEmoon777/cloudstream-custom-repo",
+    "fileSize": 156805,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "AYEmoon777"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 1,
+    "internalName": "PikPakDriveProvider",
+    "description": "LTX 无码破解 Share 水卜さくら - MIDA-669 アへ顔キメセク全裸メイド [LTX破解] 柏木ふみか - EBWH-338 穴が足りない集... available for high-speed download on PikPak and streaming across multiple devices.",
+    "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/PikPakDriveProvider.cs3",
+    "name": "PikPakDriveProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HiStream.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "HiStream",
+    "internalName": "HiStream",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV and anime from HiStream - its own players plus the other servers in its list",
+    "fileSize": 131308,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=histream.dpdns.org&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-556f2563724b7fd09265f8c4df569f92ec8833726129fbf67ebbb964de30fcc1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/VylaTube.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "VylaTube",
+    "internalName": "VylaTube",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies and TV from VylaTube with the servers in its list",
+    "fileSize": 120795,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yt.vyla.cc&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-36842079e4eaa396ae63335343903e3d395c41a307eb4092a65cb3f29bf4c4b4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Omoiko.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Omoiko",
+    "internalName": "Omoiko",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Anime from Omoiko with subs, hard subs and dubs in up to 1080p",
+    "fileSize": 100284,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=omoiko.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-abdba0b42e3db64614683dc5d7dd75cfe2c9ced5bd7c8a067038042835941d5c"
   }
 ]

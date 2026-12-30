@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNomor": 505,
+  "nextNomor": 509,
   "providers": [
     {
       "nomor": 1,
@@ -2521,6 +2521,26 @@
       "nomor": 504,
       "url": "https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/HiTV.cs3",
       "internalName": "HiTV"
+    },
+    {
+      "nomor": 505,
+      "url": "https://raw.githubusercontent.com/AYEmoon777/cloudstream-custom-repo/builds/PikPakDriveProvider.cs3",
+      "internalName": "PikPakDriveProvider"
+    },
+    {
+      "nomor": 506,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/HiStream.cs3",
+      "internalName": "HiStream"
+    },
+    {
+      "nomor": 507,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/VylaTube.cs3",
+      "internalName": "VylaTube"
+    },
+    {
+      "nomor": 508,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Omoiko.cs3",
+      "internalName": "Omoiko"
     }
   ]
 }

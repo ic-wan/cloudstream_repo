@@ -404,31 +404,21 @@
 414/NetMirror/Movie,Series/en
 415/SevenMovies/Movie,Series/en
 416/StreamCorner/Livestream/en
-417/Almostott/Movie,Series,Anime/en
-418/Arcod/Audio,Others/en
-419/CineLite/Movie,Series,Anime/en
-420/Cinesrc/Movie,Series/en
 421/ClownIPTVPlus/Livestream/en
 422/Cyneva/Movie,Series,Anime/en
-423/Flixoid/Movie,Series,Anime/en
-424/FlixVision/Movie,Series/en
 425/HotPlot/Series/en
 426/Jhoomo/Audio,Others/en
 427/KiligDrama/Asian Drama/en
-428/Monochrome/Audio/en
 429/MovieNerds/Movie,Series,Anime/en
 430/MusicBox/Audio,Others/en
 431/NartoDrama/Movie,Series,Anime,Asian Drama/en
-432/Netout/Movie,Series,Anime/en
 433/Pahenime/Anime/en
 434/PopupBlocker/Others/en
 435/RedFlix/Movie,Series,Anime/en
-436/Reezn/Movie,Series,Anime/en
 437/StoryReel/Asian Drama/en
 438/TgMusic/Audio,Others/en
 439/TPlayLive/Livestream/en
 440/Vedu/Movie,Series,Anime,Asian Drama/en
-441/Vivarium/Movie,Series,Anime/en
 442/BasketballReplays/Livestream/en
 443/FootReplays/Others/en
 444/Iwatchtheoffice/Movie/en
@@ -476,9 +466,10 @@
 496/SportzxProvider/Movie,Series,Livestream/en
 497/SubMaster/Movie,Series,Anime,Asian Drama,Documentary/en
 498/UnityStream/Movie,Series/en
-499/SubSL/Movie,Series,Asian Drama/en
 500/M4uHD/Movie,Series/en
-501/PrimeWire/Movie,Series/en
 502/MovieBoxWeb/Movie,Series,Anime,Asian Drama/en
-503/PressPlayZ/Movie,Series/en
 504/HiTV/Movie,Series/en
+505/PikPakDriveProvider/Others/en
+506/HiStream/Movie,Series,Anime/en
+507/VylaTube/Movie,Series,Anime/en
+508/Omoiko/Anime/en
