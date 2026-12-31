@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNomor": 509,
+  "nextNomor": 511,
   "providers": [
     {
       "nomor": 1,
@@ -2541,6 +2541,16 @@
       "nomor": 508,
       "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Omoiko.cs3",
       "internalName": "Omoiko"
+    },
+    {
+      "nomor": 509,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TungTube.cs3",
+      "internalName": "TungTube"
+    },
+    {
+      "nomor": 510,
+      "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
+      "internalName": "IMDbSu"
     }
   ]
 }

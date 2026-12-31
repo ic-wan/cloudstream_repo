@@ -4,15 +4,15 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 222
+      "urlCount": 224
     },
     {
       "name": "Series",
-      "urlCount": 225
+      "urlCount": 227
     },
     {
       "name": "Anime",
-      "urlCount": 235
+      "urlCount": 236
     },
     {
       "name": "Cartoon",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 474,
+  "urlCount": 476,
   "needsReviewCount": 3,
   "items": [
     {
@@ -7314,6 +7314,38 @@
         "Anime",
         "AnimeMovie",
         "OVA"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "TungTube",
+      "name": "TungTube",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TungTube.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "IMDbSu",
+      "name": "IMDbSu",
+      "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
       ],
       "unknownTvTypes": [],
       "needsReview": false

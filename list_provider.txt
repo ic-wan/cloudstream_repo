@@ -473,3 +473,5 @@
 506/HiStream/Movie,Series,Anime/en
 507/VylaTube/Movie,Series,Anime/en
 508/Omoiko/Anime/en
+509/TungTube/Movie,Series,Anime/en
+510/IMDbSu/Movie,Series/en

@@ -5282,7 +5282,7 @@
       "raghav"
     ],
     "description": "Watch Anime in HD with Sub, Dub and Hardsub",
-    "fileSize": 82509,
+    "fileSize": 83052,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5291,7 +5291,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/YxgDK6JP2h08FlpZs__vP2otL3HKp3IXfvb9jVUt0HgWy1V9xcWbIdkH8_o9Z6QQYnRVYPatjcPTcOIpeWtI",
     "apiVersion": 1,
-    "fileHash": "sha256-20ac66c0d1934ab8fe37aa794d42e8272cb970c37ae14b7162c572c9803f59ec"
+    "fileHash": "sha256-29c0b54f87a7e44339861dc76ae9a7059140b8c0ae7f3e4d819cf97b759fb4a9"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anidap.cs3",
@@ -5303,7 +5303,7 @@
       "raghav"
     ],
     "description": "Anime with Sub, Dub from Anidap",
-    "fileSize": 85659,
+    "fileSize": 86134,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5313,7 +5313,7 @@
     ],
     "iconUrl": "https://anidap.lol/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-505a7f2d1a4eb9e3078ed4ad88249471d60dd111a14a3392751fea0c55a49b52"
+    "fileHash": "sha256-7940038919f6f835288644928bad8e2b4fb8e7b849ff524f84f3ddbdd093eec4"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
@@ -5347,7 +5347,7 @@
       "KSHITIJ8473"
     ],
     "description": "AniKoto Anime - Watch Anime Sub & Dub in HD",
-    "fileSize": 65043,
+    "fileSize": 65642,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5357,7 +5357,7 @@
     ],
     "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bc2ef8826a19cfcf88571adc84a3e00156e1bac6abc33906fbabae4013630c0c"
+    "fileHash": "sha256-5d94237c9b0a2f2e066b7689e42df2002ff06d50333cb68379de1e4ccd376ebc"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeInWeb.cs3",
@@ -5369,7 +5369,7 @@
       "raghav"
     ],
     "description": "Anime sub indo from AnimeInWeb with multiple qualities",
-    "fileSize": 125971,
+    "fileSize": 126408,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "id",
     "tvTypes": [
@@ -5380,7 +5380,7 @@
     ],
     "iconUrl": "https://animeinweb.com/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-b32e6abf7d177bb0662e99ce0c3ff1605de9c8eea5b76b6c6909654ce5b1d29f"
+    "fileHash": "sha256-7f2539285b6bfb234fd139ad6d1b8186ed952487208fc28b3a5f57c81189ee13"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeStream.cs3",
@@ -5392,7 +5392,7 @@
       "KSHITIJ8473"
     ],
     "description": "anime with sub and dub and also multi audio and Donghua",
-    "fileSize": 67417,
+    "fileSize": 67882,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5401,7 +5401,7 @@
     ],
     "iconUrl": "https://anime.uniquestream.net/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-00fa82cc808d60f112e24b3a265ecba9a62c6ba07cd80d4ee506e5b27bcd8e2f"
+    "fileHash": "sha256-575f84a44e3ddb88eb6987890b5bce4b8485807a86681ea523f6ac8d6b477710"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniSuge.cs3",
@@ -5413,7 +5413,7 @@
       "raghav"
     ],
     "description": "Anime from AniSuge with Sub and Dub",
-    "fileSize": 78873,
+    "fileSize": 79346,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5423,7 +5423,7 @@
     ],
     "iconUrl": "https://animesuge.at/storage/media/2026/08/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e9547cd5779c43ff29e88aadc2ea627436230c40c2ee0629352093d4abacb02a"
+    "fileHash": "sha256-1434a47a2fdd8c2e5e7ff67a3adcf215a7eae006a6ffa189d6ec0f72084bb388"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniWaves.cs3",
@@ -5435,7 +5435,7 @@
       "raghav"
     ],
     "description": "mostly 720p sub and dub anime",
-    "fileSize": 70628,
+    "fileSize": 71213,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5445,7 +5445,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
     "apiVersion": 1,
-    "fileHash": "sha256-1bf405b4012ce4b556f6b52dfe91c582354e6dd3fa1f3d6269da83d3a3c74e70"
+    "fileHash": "sha256-f3a6bbcefa9ca593330624e267978080eb12138735b67b4c5bf3e1185ddcd18c"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anv.cs3",
@@ -5457,7 +5457,7 @@
       "KSHITIJ8473"
     ],
     "description": "Anime sub and dub",
-    "fileSize": 69254,
+    "fileSize": 69835,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5467,7 +5467,7 @@
     ],
     "iconUrl": "https://anv.to/brand/icon-512.png",
     "apiVersion": 1,
-    "fileHash": "sha256-282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda"
+    "fileHash": "sha256-0916fe07bac8fcd896be28f5250dc62e4356513c9ed4617b85f53d02570c8f1f"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
@@ -5479,7 +5479,7 @@
       "KSHITIJ8473"
     ],
     "description": "Cno - Movies and TV shows with stream and download support",
-    "fileSize": 77414,
+    "fileSize": 78049,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5490,7 +5490,7 @@
     ],
     "iconUrl": "https://cno.to/icons/icon-512.png",
     "apiVersion": 1,
-    "fileHash": "sha256-746c8e7284d94d4f39b1ddaf500d3d0743ff9cb8bd16d88691e179908768b134"
+    "fileHash": "sha256-04bfc2b027c0b5e35a509ca381c154314db9ae64ce6f1e32094050b9fee285c1"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
@@ -5502,7 +5502,7 @@
       "KSHITIJ8473"
     ],
     "description": "Live sports in HD: football, NBA, NFL, UFC, cricket and  live sports channels",
-    "fileSize": 73153,
+    "fileSize": 73689,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5510,7 +5510,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAvvc01IqbjrBZ-AhXwvyrIblnaJBA04IUNKmJNRbqEh46fWVItaGuoRsj&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-6a8f8c635043a9b2a2b0b8ce9786eb0f7642b064208fe59767ee58a3eeff70d3"
+    "fileHash": "sha256-6a957b713806f40e32dea9cbd28c2923c980f81f3eeb2d71d29f5963d22135fa"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
@@ -5522,7 +5522,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 770604,
+    "fileSize": 770976,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5531,7 +5531,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37"
+    "fileHash": "sha256-8a3ed748e8a5ed94328a851cd1bbf75a4ac7ec8f7bcf2e499e22a348edad80e1"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -5543,7 +5543,7 @@
       "KSHITIJ8473"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 92222,
+    "fileSize": 92709,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5553,7 +5553,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14"
+    "fileHash": "sha256-ac9b88aed01f8a3c29c69cf0672f87626f6baf85bfb32054d511f952aadd493d"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -5565,7 +5565,7 @@
       "raghav,cnc"
     ],
     "description": "Watch LIVE TV channels & sports via LIVE TV",
-    "fileSize": 109040,
+    "fileSize": 107397,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5573,7 +5573,7 @@
     ],
     "iconUrl": "https://png.pngtree.com/png-vector/20191026/ourmid/pngtree-live-icon-design-template-vector-isolated-illustration-png-image_1874482.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-1e4d7ccd2f684df4295f552462e1ef61d87e7ec6a24e2d4b38285f34ea7905c9"
+    "fileHash": "sha256-af26a89df3b28c688bda9fa469b8c95ae5d0f430c8dea623b4cd46ebb15cffd9"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
@@ -5585,7 +5585,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
-    "fileSize": 77314,
+    "fileSize": 78460,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5596,7 +5596,7 @@
     ],
     "iconUrl": "https://www.racz.to/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-933a078bb82a4b3b980e41366e9af7261b0e846d44a414472e979baa6df38248"
+    "fileHash": "sha256-6b7ee9dfd44ba2c24c0428cae8b3d802416d9856d1ed73184e57734e16eba350"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Multimovies.cs3",
@@ -5608,7 +5608,7 @@
       "raghav,phisher,csksy"
     ],
     "description": "Multimovies - Movies, TV Shows & Anime",
-    "fileSize": 163246,
+    "fileSize": 163618,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5618,7 +5618,7 @@
     ],
     "iconUrl": "https://m1.multimovies.courses/assets/img/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a19d1c96f91903242447066f0aa5d18598f9a391202c824aa8e911fe062d3a6d"
+    "fileHash": "sha256-0c84ff5d31a7314a51bef70e0a9f0ceebb5ee35305040ddd1f401c2bd4d25359"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Nepu.cs3",
@@ -5630,7 +5630,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies, shows, cartoons and anime in HD",
-    "fileSize": 87559,
+    "fileSize": 88159,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5642,7 +5642,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/RVADHx9LB0v5T0icvbhDrnVN32jrNMGG6MpDKWnHK6uPIQESx0yIIbQNQBCj_GcX42HqnQ6Bf1sfkTKDMSrnQQ=w240-h480-rw",
     "apiVersion": 1,
-    "fileHash": "sha256-629651e0f80fa1f6c9a5bcf45ed94c7440db12e15508ca30060e6c0879dcc970"
+    "fileHash": "sha256-4cddacd70d9d798e7c3199e101258be162f391981159a58b3ff55076841dc800"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -5654,7 +5654,7 @@
       "raghav"
     ],
     "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
-    "fileSize": 113647,
+    "fileSize": 114204,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5666,7 +5666,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65"
+    "fileHash": "sha256-9a71d4e7f2f4f83b1de43a1c21a4bba4f459259c3f7e9b8891fe2566abb20058"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
@@ -5678,7 +5678,7 @@
       "raghav"
     ],
     "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-    "fileSize": 159297,
+    "fileSize": 159734,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5688,7 +5688,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2fe1985526629f88bb7bc4132105d37e4c4737ca7ee2e195d304b34b29694c16"
+    "fileHash": "sha256-702445d38e95922c41a7606abdd80d4809aa2ac9b79e851889fd2fbc58e511be"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NineAnime.cs3",
@@ -5700,7 +5700,7 @@
       "raghav"
     ],
     "description": "anime from 9anime clone with sub and dub",
-    "fileSize": 56433,
+    "fileSize": 57034,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5710,7 +5710,7 @@
     ],
     "iconUrl": "https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly9pLmF1ZGlvbWFjay5jb20vOWFuaW1lcy8zODE4MDE3MGZmLndlYnA%2FbWluPXRydWUmaGVpZ2h0PTE0MDAmd2lkdGg9MTQwMA%3D%3D/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D",
     "apiVersion": 1,
-    "fileHash": "sha256-f47f20dd87d25af0231633ef71e393fb0f007d321efa527991a3309b06fc53c0"
+    "fileHash": "sha256-d96402a548217e22a05f8ee79da495dc1ef5bac062d49a58b3962e8e88167f04"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
@@ -5722,7 +5722,7 @@
       "KSHITIJ8473"
     ],
     "description": "Play4u - Movies and series with multi-language audio and quality options",
-    "fileSize": 75688,
+    "fileSize": 76417,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5731,7 +5731,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
     "apiVersion": 1,
-    "fileHash": "sha256-b712c44c2f63353093ebd22fa03f70f4cc46034f6a948198487bca96dc59cd39"
+    "fileHash": "sha256-c822694c88d5cc94b4fc28c49c65e431daa899f64ce35e662bada263fabd3447"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
@@ -5743,7 +5743,7 @@
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 681888,
+    "fileSize": 682929,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5753,7 +5753,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995"
+    "fileHash": "sha256-7a0c556856e6bd6ae94fd95c59780866e4bb51bfa3037689b3a6a94bda5805ba"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
@@ -5765,7 +5765,7 @@
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 672921,
+    "fileSize": 673790,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5775,7 +5775,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212"
+    "fileHash": "sha256-0e4b4cf05be747b54755125fffbb68d0e8a1dd21dc1ba118023661530fb2a26c"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TorrentsV1.cs3",
@@ -5812,7 +5812,7 @@
       "raghav"
     ],
     "description": "Anime and movies from 2Dhive with Sub and Dub support",
-    "fileSize": 60769,
+    "fileSize": 61310,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5822,7 +5822,7 @@
     ],
     "iconUrl": "https://wallpapers.com/images/hd/anime-symbols-full-metal-alchemist-homunculi-black-and-red-59twpz44gslsiv1o.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-13f9636077114d0c42a5d0b78272393f82456c76e89e107328f46af1b5c6ce09"
+    "fileHash": "sha256-9e7ec6139fefd9faf136b88867bd6392287d061f70b34278279c61dea9da0ea9"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Xanime.cs3",
@@ -5834,7 +5834,7 @@
       "KSHITIJ8473"
     ],
     "description": "anime with sub and dub",
-    "fileSize": 57660,
+    "fileSize": 58171,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -5844,7 +5844,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=xanime.me&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-48facdbf628acb6832dbdb43ba93490cfcb0b742d870f462d81ae499b1680a3e"
+    "fileHash": "sha256-96393b22d7f70a2f6fe1b1f386e58459a5e80f1ee5ff979296108ac3250a3b45"
   },
   {
     "version": 16,
@@ -7618,7 +7618,7 @@
       "raghav"
     ],
     "description": "stream movies & TV series HINDI,ENGLISH - TheMoviesFlix Provider",
-    "fileSize": 83418,
+    "fileSize": 83835,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -7627,7 +7627,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj_C9WX4AwepepLyw_cF-EIJeRpqgI4wDiquYSoP9xDFFAKFtTVM-P_zo&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-95501d0fcafbf528d8089decf17d9a1535812998619d84efd067c79dd275cca2"
+    "fileHash": "sha256-2ae03640c84de9c20ce52a24685f4e1538072f1c76e963166e8df720b9d56d6c"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/VegaMovies.cs3",
@@ -7639,7 +7639,7 @@
       "KSHITIJ8473"
     ],
     "description": "Movies and series from Vegamovies and Rogmovies in one place",
-    "fileSize": 93056,
+    "fileSize": 93652,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -7648,7 +7648,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
     "apiVersion": 1,
-    "fileHash": "sha256-566daecae653df761a199c36bafd8aeff8327c3d2c2e9632bec658ef03334158"
+    "fileHash": "sha256-0e325094229f1dec2792d4bf5a2ccce76e5fac0841a2ce7c996156bf2c7723b1"
   },
   {
     "version": 18,
@@ -8326,10 +8326,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-164be725b4221f590ab147c33be3ce77e91344a77fe2137e03b73c3f0080db4a",
+    "fileHash": "sha256-f107cf4714de37cd17b386a04395d5f48bd91639fde074e90f2ee3ed76dd95dc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 248060,
+    "fileSize": 254406,
     "status": 1,
     "language": "en",
     "authors": [
@@ -8354,7 +8354,7 @@
       "NropVox"
     ],
     "description": "Anime series and movies from AnimeFlix (Japanese with English subs, some dual/multi audio). Plays the DriveSeed mirrors of every quality: Instant (Google) cannot seek; Cloud (R2) is used when reachable.",
-    "fileSize": 47233,
+    "fileSize": 54602,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8363,7 +8363,7 @@
     ],
     "iconUrl": "https://animeflix.my/wp-content/uploads/2019/10/cropped-PicsArt_10-17-05.45.42-Custom-192x192.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d4eaf02ab637ff61576747885f97ecfc2b7915c8ba12a459c5efd1c8d9bf597b",
+    "fileHash": "sha256-a3dfaf1bb8c30b692215590b61a63da812459c27f460f9b9682f8b376cfa6190",
     "jarFileSize": 233382,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeFlix.jar",
     "jarHash": "sha256-fc3352266baec5aa30bd66523f2a4bc43fa5967330a7821e2658c260c58e5c7e"
@@ -8378,7 +8378,7 @@
       "NropVox"
     ],
     "description": "Anime from AnimeX (animex.one). Sub and dub HLS streams from several servers, with multi-language soft subtitles.",
-    "fileSize": 57623,
+    "fileSize": 66071,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8388,7 +8388,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animex.one&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-c2906c1afb05ac9b0f69186229a7069afe94f3da6684c469df31afb8616bdc2f",
+    "fileHash": "sha256-73360293f8ab47ffd8835a97cbc919bbaff8345f2255d40ed5b6446e5826563a",
     "jarFileSize": 288784,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimeX.jar",
     "jarHash": "sha256-856cb8aa92aa3a85a6b6ec1494959ba2750713c8ed2e19643fa65105a1fd839e"
@@ -8403,7 +8403,7 @@
       "NropVox"
     ],
     "description": "Anime from animotvslash.org. Sub, SoftSub (ASS subtitle tracks) and Dub; first-party HLS (360p-1080p) and MP4 servers plus third-party mirrors.",
-    "fileSize": 61339,
+    "fileSize": 68382,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8413,7 +8413,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animotvslash.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-dc7751215c7d0724ea4ccaf80a0953b32c7b2c1ff31aaae38d3a49e4df4544bd",
+    "fileHash": "sha256-21a48d21622bece53a0f7dbfb176418caee2eada3908c67d4b3e8ea66e3f34a7",
     "jarFileSize": 313028,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/AnimoTvSlash.jar",
     "jarHash": "sha256-aa2cf1fa9cf95eff90d0a13742178b311a21a4bdb16f31a787f7b188e10abd41"
@@ -8469,7 +8469,7 @@
       "NropVox"
     ],
     "description": "Movies, TV shows and anime from fli.cx. Plays its own HLS copies (up to 4K) with backups, subtitles in many languages, and sub and dub for anime.",
-    "fileSize": 56464,
+    "fileSize": 63508,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8480,7 +8480,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=fli.cx&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-2d20c6484b0356c246d742052d333357b24f47d687f0d7007bf114aa533206c7",
+    "fileHash": "sha256-797ecb5134b34fc185bc89c9185bf0c92d1a116efffd9077df77970bd1b269ac",
     "jarFileSize": 270835,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Flicx.jar",
     "jarHash": "sha256-de745e61699d11c816c0c9441f26f7b0eb232bb183a2de7603d19cb3407bb663"
@@ -8495,7 +8495,7 @@
       "NropVox"
     ],
     "description": "Korean, Chinese, Japanese and Thai dramas, movies and variety shows from GoPlay. Solves GoPlay's access check in a hidden WebView.",
-    "fileSize": 50126,
+    "fileSize": 57325,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8505,7 +8505,7 @@
     ],
     "iconUrl": "https://assets.goplay.su/hearticon180.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6b77adbc9be75ab835b900c2a68fe9b7d3cf3fcbe00a7f829e44e7ce8dfd62c3"
+    "fileHash": "sha256-de1d22e3d32ca4437aa3840c7b492b232c8ae0df8424e3db3f92b7d69544af02"
   },
   {
     "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.cs3",
@@ -8517,7 +8517,7 @@
       "NropVox"
     ],
     "description": "K-, C-, J- and Thai dramas and Asian movies from dramahq.tv (KatDrama, formerly k-drama.in), keyed by TMDB. HLS from the Castle and KissKH servers with many subtitle languages, for the titles the site already has streams for.",
-    "fileSize": 35596,
+    "fileSize": 43151,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8526,7 +8526,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dramahq.tv&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-0d6ffe54b1ce2333323d507f7a549b62fdace8b78e8c5cc7e50300729d052244",
+    "fileHash": "sha256-6c4b172dada0047c81520e7e7fccc4117bb52b30668ec3b45fa3d8ad38431150",
     "jarFileSize": 143962,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KatDrama.jar",
     "jarHash": "sha256-62a01c6c772d76d7a8f86036ddc05e8a13f662753ba2a720fb3e870ea2e90274"
@@ -8541,7 +8541,7 @@
       "NropVox"
     ],
     "description": "Anime from kayoanime.com: HEVC 1080p Dual Audio / Eng Sub releases hosted on Google Drive. Drive files are played through your own Google Drive proxy (Cloudflare Worker); set its API key in the plugin settings. Posts hosted on the site's Drive index mirrors play without it. Posts whose Drive folders are dead or only hold archives show no episodes.",
-    "fileSize": 94126,
+    "fileSize": 100199,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8550,7 +8550,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kayoanime.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-6482f2c1a4b83ffa0a4a2cb55c04b881140165d77f8938aaaab06fc3bde1676f"
+    "fileHash": "sha256-52a5be1acfe5a114f4f6a814442e2993ff0c56184c18e5d5e60642a87185930a"
   },
   {
     "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.cs3",
@@ -8562,7 +8562,7 @@
       "NropVox"
     ],
     "description": "Anime from kotoplay.to, subbed and dubbed. HLS up to 1080p from the site's MegaPlay player, with soft subtitles in several languages. Falls back to its sister site aniyan.to when kotoplay.to is down.",
-    "fileSize": 46661,
+    "fileSize": 54417,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8572,7 +8572,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kotoplay.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d5bc8ba909dbe0c16fe604bf73a1e5dbb01ce11f43bcc9530454b3ddf99171ec",
+    "fileHash": "sha256-77ead54bfd3647668e44f95b446313dcae307aa29316582d2d1b91e4a7edb7c7",
     "jarFileSize": 215878,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/KotoPlay.jar",
     "jarHash": "sha256-21263f373370e8d24a18a3cf520fb6f587f23b2b061d7e50e9898822a074fcec"
@@ -8587,7 +8587,7 @@
       "NropVox"
     ],
     "description": "Anime from Miruro. Sub, soft-sub and dub tracks from several servers, with selectable subtitles.",
-    "fileSize": 69811,
+    "fileSize": 77524,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8597,7 +8597,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=miruro.cx&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-abe59dad6c38be86cb2eba40fcfe573d8bcc5ee06ae1380d19e88f079ce453ae",
+    "fileHash": "sha256-27ba9a6b5a6d3f44e4694ed0f682a19774b60d5b2abc928e7b292a391025cd98",
     "jarFileSize": 294448,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/Miruro.jar",
     "jarHash": "sha256-619b454b5aceb8137a0616f0f61f1ec0db7b04d094377ea0a491b47674543252"
@@ -8612,7 +8612,7 @@
       "NropVox"
     ],
     "description": "Movies and series from NetMirror, including regional and dubbed titles. Direct MP4 qualities and subtitles.",
-    "fileSize": 29972,
+    "fileSize": 37574,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8621,7 +8621,7 @@
     ],
     "iconUrl": "https://netmirror.one/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-327e1aef0b8804ff2f8fec4b7b12f002d84dfd6c96160b7bc2fcb7664d5eda00"
+    "fileHash": "sha256-1c1a30d630e51f6c9baa790df220b340cd80036cd64dc3da4fdcc2fb617457a5"
   },
   {
     "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.cs3",
@@ -8633,7 +8633,7 @@
       "NropVox"
     ],
     "description": "Movies and TV shows from 7movies.la with Vidrift sources and subtitles.",
-    "fileSize": 56607,
+    "fileSize": 64520,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8642,7 +8642,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=7movies.la&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-68840d43afb87a2cc10b6b9336d658f21006a7b2e3561d2ab73fb61fe961867a",
+    "fileHash": "sha256-4c51d8a49179a7f8a68268d4400033bc85f67e5c26934e5e8efb8d2302ffff4f",
     "jarFileSize": 312377,
     "jarUrl": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/SevenMovies.jar",
     "jarHash": "sha256-4e4ad907b19d852671a82634b5dc2e92a4afbddb4ea442648e70e3b3f0587f89"
@@ -8657,7 +8657,7 @@
       "NropVox"
     ],
     "description": "Live sports and TV from StreamCorner (cornerstream.tech): NBA (live and full-game replays), NFL/CFB, UEFA Nations League, soccer, all-sports schedules and 24/7 channels. The site encrypts its catalog, so the plugin runs its decoder in a hidden WebView. Supports plain HLS, Amazon ClearKey DASH and NBA replay streams; links take a few seconds.",
-    "fileSize": 130979,
+    "fileSize": 137268,
     "repositoryUrl": "https://github.com/IstarVin/cloudstream-extensions-istarvin",
     "language": "en",
     "tvTypes": [
@@ -8665,7 +8665,7 @@
     ],
     "iconUrl": "https://cornerstream.tech/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-200526fed7d9a4790fae8bfca0faed220d59dc13adeb31c164cea304812bf986"
+    "fileHash": "sha256-c96ce506d2503a3e5ca7de8a1dfe60de062934de83368a9e7190f0f4fe850fcd"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ClownIPTVPlus.cs3",
@@ -8866,14 +8866,14 @@
       "khalsatorrent-droid"
     ],
     "description": "Closes popups opened by other extensions when they contain words you choose. Add the words in this extension's settings.",
-    "fileSize": 62883,
+    "fileSize": 103048,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
       "Others"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-f036151e6661b0795dbb9652ba200504320a9e5390f0ae2264ce4feecbb06448"
+    "fileHash": "sha256-0cdfc22772919d47e4801439290a0ee0f28a4e92ed4f3acf23d4f00216959ee1"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/RedFlix.cs3",
@@ -9945,7 +9945,7 @@
       "Phisher98"
     ],
     "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
-    "fileSize": 443808,
+    "fileSize": 454884,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -9959,7 +9959,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a55e0e002094a258a31b97ac49fdc614ba1616046a0b2001ddb30629e7a151b5"
+    "fileHash": "sha256-dcc35488432a54f079e72329c8c7011e4fce6aa58577f01e09a1de99d3f36604"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/UnityStream.cs3",
@@ -9992,7 +9992,7 @@
       "khalsatorrent-droid"
     ],
     "description": "Movies and TV series from M4uHD (m4uhd.vip) - HD streams from the site's own player",
-    "fileSize": 66342,
+    "fileSize": 99028,
     "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
     "language": "en",
     "tvTypes": [
@@ -10001,7 +10001,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=m4uhd.vip&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-281bf18a58a2fd52f1eca81a45d35f30c13916d65eaddbeded0a2884703420e7"
+    "fileHash": "sha256-1d53a375486719f69a85e09d15f1b4fa5808b13579aa74d522fa12a57334dfc7"
   },
   {
     "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/MovieBoxWeb.cs3",
@@ -10028,10 +10028,10 @@
   },
   {
     "iconUrl": "https://hitvweb.org/favicon.ico",
-    "fileHash": "sha256-7644aa2fa609fc7c0c33ab77309f44ab06f17de87c122c27ecc5a7b68dea37b3",
+    "fileHash": "sha256-781de508b89067cbe8555a007d4a06d4191d1e8e70becfa18f1448fbe70dba8f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/astamo1/hitv-cloudstream",
-    "fileSize": 35927,
+    "fileSize": 44402,
     "status": 1,
     "language": "en",
     "authors": [
@@ -10132,5 +10132,48 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=omoiko.com&sz=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-abdba0b42e3db64614683dc5d7dd75cfe2c9ced5bd7c8a067038042835941d5c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/TungTube.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "TungTube",
+    "internalName": "TungTube",
+    "authors": [
+      "khalsatorrent-droid"
+    ],
+    "description": "Movies, TV shows and anime from TungTube (media.tung.download) - plays the site's own ready-made streams",
+    "fileSize": 127332,
+    "repositoryUrl": "https://github.com/khalsatorrent-droid/Watchuu",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=media.tung.download&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-c4eab6f063db81d4674f2d6c25f079bbca248af078a4664646dfd944f4cc64e4"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=imdb.su",
+    "fileHash": "sha256-c301c8347a53d8ec8d8652e6104723112b187e3b0ad9bad0ec4ed1de82752a91",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 68804,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "IMDbSu",
+    "description": "IMDb bilgileri + imdb.su tam film/dizi oynatma (IMDb ID ile).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
+    "name": "IMDbSu"
   }
 ]
