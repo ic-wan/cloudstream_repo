@@ -4,15 +4,15 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 224
+      "urlCount": 228
     },
     {
       "name": "Series",
-      "urlCount": 227
+      "urlCount": 231
     },
     {
       "name": "Anime",
-      "urlCount": 236
+      "urlCount": 239
     },
     {
       "name": "Cartoon",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Asian Drama",
-      "urlCount": 107
+      "urlCount": 108
     },
     {
       "name": "Livestream",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 476,
+  "urlCount": 482,
   "needsReviewCount": 3,
   "items": [
     {
@@ -7346,6 +7346,99 @@
       "originalTvTypes": [
         "Movie",
         "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "AniDream",
+      "name": "AniDream",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniDream.cs3",
+      "categories": [
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "HDHub4u",
+      "name": "HDHub4u",
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/HDHub4u.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "VyseTV",
+      "name": "VyseTV",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/VyseTV.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AnimeMovie"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "DramaMango",
+      "name": "DramaMango",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/DramaMango.cs3",
+      "categories": [
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "AsianDrama"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "ApexMovies",
+      "name": "ApexMovies",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ApexMovies.cs3",
+      "categories": [
+        "Movie",
+        "Series"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "Bingeflix",
+      "name": "Bingeflix",
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Bingeflix.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime"
+      ],
+      "originalTvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
       ],
       "unknownTvTypes": [],
       "needsReview": false

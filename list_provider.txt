@@ -475,3 +475,9 @@
 508/Omoiko/Anime/en
 509/TungTube/Movie,Series,Anime/en
 510/IMDbSu/Movie,Series/en
+511/AniDream/Anime/en
+512/HDHub4u/Movie,Series/en
+513/VyseTV/Movie,Series,Anime/en
+514/DramaMango/Asian Drama/en
+515/ApexMovies/Movie,Series/en
+516/Bingeflix/Movie,Series,Anime/en

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNomor": 511,
+  "nextNomor": 517,
   "providers": [
     {
       "nomor": 1,
@@ -2551,6 +2551,36 @@
       "nomor": 510,
       "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
       "internalName": "IMDbSu"
+    },
+    {
+      "nomor": 511,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniDream.cs3",
+      "internalName": "AniDream"
+    },
+    {
+      "nomor": 512,
+      "url": "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/builds/HDHub4u.cs3",
+      "internalName": "HDHub4u"
+    },
+    {
+      "nomor": 513,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/VyseTV.cs3",
+      "internalName": "VyseTV"
+    },
+    {
+      "nomor": 514,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/DramaMango.cs3",
+      "internalName": "DramaMango"
+    },
+    {
+      "nomor": 515,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/ApexMovies.cs3",
+      "internalName": "ApexMovies"
+    },
+    {
+      "nomor": 516,
+      "url": "https://raw.githubusercontent.com/khalsatorrent-droid/Watchuu/builds/Bingeflix.cs3",
+      "internalName": "Bingeflix"
     }
   ]
 }
