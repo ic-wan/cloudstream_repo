@@ -372,3 +372,9 @@ https://raw.githubusercontent.com/astamo1/hitv-cloudstream/builds/repo.json
 
 GitHub discovery - bebokurd/cloudstreamrepo:
 https://raw.githubusercontent.com/bebokurd/cloudstreamrepo/main/repo.json
+
+GitHub discovery - abod1232/Tteess:
+https://raw.githubusercontent.com/abod1232/Tteess/main/repo.json
+
+GitHub discovery - chenqieza/M3UPlaylistPlayer-Standalone:
+https://raw.githubusercontent.com/chenqieza/M3UPlaylistPlayer-Standalone/builds/repo.json

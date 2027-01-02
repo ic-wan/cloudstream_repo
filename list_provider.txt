@@ -481,3 +481,5 @@
 514/DramaMango/Asian Drama/en
 515/ApexMovies/Movie,Series/en
 516/Bingeflix/Movie,Series,Anime/en
+517/Drakorindo/Movie,Series,Asian Drama/id
+518/Pyosub/Movie,Series,Anime,Asian Drama/id

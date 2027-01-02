@@ -4,15 +4,15 @@
   "categories": [
     {
       "name": "Movie",
-      "urlCount": 228
+      "urlCount": 230
     },
     {
       "name": "Series",
-      "urlCount": 231
+      "urlCount": 233
     },
     {
       "name": "Anime",
-      "urlCount": 239
+      "urlCount": 240
     },
     {
       "name": "Cartoon",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Asian Drama",
-      "urlCount": 108
+      "urlCount": 110
     },
     {
       "name": "Livestream",
@@ -43,7 +43,7 @@
       "urlCount": 42
     }
   ],
-  "urlCount": 482,
+  "urlCount": 484,
   "needsReviewCount": 3,
   "items": [
     {
@@ -7439,6 +7439,43 @@
         "Movie",
         "TvSeries",
         "Anime"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "Drakorindo",
+      "name": "Drakorindo",
+      "url": "https://raw.githubusercontent.com/hadyandh/StreamId/builds/Drakorindo.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "AsianDrama",
+        "TvSeries",
+        "Movie"
+      ],
+      "unknownTvTypes": [],
+      "needsReview": false
+    },
+    {
+      "internalName": "Pyosub",
+      "name": "Pyosub",
+      "url": "https://raw.githubusercontent.com/hadyandh/StreamId/builds/Pyosub.cs3",
+      "categories": [
+        "Movie",
+        "Series",
+        "Anime",
+        "Asian Drama"
+      ],
+      "originalTvTypes": [
+        "AsianDrama",
+        "Anime",
+        "AnimeMovie",
+        "Movie",
+        "TvSeries"
       ],
       "unknownTvTypes": [],
       "needsReview": false

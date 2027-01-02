@@ -60,14 +60,14 @@ Alur kerja:
 <!-- AUTO-SYNC-STATUS:START -->
 ## Sinkronisasi otomatis
 
-- Terakhir dijalankan: **2027-01-01 08:21:23 WIB**
+- Terakhir dijalankan: **2027-01-02 08:11:09 WIB**
 - Jadwal: setiap hari pukul **03.00 WIB**.
-- Plugin aktif di katalog: **482**
-- Repo sumber baru ditemukan: **0**
+- Plugin aktif di katalog: **484**
+- Repo sumber baru ditemukan: **2**
 - Arsip plugin tidak aktif: **28**
 - Dipindahkan ke hapus.txt: **0**
 - Dipulihkan dari hapus.txt: **0**
-- Plugin baru dari sumber: **6**
+- Plugin baru dari sumber: **2**
 - Pemeriksaan tidak pasti (tidak dihapus/tidak ditambahkan): **1**
 - Daftar sumber gagal dibaca: **12**
 
@@ -79,24 +79,24 @@ Lihat [plugins.json](plugins.json), [hapus.txt](hapus.txt), [sumber.txt](sumber.
 <!-- AUTO-WORKFLOW-FINAL:START -->
 ## Status akhir workflow harian
 
-- Pemeriksaan terakhir: **2027-01-01 08:21:28 WIB**
+- Pemeriksaan terakhir: **2027-01-02 08:11:22 WIB**
 - Sinkronisasi katalog: **SUCCESS**
 - Quality gate: **SUCCESS — ADA TEMUAN**
 - Status keseluruhan: **PERLU PERHATIAN**
-- [Detail GitHub Actions run #53068309148](https://github.com/ic-wan/cloudstream_repo/actions/runs/53068309148)
+- [Detail GitHub Actions run #53227483431](https://github.com/ic-wan/cloudstream_repo/actions/runs/53227483431)
 - [Indeks kategori setiap URL](kategori.json)
 
 **Hasil pemeriksaan kualitas terakhir:**
-- Paket diperiksa: **482**
-- Lulus validasi statis: **480**
+- Paket diperiksa: **484**
+- Lulus validasi statis: **482**
 - Gagal validasi statis: **2**
 - Peringatan metadata: **100**
-- Perbaikan metadata: **43**
+- Perbaikan metadata: **92**
 - Konflik provider: **5**
 - Duplikat identik dibersihkan: **0**
-- URL dikategorikan: **482**
+- URL dikategorikan: **484**
 - URL perlu tinjauan kategori: **3**
-- Distribusi kategori: **Movie=228; Series=231; Anime=239; Cartoon=25; Asian Drama=108; Livestream=32; Documentary=5; Torrent=6; Audio=4; Others=42**
+- Distribusi kategori: **Movie=230; Series=233; Anime=240; Cartoon=25; Asian Drama=110; Livestream=32; Documentary=5; Torrent=6; Audio=4; Others=42**
 
 Catatan: pemeriksaan kompatibilitas yang dijalankan otomatis bersifat statis. Plugin belum dinyatakan teruji runtime di aplikasi Android Cloudstream.
 <!-- AUTO-WORKFLOW-FINAL:END -->
